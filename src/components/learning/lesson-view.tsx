@@ -4,9 +4,6 @@
 import {
   Card,
   CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
 } from '@/components/ui/card';
 import InteractiveEditor from './interactive-editor';
 import { type Lesson, LessonContentBlock } from '@/lib/lessons-data';
@@ -18,7 +15,7 @@ import BoxModelDiagram from './diagrams/box-model-diagram';
 import HtmlTagDiagram from './diagrams/html-tag-diagram';
 import InfoBlock from './info-block';
 import ZoomBlock from './zoom-block';
-import { useEffect, useState, useMemo } from 'react';
+import { useEffect, useState } from 'react';
 import AnalogyBlock from './analogy-block';
 
 type LessonViewProps = {

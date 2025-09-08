@@ -74,6 +74,28 @@
   body {
     @apply bg-background text-foreground;
   }
+  
+  .prose {
+    h2 {
+        @apply border-b-2 border-primary pb-2;
+    }
+
+    /* Style for inline code snippets */
+    code {
+        @apply bg-muted text-accent font-code px-1.5 py-0.5 rounded-md border border-border text-sm;
+    }
+
+    /* Remove styles from code blocks */
+    pre code {
+        @apply bg-transparent text-inherit p-0 rounded-none border-none;
+    }
+    
+    /* Style for strong/bold text */
+    strong {
+        @apply text-primary font-semibold;
+    }
+
+  }
 }
 
 @layer utilities {
