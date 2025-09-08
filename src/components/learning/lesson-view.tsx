@@ -1,3 +1,4 @@
+
 "use client";
 
 import {
@@ -13,9 +14,14 @@ import { Alert, AlertTitle, AlertDescription } from '@/components/ui/alert';
 import { Info } from 'lucide-react';
 import QuizView from './quiz-view';
 import CodeSnippet from './code-snippet';
+import BoxModelDiagram from './diagrams/box-model-diagram';
 
 type LessonViewProps = {
     lesson: Lesson | undefined;
+}
+
+const DICTIONARY = {
+    "box-model": <BoxModelDiagram />,
 }
 
 // A simple parser to transform the lesson content HTML into React components
@@ -48,6 +54,12 @@ function parseContent(htmlString: string) {
         }
          if (el.tagName.toLowerCase() === 'ol') {
             return <ol key={key} dangerouslySetInnerHTML={{ __html: el.innerHTML }} className="list-decimal pl-5 mb-4 space-y-2" />;
+        }
+        if (el.tagName.toLowerCase() === 'div' && el.hasAttribute('data-diagram')) {
+            const diagramKey = el.getAttribute('data-diagram') as keyof typeof DICTIONARY;
+            if (diagramKey && DICTIONARY[diagramKey]) {
+                return <div key={key}>{DICTIONARY[diagramKey]}</div>
+            }
         }
         // Fallback for other tags
         return <div key={key} dangerouslySetInnerHTML={{ __html: el.outerHTML }} />;

@@ -64,6 +64,8 @@ import L1M12 from '@/content/module-12/L1M12.json';
 import L2M12 from '@/content/module-12/L2M12.json';
 import L3M12 from '@/content/module-12/L3M12.json';
 
+import L1M13 from '@/content/module-13/L1M13.json';
+
 export type LessonType = 'lesson' | 'quiz' | 'practice';
 
 export type Lesson = {
@@ -108,6 +110,7 @@ const lessonObjects = {
     L1M10, L2M10, L3M10, L4M10, L5M10,
     L1M11, L2M11, L3M11,
     L1M12, L2M12, L3M12,
+    L1M13
 };
 
 export const lessonsData: Lesson[] = Object.entries(lessonObjects).map(([importName, lessonContent]) => {
@@ -115,7 +118,7 @@ export const lessonsData: Lesson[] = Object.entries(lessonObjects).map(([importN
         ...(lessonContent as any),
         id: importName
     }
-});
+}).filter(lesson => lesson.title);
 
 
 const moduleDefinitions: Omit<Module, 'lessons'>[] = [
@@ -130,7 +133,8 @@ const moduleDefinitions: Omit<Module, 'lessons'>[] = [
     { title: 'Module 9 : Introduction au SEO et aux Métadonnées', moduleNumber: 9, unlockedBy: 'L5M8'},
     { title: 'Module 10 : Les Bases du Responsive Design en HTML', moduleNumber: 10, unlockedBy: 'L4M9'},
     { title: 'Module 11 : Le Web, Comment Ça Marche ?', moduleNumber: 11, unlockedBy: 'L5M10'},
-    { title: 'Module 12 : API et Intégrations HTML', moduleNumber: 12, unlockedBy: 'L3M11'}
+    { title: 'Module 12 : API et Intégrations HTML', moduleNumber: 12, unlockedBy: 'L3M11'},
+    { title: 'Module 13 : Concepts de Mise en Page CSS', moduleNumber: 13, unlockedBy: 'L3M12'}
 ];
 
 export const modulesData: Module[] = moduleDefinitions.map(moduleDef => {

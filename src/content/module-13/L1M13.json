@@ -1,0 +1,10 @@
+
+{
+    "type": "lesson",
+    "title": "Le Modèle de Boîte (Box Model)",
+    "duration": "15 min",
+    "level": 13,
+    "module": 13,
+    "unlockedBy": "L3M12",
+    "content": "<h2>Comprendre l'Espace en CSS</h2><p>Chaque élément HTML peut être considéré comme une boîte rectangulaire. Le <strong>modèle de boîte</strong> (ou *Box Model*) est un concept fondamental en CSS qui décrit comment ces boîtes sont dimensionnées et comment elles interagissent les unes avec les autres.</p><p>Cette boîte est composée de quatre parties, de l'intérieur vers l'extérieur :</p><ol><li><strong>Content (Contenu)</strong>: Le contenu réel de l'élément (texte, image, etc.).</li><li><strong>Padding (Marge intérieure)</strong>: Un espace transparent autour du contenu, à l'intérieur de la bordure.</li><li><strong>Border (Bordure)</strong>: Une ligne qui entoure le padding et le contenu.</li><li><strong>Margin (Marge extérieure)</strong>: Un espace transparent autour de la bordure, qui pousse les autres éléments.</li></ol><div data-diagram=\"box-model\"></div><p>Comprendre ce modèle est essentiel pour maîtriser la mise en page en CSS. C'est ce qui vous permet de contrôler précisément l'espacement et l'alignement de vos éléments sur la page.</p>"
+}
