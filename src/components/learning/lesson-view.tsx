@@ -8,17 +8,16 @@ import {
   CardTitle,
 } from '@/components/ui/card';
 import InteractiveEditor from './interactive-editor';
-import { lessonsData } from '@/lib/lessons-data';
-import { useParams } from 'next/navigation';
+import { type Lesson } from '@/lib/lessons-data';
 import { Alert, AlertTitle, AlertDescription } from '@/components/ui/alert';
 import { Info } from 'lucide-react';
-import QuizPage from '@/app/quiz/page';
+import QuizView from './quiz-view';
 
-export default function LessonView() {
-    const params = useParams();
-    const lessonId = params.lessonId as string;
-    const lesson = lessonsData.find(l => l.id === lessonId);
+type LessonViewProps = {
+    lesson: Lesson | undefined;
+}
 
+export default function LessonView({ lesson }: LessonViewProps) {
     if (!lesson) {
         return (
              <Alert variant="destructive">
@@ -32,12 +31,9 @@ export default function LessonView() {
     }
 
     if (lesson.type === 'quiz') {
-      // For now, render the generic quiz page.
-      // We will implement a dynamic quiz view later.
-      return <QuizPage />;
+      return <QuizView lesson={lesson} />;
     }
     
-    // Render theory lesson content
     if (lesson.type === 'lesson') {
        return (
             <Card>
@@ -47,7 +43,7 @@ export default function LessonView() {
                     </CardDescription>
                     <CardTitle className="font-headline text-3xl">{lesson.title}</CardTitle>
                 </CardHeader>
-                <CardContent className="prose prose-sm max-w-none">
+                <CardContent className="prose prose-sm max-w-none dark:prose-invert">
                     <p>Le contenu de cette leçon est en cours de rédaction.</p>
                 </CardContent>
             </Card>
