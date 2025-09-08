@@ -15,7 +15,7 @@ export default function ProgressCard() {
   const progressPercentage = (userProgress.xp / userProgress.nextLevelXp) * 100;
 
   return (
-    <Card className="h-full relative overflow-hidden transition-all hover:shadow-xl border-transparent shadow-none">
+    <Card className="h-full relative overflow-hidden transition-shadow hover:shadow-xl shadow-none border-transparent">
        <div className="absolute top-0 right-0 h-16 w-16 bg-gradient-to-bl from-accent/20 to-transparent"></div>
       <CardHeader>
         <CardTitle className="font-headline text-2xl">

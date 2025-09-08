@@ -78,7 +78,7 @@ export default function InteractiveEditor({ initialCode, solution, lessonId }: P
           <CardContent className="p-4">
             <div className="mb-4 flex items-center gap-2 text-muted-foreground">
                 <Terminal />
-                <h3 className="font-headline font-semibold">Votre Code</h3>
+                <h3 className="font-headline font-semibold">Votre Éditeur de Code</h3>
             </div>
             <Textarea
               value={code}

@@ -44,7 +44,7 @@ export default function LessonsList() {
                     </div>
                     </AccordionTrigger>
                     <AccordionContent>
-                    <div className="space-y-4 p-4 pl-12 border-l-2 border-primary ml-5">
+                    <div className="space-y-4 p-4 pl-12 border-l-2 border-primary/20 ml-5">
                         {module.lessons.map((lesson) => {
                              const isCompleted = completedLessons.includes(lesson.id);
                              const LessonIcon = lessonTypeIcons[lesson.type] || PlayCircle;
