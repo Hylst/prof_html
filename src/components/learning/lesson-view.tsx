@@ -1,3 +1,5 @@
+"use client";
+
 import {
   Card,
   CardContent,
@@ -6,36 +8,28 @@ import {
   CardTitle,
 } from '@/components/ui/card';
 import InteractiveEditor from './interactive-editor';
-
-const lesson = {
-  level: 1,
-  module: 1,
-  title: 'Fondations : Structure de Base',
-  description:
-    "Chaque page HTML nécessite une structure de base. Cela inclut les balises `<!DOCTYPE>`, `<html>`, `<head>`, et `<body>`. Créons une simple page 'Bonjour, le Monde !'.",
-  instructions:
-    "Dans l'éditeur, créez un document HTML complet qui affiche un titre principal (h1) avec le texte 'Bonjour, le Monde !' à l'intérieur du corps.",
-  initialCode: `<!DOCTYPE html>
-<html>
-  <head>
-    <title>Ma Première Page</title>
-  </head>
-  <body>
-    <!-- Votre code ici -->
-  </body>
-</html>`,
-  solution: `<!DOCTYPE html>
-<html>
-  <head>
-    <title>Ma Première Page</title>
-  </head>
-  <body>
-    <h1>Bonjour, le Monde !</h1>
-  </body>
-</html>`,
-};
+import { lessonsData } from '@/lib/lessons-data';
+import { useParams } from 'next/navigation';
+import { Alert, AlertTitle, AlertDescription } from '@/components/ui/alert';
+import { Info } from 'lucide-react';
 
 export default function LessonView() {
+    const params = useParams();
+    const lessonId = params.lessonId as string;
+    const lesson = lessonsData.find(l => l.id === lessonId);
+
+    if (!lesson) {
+        return (
+             <Alert variant="destructive">
+                <Info className="h-4 w-4" />
+                <AlertTitle>Leçon introuvable</AlertTitle>
+                <AlertDescription>
+                    La leçon que vous cherchez n'existe pas ou a été déplacée.
+                </AlertDescription>
+            </Alert>
+        )
+    }
+
   return (
     <Card className="w-full">
       <CardHeader>
@@ -47,6 +41,7 @@ export default function LessonView() {
       </CardHeader>
       <CardContent>
         <InteractiveEditor
+          lessonId={lesson.id}
           initialCode={lesson.initialCode}
           solution={lesson.solution}
         />

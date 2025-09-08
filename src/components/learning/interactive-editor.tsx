@@ -10,20 +10,24 @@ import {
 import { Textarea } from "@/components/ui/textarea";
 import { useAudio } from "@/hooks/use-audio";
 import { useToast } from "@/hooks/use-toast";
+import { useUserProgress } from "@/hooks/use-user-progress";
 import { Lightbulb, Loader2, Sparkles, Terminal } from "lucide-react";
 import { useEffect, useState } from "react";
 
 type Props = {
   initialCode: string;
   solution: string;
+  lessonId: string;
 };
 
-export default function InteractiveEditor({ initialCode, solution }: Props) {
+export default function InteractiveEditor({ initialCode, solution, lessonId }: Props) {
   const [code, setCode] = useState(initialCode);
   const [feedback, setFeedback] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
   const { playSuccessSound, playErrorSound } = useAudio();
   const { toast } = useToast();
+  const { completeLesson } = useUserProgress();
+
 
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => {
@@ -52,10 +56,11 @@ export default function InteractiveEditor({ initialCode, solution }: Props) {
     if (code.trim().replace(/\s+/g, '') === solution.trim().replace(/\s+/g, '')) {
       toast({
         title: "Succès !",
-        description: "Bravo ! Vous avez réussi le défi.",
+        description: "Bravo ! Vous avez réussi le défi. +100 XP",
         className: 'bg-green-500 text-white',
       });
       playSuccessSound();
+      completeLesson(lessonId, 100);
     } else {
       toast({
         title: "Pas tout à fait...",
