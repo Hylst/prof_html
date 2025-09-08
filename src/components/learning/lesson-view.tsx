@@ -16,6 +16,8 @@ import QuizView from './quiz-view';
 import CodeSnippet from './code-snippet';
 import BoxModelDiagram from './diagrams/box-model-diagram';
 import HtmlTagDiagram from './diagrams/html-tag-diagram';
+import InfoBlock from './info-block';
+import ZoomBlock from './zoom-block';
 
 type LessonViewProps = {
     lesson: Lesson | undefined;
@@ -62,6 +64,22 @@ function parseContent(htmlString: string) {
             if (diagramKey && DICTIONARY[diagramKey]) {
                 return <div key={key}>{DICTIONARY[diagramKey]}</div>
             }
+        }
+         if (el.tagName.toLowerCase() === 'div' && el.getAttribute('data-component') === 'info-block') {
+            const title = el.querySelector('h4')?.textContent || 'Le saviez-vous ?';
+            const content = el.querySelector('p')?.innerHTML || '';
+            return <InfoBlock key={key} title={title}><p dangerouslySetInnerHTML={{ __html: content }} /></InfoBlock>;
+        }
+        if (el.tagName.toLowerCase() === 'div' && el.getAttribute('data-component') === 'zoom-block') {
+            const title = el.querySelector('h4')?.textContent || 'Zoom sur...';
+            const content = Array.from(el.children).filter(child => child.tagName.toLowerCase() !== 'h4');
+            return (
+                <ZoomBlock key={key} title={title}>
+                    {content.map((child, i) => (
+                        <div key={i} dangerouslySetInnerHTML={{ __html: child.outerHTML }} />
+                    ))}
+                </ZoomBlock>
+            );
         }
         // Fallback for other tags, including styled divs
         return <div key={key} dangerouslySetInnerHTML={{ __html: el.outerHTML }} />;
