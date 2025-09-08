@@ -88,10 +88,15 @@ export default {
             height: '0',
           },
         },
+        highlight: {
+          '0%': { transform: 'translateX(-100%) rotate(30deg)' },
+          '100%': { transform: 'translateX(100%) rotate(30deg)' },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
+        'highlight': 'highlight 3s ease-in-out infinite',
       },
     },
   },

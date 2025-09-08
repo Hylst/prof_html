@@ -76,6 +76,18 @@
   }
 }
 
+@layer utilities {
+  @keyframes highlight {
+    0% {
+      transform: translateX(-100%) rotate(30deg);
+    }
+    100% {
+      transform: translateX(100%) rotate(30deg);
+    }
+  }
+}
+
+
 @layer components {
   .gradient-text {
     @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
