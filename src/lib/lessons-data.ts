@@ -264,7 +264,7 @@ const moduleDefinitions: Omit<Module, 'lessons'>[] = [
 export const modulesData: Module[] = moduleDefinitions.map(moduleDef => {
     const moduleLessons = lessonsData
         .filter(lesson => lesson.module === moduleDef.moduleNumber)
-        .map(({ id, title, duration, type }) => ({ id, title, duration, type }));
+        .map(({ id, title, duration, type, unlockedBy }) => ({ id, title, duration, type, unlockedBy }));
     
     return {
         ...moduleDef,

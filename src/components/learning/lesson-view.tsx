@@ -36,22 +36,25 @@ export default function LessonView() {
       // We will implement a dynamic quiz view later.
       return <QuizPage />;
     }
-
+    
+    // Render theory lesson content
     if (lesson.type === 'lesson') {
-       // For now, render a placeholder.
-       // We will implement a theory lesson view later.
-        return (
-             <Card>
+       return (
+            <Card>
                 <CardHeader>
-                  <CardTitle>Leçon théorique à venir</CardTitle>
+                    <CardDescription>
+                    Leçon théorique
+                    </CardDescription>
+                    <CardTitle className="font-headline text-3xl">{lesson.title}</CardTitle>
                 </CardHeader>
-                <CardContent>
+                <CardContent className="prose prose-sm max-w-none">
                     <p>Le contenu de cette leçon est en cours de rédaction.</p>
                 </CardContent>
             </Card>
-        )
+       )
     }
 
+  // Default to practice lesson
   return (
     <Card className="w-full">
       <CardHeader>
