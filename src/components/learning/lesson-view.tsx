@@ -39,12 +39,11 @@ export default function LessonView({ lesson }: LessonViewProps) {
             <Card>
                 <CardHeader>
                     <CardDescription>
-                    Leçon théorique
+                      Leçon {lesson.level}.{lesson.module}
                     </CardDescription>
-                    <CardTitle className="font-headline text-3xl">{lesson.title}</CardTitle>
+                    <CardTitle className="font-headline text-3xl gradient-text">{lesson.title}</CardTitle>
                 </CardHeader>
-                <CardContent className="prose prose-sm max-w-none dark:prose-invert">
-                    <p>Le contenu de cette leçon est en cours de rédaction.</p>
+                <CardContent className="prose prose-sm max-w-none dark:prose-invert" dangerouslySetInnerHTML={{ __html: lesson.content || '' }}>
                 </CardContent>
             </Card>
        )

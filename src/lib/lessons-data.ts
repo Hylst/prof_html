@@ -9,6 +9,8 @@ export type Lesson = {
   level: number;
   module: number;
   unlockedBy?: string;
+  // For 'lesson' type
+  content?: string;
   // For 'practice' type
   instructions?: string;
   initialCode?: string;
@@ -24,7 +26,7 @@ export type Lesson = {
 export type Module = {
   title: string;
   moduleNumber: number;
-  lessons: Omit<Lesson, 'level'|'module'|'unlockedBy'>[];
+  lessons: Omit<Lesson, 'level'|'module'|'unlockedBy'|'content'|'initialCode'|'solution'|'questions'>[];
   unlockedBy?: string;
 };
 
@@ -182,6 +184,31 @@ export const lessonsData: Lesson[] = [
         duration: '10 min',
         level: 3,
         module: 3,
+        content: `
+          <p>Les listes sont un moyen fondamental de structurer l'information en HTML. Elles permettent de regrouper des éléments liés de manière claire et sémantique. Il existe deux types principaux de listes que vous utiliserez constamment.</p>
+          <br/>
+          <h3 class="font-headline text-xl font-semibold">1. Listes Non Ordonnées (<code>&lt;ul&gt;</code>)</h3>
+          <p>Utilisez une liste non ordonnée lorsque l'ordre des éléments n'a pas d'importance. Chaque élément de la liste est marqué par une puce (un point, un cercle, etc.). La liste est créée avec la balise <code>&lt;ul&gt;</code> (unordered list), et chaque élément est défini par la balise <code>&lt;li&gt;</code> (list item).</p>
+          <pre class="bg-muted/50 p-4 rounded-lg my-4"><code class="language-html">&lt;ul&gt;
+  &lt;li&gt;Pommes&lt;/li&gt;
+  &lt;li&gt;Oranges&lt;/li&gt;
+  &lt;li&gt;Bananes&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+          
+          <h3 class="font-headline text-xl font-semibold">2. Listes Ordonnées (<code>&lt;ol&gt;</code>)</h3>
+          <p>Utilisez une liste ordonnée lorsque l'ordre des éléments est important, comme pour des instructions ou un classement. Chaque élément est automatiquement numéroté. La liste est créée avec la balise <code>&lt;ol&gt;</code> (ordered list), et les éléments sont également définis avec <code>&lt;li&gt;</code>.</p>
+          <pre class="bg-muted/50 p-4 rounded-lg my-4"><code class="language-html">&lt;ol&gt;
+  &lt;li&gt;Première étape&lt;/li&gt;
+  &lt;li&gt;Deuxième étape&lt;/li&gt;
+  &lt;li&gt;Troisième étape&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+
+          <div class="p-4 border-l-4 border-accent bg-accent/10 my-4 rounded-r-lg">
+            <h4 class="font-bold">Astuce !</h4>
+            <p>Le véritable pouvoir des listes réside dans leur sémantique. En utilisant <code>&lt;ul&gt;</code> ou <code>&lt;ol&gt;</code>, vous indiquez aux navigateurs et aux lecteurs d'écran que ces éléments sont regroupés, ce qui améliore considérablement l'accessibilité et le référencement.</p>
+          </div>
+          <p>Maintenant, passons à la pratique pour solidifier ces connaissances !</p>
+        `,
         unlockedBy: 'L2M3',
     },
     {
@@ -258,13 +285,13 @@ export const lessonsData: Lesson[] = [
 const moduleDefinitions: Omit<Module, 'lessons'>[] = [
     { title: 'Module 1 : Les Fondations du HTML', moduleNumber: 1 },
     { title: 'Module 2 : Liens et Images', moduleNumber: 2, unlockedBy: 'L1M2' },
-    { title: 'Module 3 : Listes et Tableaux', moduleNumber: 3, unlockedBy: 'L2M3' },
+    { title: 'Module 3 : Listes et Sémantique', moduleNumber: 3, unlockedBy: 'L2M3' },
 ];
 
 export const modulesData: Module[] = moduleDefinitions.map(moduleDef => {
     const moduleLessons = lessonsData
         .filter(lesson => lesson.module === moduleDef.moduleNumber)
-        .map(({ id, title, duration, type, unlockedBy }) => ({ id, title, duration, type, unlockedBy }));
+        .map(({ id, title, duration, type }) => ({ id, title, duration, type }));
     
     return {
         ...moduleDef,

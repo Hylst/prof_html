@@ -3,7 +3,7 @@
 import { Button } from '@/components/ui/button';
 import BadgesCard from '@/components/gamification/badges-card';
 import ProgressCard from '@/components/gamification/progress-card';
-import { Card, CardHeader, CardTitle, CardContent, CardDescription, CardFooter } from '@/components/ui/card';
+import { Card, CardHeader, CardTitle, CardContent, CardFooter } from '@/components/ui/card';
 import { ArrowRight, CheckCheck } from 'lucide-react';
 import Link from 'next/link';
 import { useUserProgress } from '@/hooks/use-user-progress';
@@ -28,13 +28,12 @@ export default function Dashboard() {
           <BadgesCard />
         </div>
       </div>
-      <Card className="w-full hover:shadow-xl transition-shadow border-transparent shadow-none">
+      <Card className="w-full hover:shadow-xl transition-shadow shadow-none border-transparent">
         <CardHeader>
             <CardTitle className="font-headline text-2xl">{nextLesson ? 'Prochaine Leçon' : 'Félicitations !'}</CardTitle>
-            <CardDescription>{nextLesson ? nextLesson.title : "Vous avez terminé toutes les leçons disponibles."}</CardDescription>
         </CardHeader>
         <CardContent>
-            <p>{nextLesson ? nextLesson.instructions || 'Continuez votre parcours pour devenir un maître du HTML.' : 'Revenez bientôt pour de nouveaux défis !'}</p>
+            <p className="text-muted-foreground">{nextLesson ? nextLesson.instructions || nextLesson.title : 'Vous avez terminé toutes les leçons disponibles. Revenez bientôt pour de nouveaux défis !'}</p>
         </CardContent>
         {nextLesson ? (
             <CardFooter>

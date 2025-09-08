@@ -63,7 +63,7 @@ const badges = [
 
 export default function BadgesCard() {
   return (
-    <Card className="border-transparent shadow-none">
+    <Card className="h-full transition-shadow hover:shadow-xl shadow-none border-transparent">
       <CardHeader>
         <CardTitle>Vos Badges</CardTitle>
       </CardHeader>
@@ -73,7 +73,7 @@ export default function BadgesCard() {
             {badges.map((badge) => (
               <Tooltip key={badge.name}>
                 <TooltipTrigger asChild>
-                  <div className="flex h-16 w-16 cursor-pointer items-center justify-center rounded-lg bg-background p-2 transition-transform hover:scale-110 hover:bg-muted">
+                  <div className="flex h-16 w-16 cursor-pointer items-center justify-center rounded-lg bg-muted/50 p-2 transition-transform hover:scale-110 hover:bg-muted">
                     {badge.icon}
                   </div>
                 </TooltipTrigger>
