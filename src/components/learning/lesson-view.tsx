@@ -102,8 +102,8 @@ export default function LessonView({ lesson }: LessonViewProps) {
 
   // Default to lesson type
   return (
-    <div className="max-w-4xl mx-auto space-y-8">
-        <header className="text-center p-8 bg-gradient-to-br from-primary to-accent rounded-lg shadow-lg text-white relative overflow-hidden">
+    <div className="max-w-4xl mx-auto">
+        <header className="text-center p-8 bg-gradient-to-br from-primary to-accent rounded-lg shadow-lg text-white relative overflow-hidden mb-12">
              <div className="absolute top-0 left-0 w-full h-full overflow-hidden z-0">
                 <div className="absolute top-0 -left-full h-full w-1/2 
                                 bg-gradient-to-r from-transparent via-white/20 to-transparent 
