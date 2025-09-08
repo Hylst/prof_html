@@ -16,7 +16,7 @@ export default function Dashboard() {
           <BadgesCard />
         </div>
       </div>
-      <Card className="w-full hover:shadow-xl transition-shadow">
+      <Card className="w-full hover:shadow-xl transition-shadow border-transparent shadow-none">
         <CardHeader>
             <CardTitle className="font-headline text-2xl">Leçon en cours : Les bases du HTML</CardTitle>
             <CardDescription>Continuez là où vous vous êtes arrêté et maîtrisez les fondamentaux.</CardDescription>

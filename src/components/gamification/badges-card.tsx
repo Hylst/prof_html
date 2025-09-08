@@ -63,7 +63,7 @@ const badges = [
 
 export default function BadgesCard() {
   return (
-    <Card>
+    <Card className="border-transparent shadow-none">
       <CardHeader>
         <CardTitle>Vos Badges</CardTitle>
       </CardHeader>

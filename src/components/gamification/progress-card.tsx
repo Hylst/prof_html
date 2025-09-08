@@ -3,7 +3,6 @@
 import {
   Card,
   CardContent,
-  CardDescription,
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
@@ -16,13 +15,12 @@ export default function ProgressCard() {
   const progressPercentage = (userProgress.xp / userProgress.nextLevelXp) * 100;
 
   return (
-    <Card className="h-full relative overflow-hidden transition-all hover:shadow-xl">
+    <Card className="h-full relative overflow-hidden transition-all hover:shadow-xl border-transparent shadow-none">
        <div className="absolute top-0 right-0 h-16 w-16 bg-gradient-to-bl from-accent/20 to-transparent"></div>
       <CardHeader>
         <CardTitle className="font-headline text-2xl">
           <span className="gradient-text">Votre Progression</span>
         </CardTitle>
-        <CardDescription>Continuez votre excellent travail !</CardDescription>
       </CardHeader>
       <CardContent className="space-y-6">
         <div>
@@ -33,7 +31,7 @@ export default function ProgressCard() {
             <div className="flex items-center gap-1 text-sm text-muted-foreground">
               <Star className="h-4 w-4 fill-accent text-accent" />
               <span>
-                {userProgress.xp} / {userProgress.nextLevelXp} XP
+                {userProgress.xp} / {userProgress.nextLevelXp}
               </span>
             </div>
           </div>
