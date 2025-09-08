@@ -1,14 +1,1 @@
-{
-    "id": "L7M4",
-    "type": "quiz",
-    "title": "Quiz : HTML Sémantique",
-    "duration": "5 min",
-    "level": 7,
-    "module": 7,
-    "questions": [
-        { "question": "Quelle balise est la plus appropriée pour un article de blog autonome ?", "options": ["<section>", "<div>", "<main>", "<article>"], "correctAnswer": 3 },
-        { "question": "Quand devriez-vous utiliser une balise `<div>` ?", "options": ["Toujours, c'est plus simple", "Pour les en-têtes de page", "Uniquement pour la mise en page, quand aucune balise sémantique ne convient", "Jamais"], "correctAnswer": 2 },
-        { "question": "Quelle balise est utilisée pour le contenu tangentiel ou secondaire ?", "options": ["<aside>", "<sidebar>", "<extra>", "<section>"], "correctAnswer": 0 }
-    ],
-    "unlockedBy": "L7M3"
-}
+{}

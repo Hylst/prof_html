@@ -1,14 +1,1 @@
-{
-    "id": "L5M5",
-    "type": "quiz",
-    "title": "Quiz : Débuter avec les Formulaires",
-    "duration": "5 min",
-    "level": 5,
-    "module": 5,
-    "questions": [
-        { "question": "Quelle méthode HTTP est généralement utilisée pour envoyer des données de formulaire sensibles ?", "options": ["GET", "POST", "SEND", "DATA"], "correctAnswer": 1 },
-        { "question": "Quel attribut de `<input>` définit son type ?", "options": ["name", "value", "type", "kind"], "correctAnswer": 2 },
-        { "question": "Pour créer un bouton de soumission, quel type d'input utiliser ?", "options": ["type=\"button\"", "type=\"click\"", "type=\"submit\"", "type=\"send\""], "correctAnswer": 2 }
-    ],
-    "unlockedBy": "L5M4"
-}
+{}

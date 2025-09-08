@@ -1,10 +1,1 @@
-{
-    "id": "L8M3",
-    "type": "lesson",
-    "title": "Les `iframe` pour intégrer du contenu externe",
-    "duration": "8 min",
-    "level": 8,
-    "module": 8,
-    "content": "\n            <p>La balise <strong><code>&lt;iframe&gt;</code></strong> (Inline Frame) permet d'afficher une autre page web à l'intérieur de la page courante.</p>\n            <p>Elle est très utilisée pour intégrer des contenus tiers comme des vidéos YouTube, des cartes Google Maps ou des publications de réseaux sociaux.</p>\n            <p>Attributs principaux :</p>\n            <ul>\n                <li><strong><code>src</code></strong> : L'URL de la page à intégrer.</li>\n                <li><strong><code>width</code></strong> et <strong><code>height</code></strong> : Les dimensions de l'iframe.</li>\n                <li><strong><code>frameborder</code></strong> : Pour spécifier la bordure du cadre (souvent mis à 0).</li>\n            </ul>\n            <p>Soyez prudent, n'intégrez que des sources de confiance !</p>\n        ",
-    "unlockedBy": "L8M2"
-}
+{}

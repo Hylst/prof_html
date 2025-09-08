@@ -1,9 +1,1 @@
-{
-    "id": "L1M1",
-    "type": "lesson",
-    "title": "Qu'est-ce que le HTML ?",
-    "duration": "5 min",
-    "level": 1,
-    "module": 1,
-    "content": "\n            <p>Bienvenue dans votre aventure pour maîtriser le HTML !</p>\n            <p>HTML signifie <strong>HyperText Markup Language</strong>. Ce n'est pas un langage de programmation, mais un <strong>langage de balisage</strong>. Son rôle est de structurer le contenu d'une page web.</p>\n            <p>Imaginez que vous construisez une maison. Le HTML, ce sont les fondations, les murs, le toit. Il définit la structure : \"Ceci est un titre\", \"Ceci est un paragraphe\", \"Voici une image\".</p>\n            <div class=\"p-4 border-l-4 border-accent bg-accent/10 my-4 rounded-r-lg\">\n              <h4 class=\"font-bold\">À savoir</h4>\n              <p>Chaque page web que vous consultez est construite sur une base de HTML.</p>\n            </div>\n            <p>Dans les prochaines leçons, vous apprendrez à utiliser les \"balises\" HTML pour construire vos propres pages.</p>\n        "
-}
+{}

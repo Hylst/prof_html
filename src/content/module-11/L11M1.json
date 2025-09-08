@@ -1,10 +1,1 @@
-{
-    "id": "L11M1",
-    "type": "lesson",
-    "title": "Client, Serveur et HTTP",
-    "duration": "15 min",
-    "level": 11,
-    "module": 11,
-    "content": "\n            <p>Le web fonctionne sur un modèle <strong>client-serveur</strong>.</p>\n            <ul>\n                <li>Le <strong>client</strong> est votre navigateur web (Chrome, Firefox). Il demande des pages.</li>\n                <li>Le <strong>serveur</strong> est un ordinateur puissant qui stocke les sites web et les envoie aux clients qui les demandent.</li>\n            </ul>\n            <p>La communication se fait via le protocole <strong>HTTP</strong> (HyperText Transfer Protocol). Quand vous tapez une URL, votre navigateur envoie une requête HTTP au serveur, qui lui répond avec le code HTML, CSS et JavaScript de la page.</p>\n            <p><strong>HTTPS</strong> est la version sécurisée de HTTP, où les données sont cryptées.</p>\n        ",
-    "unlockedBy": "L10M5"
-}
+{}

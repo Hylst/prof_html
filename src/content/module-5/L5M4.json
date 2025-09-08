@@ -1,12 +1,1 @@
-{
-    "id": "L5M4",
-    "type": "practice",
-    "title": "Projet : Formulaire d'Inscription",
-    "duration": "15 min",
-    "level": 5,
-    "module": 5,
-    "instructions": "Créez un formulaire d'inscription avec des champs pour l'email, le mot de passe et un bouton de soumission.",
-    "initialCode": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Inscription</title>\n</head>\n<body>\n  <form action=\"/register\" method=\"POST\">\n    <!-- Vos champs input ici -->\n  </form>\n</body>\n</html>",
-    "solution": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Inscription</title>\n</head>\n<body>\n  <form action=\"/register\" method=\"POST\">\n    <input type=\"email\" name=\"email\" placeholder=\"Email\">\n    <br>\n    <input type=\"password\" name=\"password\" placeholder=\"Mot de passe\">\n    <br>\n    <input type=\"submit\" value=\"S'inscrire\">\n  </form>\n</body>\n</html>",
-    "unlockedBy": "L5M3"
-}
+{}

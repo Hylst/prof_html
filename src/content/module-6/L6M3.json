@@ -1,10 +1,1 @@
-{
-    "id": "L6M3",
-    "type": "lesson",
-    "title": "L'importance des Labels et de la Validation",
-    "duration": "10 min",
-    "level": 6,
-    "module": 6,
-    "content": "\n            <p>La balise <strong><code>&lt;label&gt;</code></strong> est cruciale pour l'accessibilité. Elle lie un texte descriptif à un champ de formulaire. En utilisant l'attribut <code>for</code> qui correspond à l'<code>id</code> du champ, cliquer sur le label active le champ.</p>\n            <pre class=\"bg-muted/50 p-4 rounded-lg my-4\"><code class=\"language-html\">&lt;label for=\"nom\">Nom :&lt;/label&gt;\n&lt;input type=\"text\" id=\"nom\" name=\"nom\"&gt;</code></pre>\n            <p>HTML5 a aussi introduit des attributs de validation simples :</p>\n            <ul>\n                <li><strong><code>required</code></strong> : Le champ doit être rempli.</li>\n                <li><strong><code>minlength</code></strong> / <strong><code>maxlength</code></strong> : Nombre de caractères minimum/maximum pour un texte.</li>\n                <li><strong><code>min</code></strong> / <strong><code>max</code></strong> : Valeur minimum/maximum pour un nombre.</li>\n            </ul>\n        ",
-    "unlockedBy": "L6M2"
-}
+{}

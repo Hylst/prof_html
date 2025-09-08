@@ -1,14 +1,1 @@
-{
-    "id": "L4M5",
-    "type": "quiz",
-    "title": "Quiz : Tableaux",
-    "duration": "5 min",
-    "level": 4,
-    "module": 4,
-    "questions": [
-        { "question": "Quelle balise définit une ligne dans un tableau ?", "options": ["<td>", "<th>", "<tr>", "<table>"], "correctAnswer": 2 },
-        { "question": "Quel attribut permet de fusionner des colonnes ?", "options": ["rowspan", "colspan", "mergespan", "colmerge"], "correctAnswer": 1 },
-        { "question": "Pour quoi les tableaux doivent-ils être utilisés principalement ?", "options": ["Pour la mise en page de toute la page", "Pour afficher des données tabulaires", "Pour créer des animations", "Pour styliser du texte"], "correctAnswer": 1 }
-    ],
-    "unlockedBy": "L4M4"
-}
+{}

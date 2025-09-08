@@ -1,10 +1,1 @@
-{
-    "id": "L7M1",
-    "type": "lesson",
-    "title": "Les Balises Sémantiques : article, section, aside, figure",
-    "duration": "10 min",
-    "level": 7,
-    "module": 7,
-    "content": "\n            <p>Continuons notre exploration de la sémantique :</p>\n            <ul>\n                <li><strong><code>&lt;section&gt;</code></strong>: Regroupe du contenu thématiquement similaire. Devrait toujours avoir un titre.</li>\n                <li><strong><code>&lt;article&gt;</code></strong>: Un contenu autonome et indépendant (ex: un article de blog, un post de forum).</li>\n                <li><strong><code>&lt;aside&gt;</code></strong>: Du contenu tangentiellement lié au contenu principal (ex: une barre latérale, des notes).</li>\n                <li><strong><code>&lt;figure&gt;</code></strong> et <strong><code>&lt;figcaption&gt;</code></strong>: Pour englober une image, un diagramme, etc., et sa légende.</li>\n            </ul>\n            <p>Une <code>section</code> peut contenir plusieurs <code>article</code>s, et un <code>article</code> peut contenir plusieurs <code>section</code>s.</p>\n        ",
-    "unlockedBy": "L6M5"
-}
+{}

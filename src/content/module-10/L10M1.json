@@ -1,10 +1,1 @@
-{
-    "id": "L10M1",
-    "type": "lesson",
-    "title": "Introduction au Responsive Design et au Viewport",
-    "duration": "10 min",
-    "level": 10,
-    "module": 10,
-    "content": "\n            <p>Le <strong>responsive design</strong> vise à créer des pages web qui s'affichent bien sur <strong>tous les appareils</strong> (ordinateurs, tablettes, mobiles).</p>\n            <p>En HTML, la première étape et la plus cruciale est d'inclure la <strong>balise meta `viewport`</strong> dans le <code>&lt;head&gt;</code>.</p>\n            <pre class=\"bg-muted/50 p-4 rounded-lg my-4\"><code class=\"language-html\">&lt;meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"&gt;</code></pre>\n            <p>Cette ligne indique au navigateur d'ajuster la largeur de la page à celle de l'écran de l'appareil et d'établir un niveau de zoom initial de 100%.</p>\n        ",
-    "unlockedBy": "L9M4"
-}
+{}

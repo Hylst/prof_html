@@ -1,10 +1,1 @@
-{
-    "id": "L9M1",
-    "type": "lesson",
-    "title": "Les Métadonnées avec `<meta>`",
-    "duration": "10 min",
-    "level": 9,
-    "module": 9,
-    "content": "\n            <p>Les métadonnées sont des informations sur votre page qui ne sont pas affichées directement, mais lues par les navigateurs et les moteurs de recherche.</p>\n            <p>La balise <strong><code>&lt;meta&gt;</code></strong> se place dans le <code>&lt;head&gt;</code>. Voici les plus importantes pour le SEO (Search Engine Optimization) :</p>\n            <ul>\n                <li><strong><code>&lt;meta name=\"description\" content=\"Une description concise de votre page.\"&gt;</code></strong> : Ce texte apparaît souvent sous votre titre dans les résultats de recherche.</li>\n                <li><strong><code>&lt;meta name=\"keywords\" content=\"html, cours, apprentissage\"&gt;</code></strong> : Moins important aujourd'hui, mais peut encore aider.</li>\n                <li><strong><code>&lt;meta charset=\"UTF-8\"&gt;</code></strong> : Définit l'encodage des caractères, crucial pour que les accents s'affichent correctement.</li>\n            </ul>\n        ",
-    "unlockedBy": "L8M5"
-}
+{}

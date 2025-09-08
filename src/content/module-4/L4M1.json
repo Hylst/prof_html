@@ -1,10 +1,1 @@
-{
-    "id": "L4M1",
-    "type": "lesson",
-    "title": "Construire des Tableaux en HTML",
-    "duration": "10 min",
-    "level": 4,
-    "module": 4,
-    "content": "\n            <p>Les tableaux sont utilisés pour afficher des données tabulaires.</p>\n            <ul>\n                <li><strong><code>&lt;table&gt;</code></strong> : La balise qui englobe tout le tableau.</li>\n                <li><strong><code>&lt;tr&gt;</code></strong> : (Table Row) Définit une ligne.</li>\n                <li><strong><code>&lt;th&gt;</code></strong> : (Table Header) Définit une cellule d'en-tête (en gras et centré par défaut).</li>\n                <li><strong><code>&lt;td&gt;</code></strong> : (Table Data) Définit une cellule de données.</li>\n                <li><strong><code>&lt;caption&gt;</code></strong> : Ajoute un titre au tableau.</li>\n            </ul>\n            <p>Il est aussi bon d'utiliser <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, et <code>&lt;tfoot&gt;</code> pour structurer sémantiquement les parties du tableau.</p>\n        ",
-    "unlockedBy": "L3M5"
-}
+{}

@@ -1,10 +1,1 @@
-{
-    "id": "L2M1",
-    "type": "lesson",
-    "title": "Naviguer sur le Web avec les Liens",
-    "duration": "7 min",
-    "level": 2,
-    "module": 2,
-    "content": "\n            <p>Le web ne serait pas le \"web\" (la toile) sans les liens ! Les <strong>hyperliens</strong> permettent de naviguer d'une page à une autre.</p>\n            <p>La balise pour créer un lien est la balise d'ancre <code>&lt;a&gt;</code>. Elle a besoin d'un attribut crucial : <code>href</code> (hypertext reference), qui spécifie l'URL de destination.</p>\n            <pre class=\"bg-muted/50 p-4 rounded-lg my-4\"><code class=\"language-html\">&lt;a href=\"https://www.google.com\"&gt;Visitez Google&lt;/a&gt;</code></pre>\n            <p>Le texte entre les balises <code>&lt;a&gt;</code> et <code>&lt;/a&gt;</code> est le texte cliquable qui apparaît sur la page.</p>\n        ",
-    "unlockedBy": "L1M4"
-}
+{}

@@ -1,12 +1,1 @@
-{
-    "id": "L1M3",
-    "type": "practice",
-    "title": "Les balises de texte : Titres et Paragraphes",
-    "duration": "8 min",
-    "level": 1,
-    "module": 1,
-    "instructions": "Ajoutez un paragraphe (`<p>`) sous le titre `h1` avec le texte 'Ceci est ma première page web.'.",
-    "initialCode": "<!DOCTYPE html>\n<html>\n  <head>\n    <title>Titres et Paragraphes</title>\n  </head>\n  <body>\n    <h1>Mon Premier Titre</h1>\n    <!-- Votre paragraphe ici -->\n  </body>\n</html>",
-    "solution": "<!DOCTYPE html>\n<html>\n  <head>\n    <title>Titres et Paragraphes</title>\n  </head>\n  <body>\n    <h1>Mon Premier Titre</h1>\n    <p>Ceci est ma première page web.</p>\n  </body>\n</html>",
-    "unlockedBy": "L1M2"
-}
+{}

@@ -1,10 +1,1 @@
-{
-    "id": "L11M2",
-    "type": "lesson",
-    "title": "Rôle de HTML, CSS et JavaScript",
-    "duration": "10 min",
-    "level": 11,
-    "module": 11,
-    "content": "\n            <p>Ces trois langages forment la base du développement web frontend :</p>\n            <div class=\"p-4 border-l-4 border-primary bg-primary/10 my-4 rounded-r-lg\">\n              <h4 class=\"font-bold\">HTML (Le Squelette)</h4>\n              <p>Structure le contenu et lui donne un sens.</p>\n            </div>\n            <div class=\"p-4 border-l-4 border-accent bg-accent/10 my-4 rounded-r-lg\">\n              <h4 class=\"font-bold\">CSS (Les Vêtements)</h4>\n              <p>Style le contenu (couleurs, polices, mise en page).</p>\n            </div>\n            <div class=\"p-4 border-l-4 border-destructive bg-destructive/10 my-4 rounded-r-lg\">\n              <h4 class=\"font-bold\">JavaScript (Le Cerveau)</h4>\n              <p>Rend la page interactive (animations, formulaires dynamiques, etc.).</p>\n            </div>\n            <p>Dans ce cours, nous nous concentrons sur le HTML, la fondation de tout.</p>\n        ",
-    "unlockedBy": "L11M1"
-}
+{}

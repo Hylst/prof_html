@@ -1,10 +1,1 @@
-{
-    "id": "L9M3",
-    "type": "lesson",
-    "title": "L'importance du Titre de la Page pour le SEO",
-    "duration": "7 min",
-    "level": 9,
-    "module": 9,
-    "content": "\n            <p>La balise <strong><code>&lt;title&gt;</code></strong> est l'élément le plus important pour le SEO sur une page.</p>\n            <p>C'est le texte qui s'affiche dans l'onglet du navigateur et comme titre principal dans les résultats de recherche Google. Il doit être unique pour chaque page, concis et décrire précisément le contenu de la page.</p>\n            <div class=\"p-4 border-l-4 border-accent bg-accent/10 my-4 rounded-r-lg\">\n              <h4 class=\"font-bold\">Bonne pratique</h4>\n              <p>Un bon format de titre est : \"Titre de la Page | Nom du Site\".</p>\n            </div>\n        ",
-    "unlockedBy": "L9M2"
-}
+{}

@@ -1,12 +1,1 @@
-{
-    "id": "L2M3",
-    "type": "practice",
-    "title": "Insérer des images",
-    "duration": "10 min",
-    "level": 2,
-    "module": 2,
-    "instructions": "Insérez une image dans la page. Utilisez l'URL 'https://picsum.photos/400/200' pour la source (`src`) et n'oubliez pas l'attribut `alt`.",
-    "initialCode": "<!DOCTYPE html>\n<html>\n  <head>\n    <title>Les Images</title>\n  </head>\n  <body>\n    <h1>Une belle image :</h1>\n    <!-- Votre code d'image ici -->\n  </body>\n</html>",
-    "solution": "<!DOCTYPE html>\n<html>\n  <head>\n    <title>Les Images</title>\n  </head>\n  <body>\n    <h1>Une belle image :</h1>\n    <img src=\"https://picsum.photos/400/200\" alt=\"Une image aléatoire de Picsum Photos\">\n  </body>\n</html>",
-    "unlockedBy": "L2M2"
-}
+{}

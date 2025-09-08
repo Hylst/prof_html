@@ -1,10 +1,1 @@
-{
-    "id": "L3M1",
-    "type": "lesson",
-    "title": "Créer des Listes Ordonnées et Non Ordonnées",
-    "duration": "8 min",
-    "level": 3,
-    "module": 3,
-    "content": "\n            <p>Les listes sont partout sur le web. Il en existe deux types principaux :</p>\n            <p><strong>Les listes non ordonnées (<code>&lt;ul&gt;</code>)</strong> : pour les éléments sans ordre particulier. Chaque élément est une balise <code>&lt;li&gt;</code> (list item).</p>\n            <pre class=\"bg-muted/50 p-4 rounded-lg my-4\"><code class=\"language-html\">&lt;ul&gt;\n  &lt;li&gt;Lait&lt;/li&gt;\n  &lt;li&gt;Pain&lt;/li&gt;\n  &lt;li&gt;Fromage&lt;/li&gt;\n&lt;/ul&gt;</code></pre>\n            <p><strong>Les listes ordonnées (<code>&lt;ol&gt;</code>)</strong> : pour les éléments qui suivent une séquence. Elles sont automatiquement numérotées.</p>\n            <pre class=\"bg-muted/50 p-4 rounded-lg my-4\"><code class=\"language-html\">&lt;ol&gt;\n  &lt;li&gt;Première étape&lt;/li&gt;\n  &lt;li&gt;Deuxième étape&lt;/li&gt;\n  &lt;li&gt;Troisième étape&lt;/li&gt;\n&lt;/ol&gt;</code></pre>\n        ",
-    "unlockedBy": "L2M5"
-}
+{}

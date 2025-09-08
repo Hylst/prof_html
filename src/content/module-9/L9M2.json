@@ -1,12 +1,1 @@
-{
-    "id": "L9M2",
-    "type": "practice",
-    "title": "Ajouter des Métadonnées SEO à une Page",
-    "duration": "10 min",
-    "level": 9,
-    "module": 9,
-    "instructions": "Ajoutez une balise `meta` pour la description dans le `<head>` de la page.",
-    "initialCode": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Ma Page SEO</title>\n  <!-- Votre balise meta ici -->\n</head>\n<body>\n  <h1>Bienvenue</h1>\n</body>\n</html>",
-    "solution": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Ma Page SEO</title>\n  <meta name=\"description\" content=\"Ceci est une page d'exemple pour le SEO.\">\n</head>\n<body>\n  <h1>Bienvenue</h1>\n</body>\n</html>",
-    "unlockedBy": "L9M1"
-}
+{}

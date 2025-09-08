@@ -1,12 +1,1 @@
-{
-    "id": "L4M2",
-    "type": "practice",
-    "title": "Créer un Tableau d'Emploi du Temps",
-    "duration": "12 min",
-    "level": 4,
-    "module": 4,
-    "instructions": "Créez un tableau 2x2. La première ligne doit contenir les en-têtes 'Heure' et 'Activité'. La deuxième ligne doit contenir '9h00' et 'Apprendre le HTML'.",
-    "initialCode": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Mon Emploi du Temps</title>\n</head>\n<body>\n  <h1>Emploi du Temps</h1>\n  <!-- Votre tableau ici -->\n</body>\n</html>",
-    "solution": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Mon Emploi du Temps</title>\n</head>\n<body>\n  <h1>Emploi du Temps</h1>\n  <table>\n    <tr>\n      <th>Heure</th>\n      <th>Activité</th>\n    </tr>\n    <tr>\n      <td>9h00</td>\n      <td>Apprendre le HTML</td>\n    </tr>\n  </table>\n</body>\n</html>",
-    "unlockedBy": "L4M1"
-}
+{}

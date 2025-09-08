@@ -1,10 +1,1 @@
-{
-    "id": "L12M2",
-    "type": "lesson",
-    "title": "Exemples d'Intégration HTML",
-    "duration": "10 min",
-    "level": 12,
-    "module": 12,
-    "content": "\n            <p>Même sans JavaScript, HTML permet des intégrations simples :</p>\n            <ul>\n                <li><strong>Intégration de Vidéo (YouTube)</strong> : YouTube fournit un code <code>&lt;iframe&gt;</code> à copier-coller pour intégrer une vidéo directement dans votre page.</li>\n                <li><strong>Intégration de Carte (Google Maps)</strong> : Comme nous l'avons vu, Google Maps permet d'intégrer des cartes via <code>&lt;iframe&gt;</code>.</li>\n                <li><strong>Boutons de Partage Social</strong> : Des services comme Twitter ou Facebook offrent des bouts de code HTML/JavaScript pour ajouter des boutons \"Partager\" ou \"J'aime\".</li>\n            </ul>\n            <p>Ces intégrations sont des formes simples d'utilisation d'API, où le service externe vous fournit le code HTML nécessaire.</p>\n        ",
-    "unlockedBy": "L12M1"
-}
+{}

@@ -1,14 +1,1 @@
-{
-    "id": "L2M5",
-    "type": "quiz",
-    "title": "Quiz : Liens et Images",
-    "duration": "5 min",
-    "level": 2,
-    "module": 2,
-    "questions": [
-        { "question": "Quel attribut de la balise <a> spécifie l'URL de destination ?", "options": ["link", "src", "href", "url"], "correctAnswer": 2 },
-        { "question": "La balise <img> est-elle une balise auto-fermante ?", "options": ["Oui", "Non"], "correctAnswer": 0 },
-        { "question": "Pourquoi l'attribut `alt` est-il important pour les images ?", "options": ["Pour le style", "Pour l'accessibilité et le SEO", "Pour la vitesse de chargement", "Il n'est pas important"], "correctAnswer": 1 }
-    ],
-    "unlockedBy": "L2M4"
-}
+{}

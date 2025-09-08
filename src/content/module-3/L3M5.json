@@ -1,14 +1,1 @@
-{
-    "id": "L3M5",
-    "type": "quiz",
-    "title": "Quiz : Listes et Sémantique",
-    "duration": "5 min",
-    "level": 3,
-    "module": 3,
-    "questions": [
-        { "question": "Quelle balise utiliser pour une liste d'instructions numérotées ?", "options": ["<ul>", "<list>", "<ol>", "<li>"], "correctAnswer": 2 },
-        { "question": "Quelle balise sémantique contient le contenu principal de la page ?", "options": ["<section>", "<main>", "<article>", "<header>"], "correctAnswer": 1 },
-        { "question": "La balise <nav> est généralement placée à l'intérieur de la balise...", "options": ["<footer>", "<main>", "<header>", "<nav> ne va dans aucune autre balise"], "correctAnswer": 2 }
-    ],
-    "unlockedBy": "L3M4"
-}
+{}

@@ -1,14 +1,1 @@
-{
-    "id": "L8M5",
-    "type": "quiz",
-    "title": "Quiz : Multimédia",
-    "duration": "5 min",
-    "level": 8,
-    "module": 8,
-    "questions": [
-        { "question": "Quelle balise est utilisée pour intégrer de l'audio ?", "options": ["<sound>", "<mp3>", "<media>", "<audio>"], "correctAnswer": 3 },
-        { "question": "Quel attribut affiche les contrôles de lecture pour une vidéo ?", "options": ["controls", "player", "show", "ui"], "correctAnswer": 0 },
-        { "question": "La balise `<iframe>` sert à :", "options": ["Créer une image", "Intégrer une autre page web", "Créer une animation", "Jouer un son"], "correctAnswer": 1 }
-    ],
-    "unlockedBy": "L8M4"
-}
+{}

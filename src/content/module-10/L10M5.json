@@ -1,14 +1,1 @@
-{
-    "id": "L10M5",
-    "type": "quiz",
-    "title": "Quiz : Responsive HTML",
-    "duration": "5 min",
-    "level": 10,
-    "module": 10,
-    "questions": [
-        { "question": "Quelle balise meta est essentielle pour le responsive design ?", "options": ["<meta name='responsive'>", "<meta name='viewport'>", "<meta name='mobile'>", "<meta name='screen'>"], "correctAnswer": 1 },
-        { "question": "Pour servir différentes images selon la taille de l'écran, on utilise...", "options": ["<img> avec srcset", "<responsive-img>", "<picture>", "Les deux réponses A et C"], "correctAnswer": 3 },
-        { "question": "Que signifie `width=device-width` dans la balise viewport ?", "options": ["La page aura une largeur fixe", "La largeur de la page s'adapte à la largeur de l'écran", "La page sera toujours de 1024px", "Cela ne concerne que les ordinateurs"], "correctAnswer": 1 }
-    ],
-    "unlockedBy": "L10M4"
-}
+{}

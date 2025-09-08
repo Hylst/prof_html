@@ -1,10 +1,1 @@
-{
-    "id": "L12M1",
-    "type": "lesson",
-    "title": "Introduction aux API Web",
-    "duration": "15 min",
-    "level": 12,
-    "module": 12,
-    "content": "\n            <p>Une <strong>API</strong> (Application Programming Interface) est une manière pour différents programmes de communiquer entre eux.</p>\n            <p>Sur le web, cela signifie souvent qu'un site (le client) peut demander des données à un service externe (le serveur d'API). Par exemple, une application météo utilise une API pour obtenir les prévisions d'un service météorologique.</p>\n            <p>L'interaction se fait généralement avec JavaScript (via des requêtes HTTP comme Fetch), mais le HTML est souvent utilisé pour afficher les données récupérées ou pour intégrer des widgets fournis par des services tiers via des `iframe` ou des scripts.</p>\n        ",
-    "unlockedBy": "L11M3"
-}
+{}
