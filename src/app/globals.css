@@ -77,7 +77,11 @@
   
   .prose {
     h2 {
-        @apply border-b-2 border-primary pb-2;
+        @apply border-b-2 border-primary pb-2 mt-8 mb-4;
+    }
+
+    p {
+        @apply mb-4;
     }
 
     /* Style for inline code snippets */
