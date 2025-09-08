@@ -18,6 +18,7 @@ import BoxModelDiagram from './diagrams/box-model-diagram';
 import HtmlTagDiagram from './diagrams/html-tag-diagram';
 import InfoBlock from './info-block';
 import ZoomBlock from './zoom-block';
+import { useEffect, useState, useMemo } from 'react';
 
 type LessonViewProps = {
     lesson: Lesson | undefined;
@@ -30,7 +31,10 @@ const DICTIONARY = {
 
 // A simple parser to transform the lesson content HTML into React components
 function parseContent(htmlString: string) {
-    if (typeof window === 'undefined') return [];
+    if (typeof window === 'undefined') {
+        // Return a placeholder or empty array on the server
+        return [];
+    }
     
     const parser = new DOMParser();
     const doc = parser.parseFromString(htmlString, 'text/html');
@@ -88,6 +92,18 @@ function parseContent(htmlString: string) {
 
 
 export default function LessonView({ lesson }: LessonViewProps) {
+    const [isClient, setIsClient] = useState(false);
+
+    useEffect(() => {
+        setIsClient(true);
+    }, []);
+
+    const contentNodes = useMemo(() => {
+        if (!lesson?.content) return [];
+        return parseContent(lesson.content);
+    }, [lesson?.content]);
+
+
     if (!lesson) {
         return (
              <Alert variant="destructive">
@@ -114,7 +130,7 @@ export default function LessonView({ lesson }: LessonViewProps) {
                     <CardTitle className="font-headline text-3xl gradient-text">{lesson.title}</CardTitle>
                 </CardHeader>
                 <CardContent className="prose prose-sm max-w-none dark:prose-invert">
-                    {lesson.content ? parseContent(lesson.content) : null}
+                    {isClient ? contentNodes : <div className='min-h-[20rem] animate-pulse rounded-lg bg-muted'/>}
                 </CardContent>
             </Card>
        )
