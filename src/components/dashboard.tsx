@@ -22,7 +22,7 @@ export default function Dashboard() {
             <CardDescription>Continuez là où vous vous êtes arrêté et maîtrisez les fondamentaux.</CardDescription>
         </CardHeader>
         <CardContent>
-            <p>Chaque page HTML a besoin d'une structure de base. Cela inclut les balises `<!DOCTYPE>`, `<html>`, `<head>`, et `<body>`. Apprenez à créer une page simple "Bonjour, le Monde !".</p>
+            <p>Chaque page HTML a besoin d'une structure de base. Cela inclut les balises `&lt;!DOCTYPE&gt;`, `&lt;html&gt;`, `&lt;head&gt;`, et `&lt;body&gt;`. Apprenez à créer une page simple "Bonjour, le Monde !".</p>
         </CardContent>
         <CardFooter>
             <Button asChild>
