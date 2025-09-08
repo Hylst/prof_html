@@ -6,14 +6,13 @@ import {
   Sidebar,
   SidebarHeader,
   SidebarContent,
-  SidebarTrigger,
   SidebarMenu,
   SidebarMenuItem,
   SidebarMenuButton,
   SidebarFooter,
   SidebarInset,
+  SidebarTrigger,
 } from "@/components/ui/sidebar";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import {
   LayoutDashboard,
   BookOpen,
@@ -25,7 +24,6 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Button } from "../ui/button";
 
 const navItems = [
     { href: "/", label: "Tableau de Bord", icon: LayoutDashboard },
@@ -82,7 +80,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
 
   return (
     <SidebarProvider>
-      <Sidebar>
+      <Sidebar collapsible="offcanvas">
         <SidebarHeader>
           <Logo />
         </SidebarHeader>
@@ -120,18 +118,16 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
         </SidebarFooter>
       </Sidebar>
       <SidebarInset>
-        <header className="sticky top-0 z-30 flex h-14 items-center justify-between border-b bg-background/80 px-4 backdrop-blur-sm sm:justify-end md:px-6">
-          <SidebarTrigger>
-            <Menu/>
-          </SidebarTrigger>
-          <Avatar>
-            <AvatarImage src="https://picsum.photos/100/100" data-ai-hint="profile person" />
-            <AvatarFallback>U</AvatarFallback>
-          </Avatar>
-        </header>
-        <main className="flex-1 overflow-y-auto p-4 md:p-6">
-            {children}
-        </main>
+        <div className="relative flex-1">
+          <header className="absolute top-0 left-0 p-4 z-40 md:hidden">
+              <SidebarTrigger>
+                  <Menu/>
+              </SidebarTrigger>
+          </header>
+          <main className="flex-1 overflow-y-auto p-4 pt-16 md:p-6 md:pt-6">
+              {children}
+          </main>
+        </div>
       </SidebarInset>
     </SidebarProvider>
   );
