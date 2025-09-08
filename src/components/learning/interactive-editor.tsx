@@ -102,6 +102,13 @@ export default function InteractiveEditor({ initialCode, solution, lessonId }: P
       </div>
 
       <div className="flex flex-col gap-4">
+        {isLoading && (
+          <Alert>
+            <Loader2 className="h-4 w-4 animate-spin" />
+            <AlertTitle className="font-headline">Le Mentor IA réfléchit...</AlertTitle>
+            <AlertDescription>Veuillez patienter pendant l'analyse de votre code.</AlertDescription>
+          </Alert>
+        )}
         {feedback && (
           <Alert>
             <Lightbulb className="h-4 w-4" />

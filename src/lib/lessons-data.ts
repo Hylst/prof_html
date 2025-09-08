@@ -8,15 +8,18 @@ export type Lesson = {
   instructions: string;
   initialCode: string;
   solution: string;
+  unlockedBy?: string;
 };
 
 export type Module = {
   title: string;
-  lessons: Omit<Lesson, 'level'|'module'>[];
-  unlockedBy?: string; // ID of the lesson that unlocks this module
+  moduleNumber: number;
+  lessons: Omit<Lesson, 'level'|'module'|'unlockedBy'>[];
+  unlockedBy?: string;
 };
 
 export const lessonsData: Lesson[] = [
+    // Module 1
     {
         id: 'L1M1',
         title: 'Fondations : Structure de Base',
@@ -69,8 +72,10 @@ export const lessonsData: Lesson[] = [
     <h1>Mon Premier Titre</h1>
     <p>Ceci est mon premier paragraphe en HTML.</p>
   </body>
-</html>`
+</html>`,
+        unlockedBy: 'L1M1',
     },
+    // Module 2
     {
         id: 'L2M1',
         title: 'Créer des hyperliens',
@@ -95,30 +100,80 @@ export const lessonsData: Lesson[] = [
   <body>
     <p><a href="https://www.google.com">Visitez Google</a></p>
   </body>
-</html>`
+</html>`,
+        unlockedBy: 'L1M2'
+    },
+     {
+        id: 'L2M2',
+        title: 'Insérer des images',
+        duration: '10 min',
+        level: 2,
+        module: 2,
+        instructions: "Insérez une image dans la page. Utilisez l'URL 'https://picsum.photos/400/200' pour la source.",
+        initialCode: `<!DOCTYPE html>
+<html>
+  <head>
+    <title>Les Images</title>
+  </head>
+  <body>
+    <h1>Une belle image :</h1>
+    <!-- Votre code d'image ici -->
+  </body>
+</html>`,
+        solution: `<!DOCTYPE html>
+<html>
+  <head>
+    <title>Les Images</title>
+  </head>
+  <body>
+    <h1>Une belle image :</h1>
+    <img src="https://picsum.photos/400/200" alt="Une image aléatoire de Picsum Photos">
+  </body>
+</html>`,
+        unlockedBy: 'L2M1'
+    },
+    {
+        id: 'L2M3',
+        title: 'Attributs d\'image pour l\'accessibilité',
+        duration: '8 min',
+        level: 2,
+        module: 2,
+        instructions: "Ajoutez un attribut `alt` à l'image avec une description appropriée. C'est crucial pour l'accessibilité !",
+        initialCode: `<!DOCTYPE html>
+<html>
+  <head>
+    <title>Accessibilité des Images</title>
+  </head>
+  <body>
+    <img src="https://picsum.photos/400/200">
+  </body>
+</html>`,
+        solution: `<!DOCTYPE html>
+<html>
+  <head>
+    <title>Accessibilité des Images</title>
+  </head>
+  <body>
+    <img src="https://picsum.photos/400/200" alt="Image aléatoire provenant de Picsum Photos">
+  </body>
+</html>`,
+        unlockedBy: 'L2M2'
     }
 ];
 
-export const modulesData: Module[] = [
-  {
-    title: 'Module 1 : Les Fondations du HTML',
-    lessons: [
-      { id: 'L1M1', title: 'Introduction à HTML', duration: '5 min' },
-      { id: 'L1M2', title: 'Structure de base d\'une page', duration: '10 min' },
-    ],
-  },
-  {
-    title: 'Module 2 : Liens et Images',
-    unlockedBy: 'L1M2', // Unlocked after completing the last lesson of module 1
-    lessons: [
-      { id: 'L2M1', title: 'Créer des hyperliens', duration: '7 min' },
-      { id: 'L2M2', title: 'Insérer des images', duration: '10 min' },
-      { id: 'L2M3', title: 'Attributs d\'image pour l\'accessibilité', duration: '8 min' },
-    ],
-  },
-   {
-    title: 'Module 3 : Listes et Tableaux',
-    unlockedBy: 'L2M3',
-    lessons: [],
-  },
+const moduleDefinitions: Omit<Module, 'lessons'>[] = [
+    { title: 'Module 1 : Les Fondations du HTML', moduleNumber: 1 },
+    { title: 'Module 2 : Liens et Images', moduleNumber: 2, unlockedBy: 'L1M2' },
+    { title: 'Module 3 : Listes et Tableaux', moduleNumber: 3, unlockedBy: 'L2M3' },
 ];
+
+export const modulesData: Module[] = moduleDefinitions.map(moduleDef => {
+    const moduleLessons = lessonsData
+        .filter(lesson => lesson.module === moduleDef.moduleNumber)
+        .map(({ id, title, duration }) => ({ id, title, duration }));
+    
+    return {
+        ...moduleDef,
+        lessons: moduleLessons,
+    };
+});
