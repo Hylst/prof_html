@@ -521,6 +521,165 @@ export const lessonsData: Lesson[] = [
   Votre navigateur ne supporte pas la balise vidéo.
 </video>`,
         unlockedBy: 'L8M1'
+    },
+    // Module 9: SEO & Métadonnées
+    {
+        id: 'L9M1',
+        type: 'lesson',
+        title: 'Introduction au SEO',
+        duration: '15 min',
+        level: 9,
+        module: 9,
+        content: "<p>Le SEO (Search Engine Optimization) est l'art d'optimiser votre site pour qu'il soit mieux classé dans les moteurs de recherche comme Google. Un bon HTML est la base d'un bon SEO. Cela inclut l'utilisation de balises de titre pertinentes (<code>&lt;title&gt;</code>), de méta-descriptions et d'un HTML sémantique propre.</p>",
+        unlockedBy: 'L8M2'
+    },
+    {
+        id: 'L9M2',
+        type: 'practice',
+        title: 'Ajouter des Méta-balises',
+        duration: '10 min',
+        level: 9,
+        module: 9,
+        instructions: "Ajoutez une balise meta `description` à votre page avec un contenu descriptif.",
+        initialCode: `<!DOCTYPE html>
+<html>
+<head>
+  <title>Ma Page Optimisée</title>
+  <!-- Votre meta description ici -->
+</head>
+<body>
+  <h1>Contenu de la Page</h1>
+</body>
+</html>`,
+        solution: `<!DOCTYPE html>
+<html>
+<head>
+  <title>Ma Page Optimisée</title>
+  <meta name="description" content="Ceci est une page d'exemple pour apprendre le SEO en HTML.">
+</head>
+<body>
+  <h1>Contenu de la Page</h1>
+</body>
+</html>`,
+        unlockedBy: 'L9M1'
+    },
+    {
+        id: 'L9M3',
+        type: 'quiz',
+        title: 'Quiz : SEO et HTML',
+        duration: '5 min',
+        level: 9,
+        module: 9,
+        questions: [
+            { question: "À quoi sert la balise `<meta name=\"description\">` ?", options: ["À afficher une description sur la page", "À fournir un résumé pour les moteurs de recherche", "À cacher la page de Google", "À styliser le texte"], correctAnswer: 1 },
+            { question: "La balise `<title>` est-elle importante pour le SEO ?", options: ["Non, elle n'est pas visible", "Oui, c'est un des facteurs les plus importants", "Seulement pour les images", "Non, seuls les `<h1>` comptent"], correctAnswer: 1 }
+        ],
+        unlockedBy: 'L9M2'
+    },
+    // Module 10: Responsive Design
+    {
+        id: 'L10M1',
+        type: 'lesson',
+        title: 'Principes du Responsive Design',
+        duration: '15 min',
+        level: 10,
+        module: 10,
+        content: "<p>Le responsive design vise à créer des pages web qui s'affichent bien sur tous les appareils (ordinateurs, tablettes, mobiles). En HTML, la première étape est d'inclure la balise meta `viewport`, qui indique au navigateur comment contrôler les dimensions et l'échelle de la page.</p>",
+        unlockedBy: 'L9M3'
+    },
+    {
+        id: 'L10M2',
+        type: 'practice',
+        title: 'La Méta-balise Viewport',
+        duration: '5 min',
+        level: 10,
+        module: 10,
+        instructions: "Ajoutez la méta-balise `viewport` essentielle pour le responsive design dans la section `<head>`.",
+        initialCode: `<!DOCTYPE html>
+<html>
+<head>
+  <title>Ma Page Responsive</title>
+</head>
+<body>
+  <h1>Contenu</h1>
+</body>
+</html>`,
+        solution: `<!DOCTYPE html>
+<html>
+<head>
+  <title>Ma Page Responsive</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <h1>Contenu</h1>
+</body>
+</html>`,
+        unlockedBy: 'L10M1'
+    },
+    {
+        id: 'L10M3',
+        type: 'practice',
+        title: 'Images responsives avec `<picture>`',
+        duration: '15 min',
+        level: 10,
+        module: 10,
+        instructions: "Utilisez la balise `<picture>` pour servir différentes images en fonction de la taille de l'écran. (Pour cet exercice, nous allons simuler avec des `min-width`, même si les images sont les mêmes).",
+        initialCode: `<!-- Affichez une image responsive -->`,
+        solution: `<picture>
+  <source media="(min-width: 650px)" srcset="https://picsum.photos/600/400">
+  <source media="(min-width: 465px)" srcset="https://picsum.photos/400/300">
+  <img src="https://picsum.photos/300/200" alt="Image responsive">
+</picture>`,
+        unlockedBy: 'L10M2'
+    },
+    // Module 11: Comment le Web Fonctionne
+    {
+        id: 'L11M1',
+        type: 'lesson',
+        title: 'Client, Serveur et HTTP',
+        duration: '15 min',
+        level: 11,
+        module: 11,
+        content: "<p>Le Web fonctionne sur un modèle client-serveur. Votre navigateur (le client) envoie une requête (via HTTP) à un serveur, qui est un ordinateur stockant les sites web. Le serveur renvoie alors les fichiers (HTML, CSS, JS) au client, qui les affiche. C'est la base de toute navigation sur le web !</p>",
+        unlockedBy: 'L10M3'
+    },
+    {
+        id: 'L11M2',
+        type: 'quiz',
+        title: 'Quiz : Concepts du Web',
+        duration: '5 min',
+        level: 11,
+        module: 11,
+        questions: [
+            { question: "Dans le modèle client-serveur, qu'est-ce que le navigateur ?", options: ["Le serveur", "Le client", "Le protocole", "Le réseau"], correctAnswer: 1 },
+            { question: "Que signifie HTTP ?", options: ["HyperText Transfer Protocol", "Home Tool Transfer Protocol", "HyperText Translation Protocol", "HyperText Type Protocol"], correctAnswer: 0 }
+        ],
+        unlockedBy: 'L11M1'
+    },
+    // Module 12: API et Intégrations
+    {
+        id: 'L12M1',
+        type: 'lesson',
+        title: 'Intégrer du Contenu Externe',
+        duration: '10 min',
+        level: 12,
+        module: 12,
+        content: "<p>HTML permet d'intégrer facilement du contenu provenant d'autres sites en utilisant des balises comme <code>&lt;iframe&gt;</code>. Cela est couramment utilisé pour intégrer des cartes (Google Maps), des vidéos (YouTube), ou des publications de réseaux sociaux.</p>",
+        unlockedBy: 'L11M2'
+    },
+    {
+        id: 'L12M2',
+        type: 'practice',
+        title: 'Intégrer une Carte avec `<iframe>`',
+        duration: '10 min',
+        level: 12,
+        module: 12,
+        instructions: "Intégrez une carte Google Maps en utilisant un `<iframe>`. Utilisez le code d'intégration fourni.",
+        initialCode: `<h1>Notre Emplacement</h1>
+<!-- Votre iframe ici -->`,
+        solution: `<h1>Notre Emplacement</h1>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2625.00143837397!2d2.292292615674391!3d48.85837007928746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1672526848281!5m2!1sfr!2sfr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`,
+        unlockedBy: 'L12M1'
     }
 ];
 
@@ -532,7 +691,11 @@ const moduleDefinitions: Omit<Module, 'lessons'>[] = [
     { title: 'Module 5 : Formulaires Interactifs - Partie 1', moduleNumber: 5, unlockedBy: 'L4M3' },
     { title: 'Module 6 : Formulaires Interactifs - Partie 2', moduleNumber: 6, unlockedBy: 'L5M2' },
     { title: 'Module 7 : HTML Sémantique pour la Structure', moduleNumber: 7, unlockedBy: 'L6M2' },
-    { title: 'Module 8 : Multimédia et Finalisation', moduleNumber: 8, unlockedBy: 'L7M2' }
+    { title: 'Module 8 : Multimédia et Finalisation', moduleNumber: 8, unlockedBy: 'L7M2' },
+    { title: 'Module 9 : Introduction au SEO et aux Métadonnées', moduleNumber: 9, unlockedBy: 'L8M2'},
+    { title: 'Module 10 : Les Bases du Responsive Design en HTML', moduleNumber: 10, unlockedBy: 'L9M3'},
+    { title: 'Module 11 : Le Web, Comment Ça Marche ?', moduleNumber: 11, unlockedBy: 'L10M3'},
+    { title: 'Module 12 : API et Intégrations HTML', moduleNumber: 12, unlockedBy: 'L11M2'}
 ];
 
 export const modulesData: Module[] = moduleDefinitions.map(moduleDef => {
