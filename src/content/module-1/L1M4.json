@@ -1,0 +1,14 @@
+{
+    "id": "L1M4",
+    "type": "quiz",
+    "title": "Quiz : Les bases du HTML",
+    "duration": "5 min",
+    "level": 1,
+    "module": 1,
+    "questions": [
+        { "question": "Que signifie HTML ?", "options": ["Hyper Tool Markup Language", "HyperText Markup Language", "High Tech Modern Language", "HyperText Makeup Language"], "correctAnswer": 1 },
+        { "question": "Quelle balise est utilisée pour le plus grand titre ?", "options": ["<h6>", "<heading>", "<h1>", "<head>"], "correctAnswer": 2 },
+        { "question": "À quoi sert la balise `<body>` ?", "options": ["Elle contient les méta-informations", "Elle contient tout le contenu visible de la page", "Elle définit le titre de la page", "Elle n'est pas obligatoire"], "correctAnswer": 1 }
+    ],
+    "unlockedBy": "L1M3"
+}

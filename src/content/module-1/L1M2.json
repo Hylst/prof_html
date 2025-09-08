@@ -1,0 +1,12 @@
+{
+    "id": "L1M2",
+    "type": "practice",
+    "title": "Fondations : Structure de Base",
+    "duration": "10 min",
+    "level": 1,
+    "module": 1,
+    "instructions": "Le document HTML de base a besoin d'une structure ! Ajoutez une balise `<h1>` avec le texte 'Bonjour, le Monde !' dans le `<body>` pour compléter le défi.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n  <head>\n    <title>Ma Première Page</title>\n  </head>\n  <body>\n    <!-- Votre code ici -->\n  </body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n  <head>\n    <title>Ma Première Page</title>\n  </head>\n  <body>\n    <h1>Bonjour, le Monde !</h1>\n  </body>\n</html>",
+    "unlockedBy": "L1M1"
+}

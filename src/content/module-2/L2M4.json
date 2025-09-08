@@ -1,0 +1,12 @@
+{
+    "id": "L2M4",
+    "type": "practice",
+    "title": "Projet : Créer une page \"À propos\"",
+    "duration": "15 min",
+    "level": 2,
+    "module": 2,
+    "instructions": "Créez une page simple avec un titre, un paragraphe de présentation, une image et un lien vers un site externe.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<head>\n  <title>À Propos de Moi</title>\n</head>\n<body>\n  <!-- Titre, paragraphe, image et lien ici -->\n</body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n<head>\n  <title>À Propos de Moi</title>\n</head>\n<body>\n  <h1>À Propos de Moi</h1>\n  <p>Je suis en train d'apprendre le HTML et c'est génial !</p>\n  <img src=\"https://picsum.photos/300/200\" alt=\"Une image de bureau avec un ordinateur\">\n  <p>Visitez mon portfolio sur <a href=\"#\">ce lien</a>.</p>\n</body>\n</html>",
+    "unlockedBy": "L2M3"
+}
