@@ -9,8 +9,8 @@ import { Award, ShieldCheck, Zap } from 'lucide-react';
 
 const badges = [
   {
-    name: 'Semantic Master',
-    description: 'Mastered the use of semantic HTML5 tags.',
+    name: 'Maître Sémantique',
+    description: 'Maîtrise de l\'utilisation des balises sémantiques HTML5.',
     icon: (
       <svg
         width="24"
@@ -45,18 +45,18 @@ const badges = [
     ),
   },
   {
-    name: 'Accessibility Hero',
-    description: 'Completed all accessibility challenges.',
+    name: 'Héros de l\'Accessibilité',
+    description: 'A terminé tous les défis d\'accessibilité.',
     icon: <ShieldCheck className="text-primary" />,
   },
   {
-    name: 'Performance Pro',
-    description: 'Achieved a perfect score on performance optimization.',
+    name: 'Pro de la Performance',
+    description: 'A obtenu un score parfait en optimisation des performances.',
     icon: <Zap className="text-primary" />,
   },
   {
-    name: 'Project Starter',
-    description: 'Completed your first project.',
+    name: 'Démarreur de Projet',
+    description: 'A terminé votre premier projet.',
     icon: <Award className="text-primary" />,
   },
 ];
@@ -65,7 +65,7 @@ export default function BadgesCard() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Your Badges</CardTitle>
+        <CardTitle>Vos Badges</CardTitle>
       </CardHeader>
       <CardContent>
         <TooltipProvider>

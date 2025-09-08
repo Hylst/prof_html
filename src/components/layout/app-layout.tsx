@@ -1,4 +1,3 @@
-
 "use client";
 
 import {
@@ -26,13 +25,13 @@ import { usePathname } from "next/navigation";
 import { Button } from "../ui/button";
 
 const navItems = [
-    { href: "/", label: "Dashboard", icon: LayoutDashboard },
-    { href: "/lessons", label: "Lessons", icon: BookOpen },
+    { href: "/", label: "Tableau de Bord", icon: LayoutDashboard },
+    { href: "/lessons", label: "Leçons", icon: BookOpen },
 ];
 
 const footerNavItems = [
-    { href: "/profile", label: "Profile", icon: User },
-    { href: "/settings", label: "Settings", icon: Settings },
+    { href: "/profile", label: "Profil", icon: User },
+    { href: "/settings", label: "Paramètres", icon: Settings },
 ];
 
 function Logo() {
@@ -68,7 +67,7 @@ function Logo() {
                     strokeLinejoin="round"
                 ></path>
             </svg>
-            <h1 className="font-headline text-lg font-bold">HTML Mastery</h1>
+            <h1 className="font-headline text-lg font-bold">Maîtrise HTML</h1>
         </Link>
     )
 }

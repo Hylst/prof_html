@@ -4,15 +4,15 @@ import AppLayout from '@/components/layout/app-layout';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'HTML Mastery PWA',
-  description: 'An interactive PWA to master HTML with gamification and AI-powered learning.',
+  title: 'Maîtrise HTML PWA',
+  description: 'Une PWA interactive pour maîtriser HTML avec gamification et apprentissage par IA.',
   manifest: '/manifest.json',
 };
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#E6E0F5' },
-    { media: '(prefers-color-scheme: dark)', color: '#0f0f23' },
+    { media: '(prefers-color-scheme: light)', color: '#f7f8fa' },
+    { media: '(prefers-color-scheme: dark)', color: '#1e1f29' },
   ],
 };
 
@@ -22,7 +22,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="fr" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link

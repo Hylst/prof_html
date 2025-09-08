@@ -37,10 +37,10 @@ export default function InteractiveEditor({ initialCode, solution }: Props) {
       const result = await peerReviewSimulation({ htmlCode: code });
       setFeedback(result.feedback);
     } catch (error) {
-      console.error("Error getting feedback:", error);
+      console.error("Erreur lors de la récupération des commentaires:", error);
       toast({
-        title: "Error",
-        description: "Failed to get AI feedback. Please try again.",
+        title: "Erreur",
+        description: "Échec de l'obtention des commentaires de l'IA. Veuillez réessayer.",
         variant: "destructive",
       });
     }
@@ -51,15 +51,15 @@ export default function InteractiveEditor({ initialCode, solution }: Props) {
     // Simple validation by trimming whitespace
     if (code.trim().replace(/\s+/g, '') === solution.trim().replace(/\s+/g, '')) {
       toast({
-        title: "Success!",
-        description: "Great job! You've passed the challenge.",
+        title: "Succès !",
+        description: "Bravo ! Vous avez réussi le défi.",
         className: 'bg-green-500 text-white',
       });
       playSuccessSound();
     } else {
       toast({
-        title: "Not quite...",
-        description: "Your code doesn't match the solution. Keep trying!",
+        title: "Pas tout à fait...",
+        description: "Votre code ne correspond pas à la solution. Continuez d'essayer !",
         variant: "destructive",
       });
       playErrorSound();
@@ -73,13 +73,13 @@ export default function InteractiveEditor({ initialCode, solution }: Props) {
           <CardContent className="p-4">
             <div className="mb-4 flex items-center gap-2 text-muted-foreground">
                 <Terminal />
-                <h3 className="font-headline font-semibold">Your Code</h3>
+                <h3 className="font-headline font-semibold">Votre Code</h3>
             </div>
             <Textarea
               value={code}
               onChange={(e) => setCode(e.target.value)}
               className="h-[300px] min-h-[300px] resize-none font-code text-sm"
-              placeholder="Write your HTML here..."
+              placeholder="Écrivez votre HTML ici..."
             />
             <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:justify-between">
               <Button onClick={handleGetFeedback} disabled={isLoading} variant="secondary">
@@ -88,9 +88,9 @@ export default function InteractiveEditor({ initialCode, solution }: Props) {
                 ) : (
                   <Sparkles className="mr-2 h-4 w-4" />
                 )}
-                Get AI Feedback
+                Obtenir l'avis de l'IA
               </Button>
-              <Button onClick={handleSubmit}>Submit Code</Button>
+              <Button onClick={handleSubmit}>Soumettre le Code</Button>
             </div>
           </CardContent>
         </Card>
@@ -100,19 +100,19 @@ export default function InteractiveEditor({ initialCode, solution }: Props) {
         {feedback && (
           <Alert>
             <Lightbulb className="h-4 w-4" />
-            <AlertTitle className="font-headline">AI Mentor Feedback</AlertTitle>
+            <AlertTitle className="font-headline">Avis du Mentor IA</AlertTitle>
             <AlertDescription>{feedback}</AlertDescription>
           </Alert>
         )}
         <Card className="flex-grow">
           <CardContent className="p-0">
              <div className="p-4 flex items-center gap-2 text-muted-foreground border-b">
-                <h3 className="font-headline font-semibold">Live Preview</h3>
+                <h3 className="font-headline font-semibold">Aperçu en Direct</h3>
             </div>
             {hydrated ? (
                 <iframe
                     srcDoc={code}
-                    title="Live Preview"
+                    title="Aperçu en Direct"
                     sandbox="allow-scripts"
                     className="h-[300px] w-full"
                 />
