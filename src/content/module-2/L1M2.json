@@ -1,0 +1,8 @@
+{
+    "type": "lesson",
+    "title": "Créer des Liens Hypertextes",
+    "duration": "10 min",
+    "level": 2,
+    "module": 2,
+    "content": "<h2>L'Art de Lier les Pages</h2><p>Les liens sont au cœur du web ! On les crée avec la balise <code>&lt;a&gt;</code> (ancre). L'attribut le plus important est <code>href</code>, qui spécifie l'URL de destination.</p><pre><code>&lt;a href=\"https://www.google.com\"&gt;Visitez Google&lt;/a&gt;</code></pre><p>On peut aussi faire des liens vers d'autres pages de notre propre site (liens relatifs) :</p><pre><code>&lt;a href=\"/a-propos.html\"&gt;À propos de nous&lt;/a&gt;</code></pre>"
+}

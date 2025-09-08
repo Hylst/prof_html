@@ -1,0 +1,11 @@
+{
+    "type": "practice",
+    "title": "Pratique : Votre Premier Tableau",
+    "duration": "15 min",
+    "level": 4,
+    "module": 4,
+    "unlockedBy": "L1M4",
+    "instructions": "Créez un tableau 2x2. Les en-têtes sont 'Fruit' et 'Couleur'. La première ligne de données contient 'Banane' et 'Jaune'.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Mon Tableau</title>\n  <style>table, th, td { border: 1px solid black; }</style>\n</head>\n<body>\n  <!-- Votre tableau ici -->\n</body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Mon Tableau</title>\n  <style>table, th, td { border: 1px solid black; }</style>\n</head>\n<body>\n  <table>\n    <tr>\n      <th>Fruit</th>\n      <th>Couleur</th>\n    </tr>\n    <tr>\n      <td>Banane</td>\n      <td>Jaune</td>\n    </tr>\n  </table>\n</body>\n</html>"
+}

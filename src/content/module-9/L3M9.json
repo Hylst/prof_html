@@ -1,0 +1,8 @@
+{
+    "type": "lesson",
+    "title": "Open Graph et Titres pour le SEO",
+    "duration": "15 min",
+    "level": 9,
+    "module": 9,
+    "content": "<h2>Optimiser pour les Réseaux Sociaux et le SEO</h2><p>Le protocole <strong>Open Graph</strong> (utilisé par Facebook, Twitter, etc.) permet de contrôler l'apparence de votre page lorsqu'elle est partagée. Il utilise des balises <code>&lt;meta&gt;</code> avec l'attribut <code>property</code>.</p><pre><code>&lt;meta property=\"og:title\" content=\"Titre pour le partage\" /&gt;\n&lt;meta property=\"og:description\" content=\"Description pour le partage\" /&gt;\n&lt;meta property=\"og:image\" content=\"URL_de_l_image_a_afficher\" /&gt;</code></pre><p>De plus, la balise <code>&lt;title&gt;</code> est l'un des éléments les plus importants pour le SEO. Il doit être concis (environ 60 caractères) et descriptif.</p>"
+}

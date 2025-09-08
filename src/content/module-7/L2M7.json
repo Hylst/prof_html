@@ -1,0 +1,11 @@
+{
+    "type": "practice",
+    "title": "Pratique : Structurer un Article",
+    "duration": "20 min",
+    "level": 7,
+    "module": 7,
+    "unlockedBy": "L1M7",
+    "instructions": "Utilisez `<article>`, `<header>`, `<h1>`, `<p>` et `<footer>` pour structurer un article de blog simple.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<body>\n  <!-- Titre de l'article -->\n   Le HTML c'est la vie\n\n  <!-- Contenu -->\n   <p>Le contenu de mon super article.</p>\n\n  <!-- Auteur -->\n   <p>Par Bob</p>\n</body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n<body>\n  <article>\n    <header>\n      <h1>Le HTML c'est la vie</h1>\n    </header>\n    <p>Le contenu de mon super article.</p>\n    <footer>\n      <p>Par Bob</p>\n    </footer>\n  </article>\n</body>\n</html>"
+}

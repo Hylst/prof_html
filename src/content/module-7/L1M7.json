@@ -1,0 +1,8 @@
+{
+    "type": "lesson",
+    "title": "HTML Sémantique Avancé",
+    "duration": "15 min",
+    "level": 7,
+    "module": 7,
+    "content": "<h2>Structurer Avec Précision</h2><p>Au-delà de <code>&lt;header&gt;</code> et <code>&lt;footer&gt;</code>, il existe des balises sémantiques plus spécifiques pour mieux décrire votre contenu :</p><ul><li><code>&lt;article&gt;</code>: Pour un contenu autonome et distribuable (un article de blog, un message de forum).</li><li><code>&lt;section&gt;</code>: Pour un regroupement thématique de contenu, généralement avec un titre.</li><li><code>&lt;aside&gt;</code>: Pour un contenu tangentiellement lié au contenu principal (barre latérale, encarts).</li><li><code>&lt;figure&gt;</code> et <code>&lt;figcaption&gt;</code>: Pour encapsuler une illustration (image, diagramme) et sa légende.</li></ul>"
+}

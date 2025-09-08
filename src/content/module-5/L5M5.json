@@ -1,1 +1,25 @@
-{}
+{
+    "type": "quiz",
+    "title": "Quiz : Formulaires (Partie 1)",
+    "duration": "10 min",
+    "level": 5,
+    "module": 5,
+    "unlockedBy": "L4M5",
+    "questions": [
+        {
+            "question": "Quelle méthode est généralement utilisée pour envoyer des données sensibles via un formulaire ?",
+            "options": ["GET", "POST", "SEND", "DATA"],
+            "correctAnswer": 1
+        },
+        {
+            "question": "Comment lier un <label> à un <input> pour une meilleure accessibilité ?",
+            "options": ["En utilisant le même attribut 'name'", "En plaçant l'<input> dans le <label>", "Avec l'attribut 'for' du label qui correspond à l''id' de l'input", "Avec l'attribut 'link'"],
+            "correctAnswer": 2
+        },
+        {
+            "question": "À quoi sert l'attribut `action` dans une balise `<form>` ?",
+            "options": ["À définir l'animation du formulaire", "À spécifier l'URL qui traitera les données", "À décrire ce que fait le formulaire", "À choisir la méthode d'envoi"],
+            "correctAnswer": 1
+        }
+    ]
+}

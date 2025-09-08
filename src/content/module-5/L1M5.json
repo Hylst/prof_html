@@ -1,0 +1,8 @@
+{
+    "type": "lesson",
+    "title": "Introduction aux Formulaires",
+    "duration": "10 min",
+    "level": 5,
+    "module": 5,
+    "content": "<h2>Collecter des Informations</h2><p>Les formulaires sont essentiels pour l'interactivité. Ils permettent aux utilisateurs de vous envoyer des données. L'élément de base est <code>&lt;form&gt;</code>.</p><p>Les deux attributs principaux de <code>&lt;form&gt;</code> sont :</p><ul><li><code>action</code>: L'URL où envoyer les données du formulaire.</li><li><code>method</code>: La méthode HTTP à utiliser (généralement <code>GET</code> ou <code>POST</code>).</li></ul><pre><code>&lt;form action=\"/inscription\" method=\"post\"&gt;\n  ...\n&lt;/form&gt;</code></pre>"
+}

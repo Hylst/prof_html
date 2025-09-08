@@ -1,1 +1,9 @@
-{}
+{
+    "type": "lesson",
+    "title": "Introduction à la Sémantique",
+    "duration": "15 min",
+    "level": 3,
+    "module": 3,
+    "unlockedBy": "L2M3",
+    "content": "<h2>Donner du Sens à Votre Code</h2><p>Le HTML sémantique consiste à utiliser les balises HTML pour leur signification, et non pour leur apparence. Cela aide les moteurs de recherche et les lecteurs d'écran à comprendre la structure de votre page.</p><p>Au lieu d'utiliser des <code>&lt;div&gt;</code> pour tout, on peut utiliser des balises plus descriptives :</p><ul><li><code>&lt;header&gt;</code>: Pour l'en-tête d'une section ou d'une page.</li><li><code>&lt;footer&gt;</code>: Pour le pied de page.</li><li><code>&lt;main&gt;</code>: Pour le contenu principal et unique de la page.</li><li><code>&lt;nav&gt;</code>: Pour les liens de navigation principaux.</li></ul>"
+}

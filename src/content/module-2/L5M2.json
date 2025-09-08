@@ -1,0 +1,25 @@
+{
+    "type": "quiz",
+    "title": "Quiz : Liens et Images",
+    "duration": "10 min",
+    "level": 2,
+    "module": 2,
+    "unlockedBy": "L4M2",
+    "questions": [
+        {
+            "question": "Quel attribut est essentiel pour définir la destination d'un lien ?",
+            "options": ["src", "link", "href", "dest"],
+            "correctAnswer": 2
+        },
+        {
+            "question": "À quoi sert l'attribut `alt` dans une balise <img> ?",
+            "options": ["À ajouter un titre à l'image", "À définir la largeur de l'image", "À fournir un texte alternatif pour l'accessibilité", "À lier l'image à une autre page"],
+            "correctAnswer": 2
+        },
+        {
+            "question": "La balise <img> est-elle une balise qui a besoin d'une balise fermante (comme </img>) ?",
+            "options": ["Oui, toujours", "Non, jamais", "Seulement si elle est dans un <p>", "Ça dépend du format de l'image"],
+            "correctAnswer": 1
+        }
+    ]
+}

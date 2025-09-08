@@ -1,0 +1,8 @@
+{
+    "type": "lesson",
+    "title": "Plus de Types d'Input",
+    "duration": "15 min",
+    "level": 6,
+    "module": 6,
+    "content": "<h2>Enrichir Vos Formulaires</h2><p>HTML offre de nombreux types d'<code>&lt;input&gt;</code> pour différents besoins :</p><ul><li><code>type=\"password\"</code>: Masque les caractères saisis.</li><li><code>type=\"email\"</code>: Peut déclencher une validation de format d'email par le navigateur.</li><li><code>type=\"number\"</code>: Pour les valeurs numériques.</li><li><code>type=\"date\"</code>: Affiche un sélecteur de date.</li><li><code>type=\"checkbox\"</code>: Pour les options à choix multiples (cocher/décocher).</li><li><code>type=\"radio\"</code>: Pour un choix unique parmi plusieurs options.</li><li><code>type=\"submit\"</code>: Crée un bouton pour envoyer le formulaire.</li></ul>"
+}

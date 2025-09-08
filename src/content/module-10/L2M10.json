@@ -1,0 +1,11 @@
+{
+    "type": "practice",
+    "title": "Pratique : La Balise Viewport",
+    "duration": "10 min",
+    "level": 10,
+    "module": 10,
+    "unlockedBy": "L1M10",
+    "instructions": "Ajoutez la balise `meta viewport` essentielle pour le responsive design dans le `<head>` de la page.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Page Responsive</title>\n  <!-- Votre balise viewport ici -->\n</head>\n<body>\n  <p>Ce texte doit être lisible sur mobile.</p>\n</body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Page Responsive</title>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n</head>\n<body>\n  <p>Ce texte doit être lisible sur mobile.</p>\n</body>\n</html>"
+}

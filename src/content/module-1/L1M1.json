@@ -1,1 +1,8 @@
-{}
+{
+    "type": "lesson",
+    "title": "Introduction à HTML",
+    "duration": "10 min",
+    "level": 1,
+    "module": 1,
+    "content": "<h1>Bienvenue dans le Monde du HTML!</h1><p>HTML (HyperText Markup Language) est le squelette de toutes les pages web. C'est le langage standard pour créer et structurer le contenu d'un site.</p><h2>Qu'est-ce qu'une balise ?</h2><p>HTML utilise des 'balises' pour définir des éléments. Une balise s'ouvre avec <code>&lt;nom-balise&gt;</code> et se ferme avec <code>&lt;/nom-balise&gt;</code>. Tout ce qui se trouve entre ces deux balises est le contenu de l'élément.</p>"
+}

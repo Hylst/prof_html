@@ -1,0 +1,8 @@
+{
+    "type": "lesson",
+    "title": "Les Métadonnées et le <head>",
+    "duration": "15 min",
+    "level": 9,
+    "module": 9,
+    "content": "<h2>Les Cerveaux de la Page</h2><p>La section <code>&lt;head&gt;</code> contient des métadonnées vitales qui ne sont pas affichées directement sur la page, mais sont utilisées par les navigateurs et les moteurs de recherche.</p><ul><li><code>&lt;meta charset=\"UTF-8\"&gt;</code>: Définit l'encodage des caractères, essentiel pour afficher correctement les accents et symboles.</li><li><code>&lt;meta name=\"description\" content=\"...\"&gt;</code>: Une brève description de votre page, souvent utilisée par Google dans les résultats de recherche.</li><li><code>&lt;meta name=\"keywords\" content=\"...\"&gt;</code>: Des mots-clés relatifs à votre contenu (moins important pour le SEO aujourd'hui, mais bon à savoir).</li><li><code>&lt;link rel=\"stylesheet\" href=\"style.css\"&gt;</code>: Pour lier une feuille de style CSS externe.</li></ul>"
+}

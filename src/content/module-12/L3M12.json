@@ -1,0 +1,25 @@
+{
+    "type": "quiz",
+    "title": "Quiz : APIs et Interactivité",
+    "duration": "10 min",
+    "level": 12,
+    "module": 12,
+    "unlockedBy": "L2M12",
+    "questions": [
+        {
+            "question": "Qu'est-ce qu'une API Web permet principalement de faire ?",
+            "options": ["Styliser une page HTML", "Structurer un document", "Échanger des données avec des services externes", "Compiler du code HTML"],
+            "correctAnswer": 2
+        },
+        {
+            "question": "Quel langage est utilisé côté client pour interagir avec les APIs et manipuler le HTML ?",
+            "options": ["HTML", "CSS", "Python", "JavaScript"],
+            "correctAnswer": 3
+        },
+        {
+            "question": "Quel est le format de données le plus couramment utilisé par les APIs web ?",
+            "options": ["XML", "HTML", "JSON", "CSV"],
+            "correctAnswer": 2
+        }
+    ]
+}

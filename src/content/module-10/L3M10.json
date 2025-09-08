@@ -1,0 +1,8 @@
+{
+    "type": "lesson",
+    "title": "Images Fluides et Balise Picture",
+    "duration": "15 min",
+    "level": 10,
+    "module": 10,
+    "content": "<h2>Images Adaptatives</h2><p>Pour que les images ne dépassent pas de leur conteneur sur mobile, une pratique CSS courante est de leur donner `max-width: 100%;` et `height: auto;`.</p><p>Pour aller plus loin, HTML propose la balise <code>&lt;picture&gt;</code>. Elle permet de définir plusieurs sources pour une image, afin que le navigateur choisisse la plus appropriée. C'est idéal pour servir des images de taille différente (et donc de poids différent) selon la taille de l'écran.</p><pre><code>&lt;picture&gt;\n  &lt;source media=\"(min-width: 800px)\" srcset=\"image-large.jpg\"&gt;\n  &lt;source media=\"(min-width: 450px)\" srcset=\"image-medium.jpg\"&gt;\n  &lt;img src=\"image-small.jpg\" alt=\"Description\"&gt;\n&lt;/picture&gt;</code></pre><p>Le navigateur lira les sources de haut en bas et utilisera la première qui correspond. La balise <code>&lt;img&gt;</code> est obligatoire et sert de fallback.</p>"
+}

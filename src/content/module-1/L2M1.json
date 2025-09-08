@@ -1,0 +1,9 @@
+{
+    "type": "lesson",
+    "title": "La Structure de Base d'une Page HTML",
+    "duration": "15 min",
+    "level": 1,
+    "module": 1,
+    "unlockedBy": "L1M1",
+    "content": "<h2>Anatomie d'une Page HTML</h2><p>Toute page HTML a une structure fondamentale. La voici :</p><pre><code>&lt;!DOCTYPE html&gt;\n&lt;html&gt;\n  &lt;head&gt;\n    &lt;title&gt;Titre de la Page&lt;/title&gt;\n  &lt;/head&gt;\n  &lt;body&gt;\n    Contenu visible de la page...\n  &lt;/body&gt;\n&lt;/html&gt;</code></pre><ul><li><code>&lt;!DOCTYPE html&gt;</code>: Définit le type de document. C'est la première chose à mettre.</li><li><code>&lt;html&gt;</code>: L'élément racine qui englobe tout le contenu.</li><li><code>&lt;head&gt;</code>: Contient les méta-informations (titre, styles, scripts...). Non visible directement.</li><li><code>&lt;body&gt;</code>: Contient tout le contenu visible de la page.</li></ul>"
+}

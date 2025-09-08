@@ -1,0 +1,25 @@
+{
+    "type": "quiz",
+    "title": "Quiz : Fondations du HTML",
+    "duration": "10 min",
+    "level": 1,
+    "module": 1,
+    "unlockedBy": "L3M1",
+    "questions": [
+        {
+            "question": "Quelle balise est utilisée pour le plus grand titre ?",
+            "options": ["<h6>", "<h1>", "<h2>", "<head>"],
+            "correctAnswer": 1
+        },
+        {
+            "question": "Où place-t-on le titre de la page visible dans l'onglet du navigateur ?",
+            "options": ["Dans le <body>", "Dans le <head>", "Dans le <footer>", "Dans le <main>"],
+            "correctAnswer": 1
+        },
+        {
+            "question": "Quelle est la toute première déclaration dans un document HTML ?",
+            "options": ["<html>", "<head>", "<!DOCTYPE html>", "<body>"],
+            "correctAnswer": 2
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "type": "practice",
+    "title": "Pratique : Créer Votre Première Page",
+    "duration": "20 min",
+    "level": 1,
+    "module": 1,
+    "unlockedBy": "L2M1",
+    "instructions": "Créez la structure de base d'une page HTML. Le titre de la page doit être 'Ma Première Page' et le corps doit contenir un titre principal 'Bonjour le Monde!'.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Ma Première Page</title>\n</head>\n<body>\n  <h1>Bonjour le Monde!</h1>\n</body>\n</html>"
+}

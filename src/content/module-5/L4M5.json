@@ -1,0 +1,11 @@
+{
+    "type": "practice",
+    "title": "Pratique : Champ de Nom",
+    "duration": "15 min",
+    "level": 5,
+    "module": 5,
+    "unlockedBy": "L3M5",
+    "instructions": "Créez un champ de texte pour un prénom. Il doit avoir un label 'Prénom :' qui lui est correctement associé. L'input doit avoir un 'id' et un 'name' pertinents.",
+    "initialCode": "<form action=\"#\" method=\"post\">\n  <!-- Votre label et input ici -->\n</form>",
+    "solution": "<form action=\"#\" method=\"post\">\n  <label for=\"prenom\">Prénom :</label>\n  <input type=\"text\" id=\"prenom\" name=\"user_firstname\">\n</form>"
+}

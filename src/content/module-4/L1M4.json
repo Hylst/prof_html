@@ -1,0 +1,8 @@
+{
+    "type": "lesson",
+    "title": "Créer des Tableaux",
+    "duration": "10 min",
+    "level": 4,
+    "module": 4,
+    "content": "<h2>Présenter des Données Structurées</h2><p>Les tableaux sont parfaits pour afficher des données tabulaires. La structure de base est :</p><ul><li><code>&lt;table&gt;</code>: L'élément qui contient le tableau.</li><li><code>&lt;tr&gt;</code>: (Table Row) Une ligne du tableau.</li><li><code>&lt;th&gt;</code>: (Table Header) Une cellule d'en-tête.</li><li><code>&lt;td&gt;</code>: (Table Data) Une cellule de données.</li></ul><pre><code>&lt;table&gt;\n  &lt;tr&gt;\n    &lt;th&gt;Nom&lt;/th&gt;\n    &lt;th&gt;Âge&lt;/th&gt;\n  &lt;/tr&gt;\n  &lt;tr&gt;\n    &lt;td&gt;Alice&lt;/td&gt;\n    &lt;td&gt;30&lt;/td&gt;\n  &lt;/tr&gt;\n&lt;/table&gt;</code></pre>"
+}

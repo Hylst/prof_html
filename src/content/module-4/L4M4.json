@@ -1,1 +1,11 @@
-{}
+{
+    "type": "practice",
+    "title": "Pratique : Fusion de Colonnes",
+    "duration": "15 min",
+    "level": 4,
+    "module": 4,
+    "unlockedBy": "L3M4",
+    "instructions": "Créez un tableau où un en-tête principal 'Période' s'étend sur deux colonnes ('Matin', 'Après-midi').",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Tableau Avancé</title>\n</head>\n<body>\n  <table>\n    <!-- Votre code ici -->\n  </table>\n</body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Tableau Avancé</title>\n</head>\n<body>\n  <table>\n    <tr>\n      <th colspan=\"2\">Période</th>\n    </tr>\n    <tr>\n      <th>Matin</th>\n      <th>Après-midi</th>\n    </tr>\n    <tr>\n      <td>HTML</td>\n      <td>CSS</td>\n    </tr>\n  </table>\n</body>\n</html>"
+}

@@ -1,0 +1,25 @@
+{
+    "type": "quiz",
+    "title": "Quiz : Multimédia et Intégration",
+    "duration": "10 min",
+    "level": 8,
+    "module": 8,
+    "unlockedBy": "L4M8",
+    "questions": [
+        {
+            "question": "Quel attribut est crucial pour afficher les boutons de lecture/pause d'une vidéo ?",
+            "options": ["play", "src", "controls", "buttons"],
+            "correctAnswer": 2
+        },
+        {
+            "question": "Quelle balise est utilisée pour intégrer une page web externe dans la page actuelle ?",
+            "options": ["<embed>", "<frame>", "<object>", "<iframe>"],
+            "correctAnswer": 3
+        },
+        {
+            "question": "Est-il possible de jouer un fichier `.mp3` directement dans le navigateur avec HTML5 ?",
+            "options": ["Non, il faut un plugin Flash", "Oui, avec la balise <audio>", "Oui, avec la balise <music>", "Seulement sur Safari"],
+            "correctAnswer": 1
+        }
+    ]
+}

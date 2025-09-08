@@ -1,0 +1,8 @@
+{
+    "type": "lesson",
+    "title": "HTTP et DNS : Les Coulisses du Web",
+    "duration": "20 min",
+    "level": 11,
+    "module": 11,
+    "content": "<h2>Comment Votre Navigateur Trouve une Page</h2><p>Quand vous tapez une URL, il se passe plein de choses !</p><ol><li><strong>DNS (Domain Name System)</strong>: Votre navigateur demande au DNS l'adresse IP correspondant au nom de domaine (ex: google.com -> 172.217.16.142). Le DNS est comme l'annuaire téléphonique d'Internet.</li><li><strong>Requête HTTP/S</strong>: Une fois l'adresse IP obtenue, le navigateur envoie une requête HTTP (HyperText Transfer Protocol) au serveur. Cette requête demande une ressource, comme une page HTML.</li><li><strong>Réponse du Serveur</strong>: Le serveur reçoit la requête, trouve le fichier demandé (ex: `index.html`) et le renvoie au navigateur dans une réponse HTTP. La réponse contient un code de statut (ex: 200 OK) et le contenu de la page.</li><li><strong>Rendu</strong>: Le navigateur reçoit le HTML, le parse (le lit), puis demande les autres ressources mentionnées (CSS, JavaScript, images) via d'autres requêtes HTTP, et enfin assemble le tout pour afficher la page.</li></ol>"
+}

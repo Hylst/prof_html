@@ -1,0 +1,9 @@
+{
+    "type": "lesson",
+    "title": "Fusionner des Cellules",
+    "duration": "15 min",
+    "level": 4,
+    "module": 4,
+    "unlockedBy": "L2M4",
+    "content": "<h2>Tableaux Complexes</h2><p>Parfois, on a besoin qu'une cellule s'étende sur plusieurs colonnes ou lignes. On utilise pour cela les attributs <code>colspan</code> et <code>rowspan</code>.</p><ul><li><code>colspan=\"2\"</code>: La cellule s'étendra sur 2 colonnes.</li><li><code>rowspan=\"3\"</code>: La cellule s'étendra sur 3 lignes.</li></ul><pre><code>&lt;table&gt;\n  &lt;tr&gt;\n    &lt;th colspan=\"2\"&gt;Informations Personnelles&lt;/th&gt;\n  &lt;/tr&gt;\n  &lt;tr&gt;\n    &lt;td&gt;Jean&lt;/td&gt;\n    &lt;td&gt;Dupont&lt;/td&gt;\n  &lt;/tr&gt;\n&lt;/table&gt;</code></pre>"
+}

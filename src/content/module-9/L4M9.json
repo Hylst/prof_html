@@ -1,0 +1,25 @@
+{
+    "type": "quiz",
+    "title": "Quiz : SEO et Métadonnées",
+    "duration": "10 min",
+    "level": 9,
+    "module": 9,
+    "unlockedBy": "L3M9",
+    "questions": [
+        {
+            "question": "Quelle balise est la plus importante pour le SEO ?",
+            "options": ["<meta name='keywords'>", "<meta name='description'>", "<h1>", "<title>"],
+            "correctAnswer": 3
+        },
+        {
+            "question": "Pour contrôler l'apparence d'un lien partagé sur Facebook, quel type de balises utilise-t-on ?",
+            "options": ["Schema.org", "Microdata", "Open Graph", "Facebook Meta"],
+            "correctAnswer": 2
+        },
+        {
+            "question": "La balise `<meta charset=\"UTF-8\">` sert à...",
+            "options": ["...définir la langue de la page.", "...lier un fichier CSS.", "...assurer le bon affichage des caractères spéciaux.", "...décrire le contenu de la page."],
+            "correctAnswer": 2
+        }
+    ]
+}

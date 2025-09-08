@@ -1,0 +1,11 @@
+{
+    "type": "practice",
+    "title": "Pratique : Créer une Liste",
+    "duration": "15 min",
+    "level": 3,
+    "module": 3,
+    "unlockedBy": "L1M3",
+    "instructions": "Créez une liste ordonnée des trois premières étapes pour faire du café : 1. Moudre les grains, 2. Faire bouillir l'eau, 3. Verser l'eau sur le café.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<body>\n  <h1>Comment faire du café</h1>\n  <!-- Votre liste ici -->\n</body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n<body>\n  <h1>Comment faire du café</h1>\n  <ol>\n    <li>Moudre les grains</li>\n    <li>Faire bouillir l'eau</li>\n    <li>Verser l'eau sur le café</li>\n  </ol>\n</body>\n</html>"
+}

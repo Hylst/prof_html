@@ -1,0 +1,9 @@
+{
+    "type": "lesson",
+    "title": "Les Iframes",
+    "duration": "10 min",
+    "level": 8,
+    "module": 8,
+    "unlockedBy": "L2M8",
+    "content": "<h2>Intégrer du Contenu Externe</h2><p>Une <code>&lt;iframe&gt;</code> (inline frame) est utilisée pour intégrer une autre page HTML à l'intérieur de la page courante. C'est très courant pour intégrer des cartes (Google Maps), des vidéos (YouTube), etc.</p><p>Les attributs principaux sont <code>src</code> (l'URL de la page à intégrer), <code>width</code> et <code>height</code>.</p><pre><code>&lt;iframe src=\"https://www.openstreetmap.org/export/embed.html?bbox=-0.00401%2C51.4761%2C0.00401%2C51.4781\" width=\"600\" height=\"450\"&gt;&lt;/iframe&gt;</code></pre><p>Attention à la sécurité : n'intégrez que des sources de confiance !</p>"
+}

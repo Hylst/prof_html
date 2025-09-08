@@ -1,0 +1,25 @@
+{
+    "type": "quiz",
+    "title": "Quiz : Responsive Design",
+    "duration": "10 min",
+    "level": 10,
+    "module": 10,
+    "unlockedBy": "L4M10",
+    "questions": [
+        {
+            "question": "Quelle balise est la pierre angulaire du responsive design en HTML ?",
+            "options": ["<meta name='responsive'>", "<meta name='viewport'>", "<style>", "<picture>"],
+            "correctAnswer": 1
+        },
+        {
+            "question": "À quoi sert la balise `<picture>` ?",
+            "options": ["À créer une galerie d'images", "À afficher des images en 3D", "À fournir différentes sources d'images pour différentes tailles d'écran", "À compresser les images"],
+            "correctAnswer": 2
+        },
+        {
+            "question": "Quelle est la meilleure approche pour la largeur des éléments dans une grille fluide ?",
+            "options": ["Utiliser des pixels (px)", "Utiliser des points (pt)", "Utiliser des pourcentages (%)", "Utiliser des centimètres (cm)"],
+            "correctAnswer": 2
+        }
+    ]
+}

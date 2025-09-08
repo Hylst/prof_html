@@ -1,0 +1,8 @@
+{
+    "type": "lesson",
+    "title": "Navigateurs et Moteurs de Rendu",
+    "duration": "15 min",
+    "level": 11,
+    "module": 11,
+    "content": "<h2>Le Travail du Navigateur</h2><p>Un navigateur (Chrome, Firefox, Safari...) est un logiciel complexe. Sa tâche principale est de traduire le code (HTML, CSS, JS) en une page visuelle et interactive.</p><p>Chaque navigateur a son propre <strong>moteur de rendu</strong> :</p><ul><li><strong>Blink</strong>: Utilisé par Chrome, Edge, Opera.</li><li><strong>Gecko</strong>: Utilisé par Firefox.</li><li><strong>WebKit</strong>: Utilisé par Safari.</li></ul><p>Le moteur de rendu est responsable de la construction du <strong>DOM (Document Object Model)</strong>, qui est une représentation en arbre de la structure de la page HTML. Le CSS est ensuite appliqué (via le CSSOM) et le tout est peint à l'écran.</p>"
+}

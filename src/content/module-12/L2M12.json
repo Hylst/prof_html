@@ -1,0 +1,9 @@
+{
+    "type": "lesson",
+    "title": "HTML et JavaScript : Le Duo Dynamique",
+    "duration": "15 min",
+    "level": 12,
+    "module": 12,
+    "unlockedBy": "L1M12",
+    "content": "<h2>Rendre les Pages Interactives</h2><p>HTML structure le contenu, CSS le style, et <strong>JavaScript</strong> ajoute l'interactivité. C'est JavaScript qui est utilisé pour appeler les APIs.</p><p>Le code JavaScript peut être inclus dans la page via la balise <code>&lt;script&gt;</code>. Il peut manipuler le DOM pour changer le contenu HTML dynamiquement, par exemple pour afficher les données reçues d'une API.</p><pre><code>// Exemple très simple de JavaScript\nfetch('https://api.example.com/data')\n  .then(response => response.json())\n  .then(data => {\n    // On cible un élément HTML avec l'id 'data-container'\n    const container = document.getElementById('data-container');\n    // On insère les données reçues dans l'élément\n    container.innerHTML = data.message;\n  });</code></pre><p>Ce cours ne couvre pas l'apprentissage du JavaScript, mais il est crucial de comprendre son rôle : c'est le moteur qui donne vie à vos pages HTML.</p>"
+}

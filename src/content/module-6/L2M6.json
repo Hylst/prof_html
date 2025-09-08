@@ -1,0 +1,11 @@
+{
+    "type": "practice",
+    "title": "Pratique : Boutons Radio",
+    "duration": "15 min",
+    "level": 6,
+    "module": 6,
+    "unlockedBy": "L1M6",
+    "instructions": "Créez une question de sondage avec deux boutons radio pour les réponses 'Oui' et 'Non'. Assurez-vous qu'un seul puisse être sélectionné.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<body>\n  <form>\n    <p>Aimez-vous le HTML ?</p>\n    <!-- Vos boutons radio ici -->\n  </form>\n</body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n<body>\n  <form>\n    <p>Aimez-vous le HTML ?</p>\n    <input type=\"radio\" id=\"oui\" name=\"sondage_html\" value=\"Oui\">\n    <label for=\"oui\">Oui</label><br>\n    <input type=\"radio\" id=\"non\" name=\"sondage_html\" value=\"Non\">\n    <label for=\"non\">Non</label><br>\n  </form>\n</body>\n</html>"
+}

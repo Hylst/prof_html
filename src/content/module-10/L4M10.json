@@ -1,0 +1,11 @@
+{
+    "type": "practice",
+    "title": "Pratique : Utiliser <picture>",
+    "duration": "15 min",
+    "level": 10,
+    "module": 10,
+    "unlockedBy": "L3M10",
+    "instructions": "Utilisez la balise `<picture>` pour afficher 'large.jpg' sur les grands écrans (plus de 700px) et 'small.jpg' sur les petits.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<body>\n  <!-- Votre élément picture ici -->\n</body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n<body>\n  <picture>\n    <source media=\"(min-width: 700px)\" srcset=\"large.jpg\">\n    <img src=\"small.jpg\" alt=\"Description de l'image\">\n  </picture>\n</body>\n</html>"
+}

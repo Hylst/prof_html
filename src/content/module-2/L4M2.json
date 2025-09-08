@@ -1,0 +1,11 @@
+{
+    "type": "practice",
+    "title": "Pratique : Afficher une Image",
+    "duration": "15 min",
+    "level": 2,
+    "module": 2,
+    "unlockedBy": "L3M2",
+    "instructions": "Affichez une image depuis l'URL 'https://picsum.photos/200'. N'oubliez pas d'ajouter un texte alternatif pertinent comme 'Une image aléatoire'.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<body>\n  <h1>Une Belle Image</h1>\n  <!-- Votre image ici -->\n</body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n<body>\n  <h1>Une Belle Image</h1>\n  <img src=\"https://picsum.photos/200\" alt=\"Une image aléatoire\">\n</body>\n</html>"
+}

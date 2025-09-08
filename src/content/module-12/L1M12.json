@@ -1,0 +1,8 @@
+{
+    "type": "lesson",
+    "title": "Introduction aux APIs Web",
+    "duration": "20 min",
+    "level": 12,
+    "module": 12,
+    "content": "<h2>Connecter Votre Page au Monde</h2><p>Une <strong>API (Application Programming Interface)</strong> est une interface qui permet à différents logiciels de communiquer entre eux. Sur le web, cela signifie souvent qu'une page HTML (via JavaScript) peut demander des données à un service externe (une API).</p><p>Exemples courants :</p><ul><li>Afficher la météo en appelant une API météo.</li><li>Afficher une carte interactive en utilisant l'API de Google Maps.</li><li>Charger des messages depuis une API de réseau social.</li></ul><p>Les données sont souvent échangées au format <strong>JSON (JavaScript Object Notation)</strong>, qui est facile à lire pour les humains et facile à parser pour les machines.</p>"
+}

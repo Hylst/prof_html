@@ -1,0 +1,11 @@
+{
+    "type": "practice",
+    "title": "Pratique : Légender une Figure",
+    "duration": "15 min",
+    "level": 7,
+    "module": 7,
+    "unlockedBy": "L2M7",
+    "instructions": "Utilisez `<figure>` et `<figcaption>` pour afficher une image (de 'https://picsum.photos/300') avec la légende 'Vue aléatoire'.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<body>\n  <!-- Votre figure et légende ici -->\n</body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n<body>\n  <figure>\n    <img src=\"https://picsum.photos/300\" alt=\"Une image aléatoire d'un paysage\">\n    <figcaption>Vue aléatoire</figcaption>\n  </figure>\n</body>\n</html>"
+}

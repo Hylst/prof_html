@@ -1,0 +1,11 @@
+{
+    "type": "practice",
+    "title": "Pratique : Menu de Sélection",
+    "duration": "15 min",
+    "level": 6,
+    "module": 6,
+    "unlockedBy": "L3M6",
+    "instructions": "Créez un menu déroulant (`<select>`) qui permet de choisir une couleur. Les options sont 'Rouge', 'Vert', et 'Bleu'.",
+    "initialCode": "<form>\n  <label for=\"couleur\">Couleur préférée :</label>\n  <!-- Votre menu déroulant ici -->\n</form>",
+    "solution": "<form>\n  <label for=\"couleur\">Couleur préférée :</label>\n  <select id=\"couleur\" name=\"favorite_color\">\n    <option value=\"rouge\">Rouge</option>\n    <option value=\"vert\">Vert</option>\n    <option value=\"bleu\">Bleu</option>\n  </select>\n</form>"
+}

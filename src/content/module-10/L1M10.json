@@ -1,0 +1,8 @@
+{
+    "type": "lesson",
+    "title": "Principes du Responsive Design",
+    "duration": "15 min",
+    "level": 10,
+    "module": 10,
+    "content": "<h2>S'adapter à Tous les Écrans</h2><p>Le responsive design est une approche de conception web qui vise à ce qu'un site offre une expérience de visite optimale — lecture et navigation faciles — sur une large gamme d'appareils (des moniteurs d'ordinateur aux smartphones).</p><p>Les deux piliers du responsive design en HTML/CSS sont :</p><ul><li><strong>Les Grilles Fluides (Fluid Grids)</strong>: Utiliser des unités relatives comme les pourcentages (%) plutôt que des unités fixes comme les pixels (px) pour les largeurs.</li><li><strong>Les Media Queries</strong>: Une fonctionnalité CSS3 qui permet d'appliquer des styles différents en fonction des caractéristiques de l'appareil, notamment la largeur de l'écran.</li></ul><p>En HTML, la première étape indispensable est la balise <strong>viewport</strong>.</p>"
+}

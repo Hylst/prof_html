@@ -1,0 +1,25 @@
+{
+    "type": "quiz",
+    "title": "Quiz : Fonctionnement du Web",
+    "duration": "10 min",
+    "level": 11,
+    "module": 11,
+    "unlockedBy": "L2M11",
+    "questions": [
+        {
+            "question": "Quel service traduit un nom de domaine (ex: google.com) en adresse IP ?",
+            "options": ["HTTP", "HTML", "DNS", "TCP"],
+            "correctAnswer": 2
+        },
+        {
+            "question": "Qu'est-ce que le DOM ?",
+            "options": ["Un langage de programmation", "Une feuille de style", "La représentation en arbre d'un document HTML", "Le moteur de rendu de Chrome"],
+            "correctAnswer": 2
+        },
+        {
+            "question": "Un code de statut HTTP '200' signifie :",
+            "options": ["Page non trouvée", "Erreur du serveur", "Redirection", "Tout va bien, la requête a réussi"],
+            "correctAnswer": 3
+        }
+    ]
+}

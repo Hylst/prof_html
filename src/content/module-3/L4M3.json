@@ -1,0 +1,11 @@
+{
+    "type": "practice",
+    "title": "Pratique : Sémantique de Base",
+    "duration": "15 min",
+    "level": 3,
+    "module": 3,
+    "unlockedBy": "L3M3",
+    "instructions": "Structurez la page en utilisant les balises `<header>`, `<main>`, et `<footer>`. Le `<h1>` va dans le header, le `<p>` dans le main, et le copyright dans le footer.",
+    "initialCode": "<div>\n  <h1>Mon Site Web</h1>\n</div>\n<div>\n  <p>Contenu principal...</p>\n</div>\n<div>\n  <p>© 2024</p>\n</div>",
+    "solution": "<header>\n  <h1>Mon Site Web</h1>\n</header>\n<main>\n  <p>Contenu principal...</p>\n</main>\n<footer>\n  <p>© 2024</p>\n</footer>"
+}

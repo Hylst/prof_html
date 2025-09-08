@@ -1,0 +1,9 @@
+{
+    "type": "lesson",
+    "title": "Insérer des Images",
+    "duration": "15 min",
+    "level": 2,
+    "module": 2,
+    "unlockedBy": "L2M2",
+    "content": "<h2>Rendre le Web Visuel</h2><p>Une image vaut mille mots. En HTML, on utilise la balise <code>&lt;img&gt;</code> pour afficher des images. C'est une balise auto-fermante.</p><p>Les deux attributs essentiels sont :</p><ul><li><code>src</code>: La source (URL) de l'image.</li><li><code>alt</code>: Un texte alternatif, crucial pour l'accessibilité. Il décrit l'image si elle ne peut être affichée.</li></ul><pre><code>&lt;img src=\"logo.png\" alt=\"Logo de notre entreprise\"&gt;</code></pre>"
+}

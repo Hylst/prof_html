@@ -1,0 +1,9 @@
+{
+    "type": "lesson",
+    "title": "Textarea et Select",
+    "duration": "15 min",
+    "level": 6,
+    "module": 6,
+    "unlockedBy": "L2M6",
+    "content": "<h2>Champs de Texte Multi-lignes et Menus Déroulants</h2><p>Pour un champ de texte plus grand (commentaires, biographies), utilisez <code>&lt;textarea&gt;&lt;/textarea&gt;</code>.</p><pre><code>&lt;label for=\"commentaire\"&gt;Votre message :&lt;/label&gt;\n&lt;textarea id=\"commentaire\" name=\"user_comment\" rows=\"4\" cols=\"50\"&gt;&lt;/textarea&gt;</code></pre><p>Pour un menu déroulant, utilisez <code>&lt;select&gt;</code> avec des balises <code>&lt;option&gt;</code> à l'intérieur.</p><pre><code>&lt;label for=\"pays\"&gt;Choisissez un pays :&lt;/label&gt;\n&lt;select id=\"pays\" name=\"user_country\"&gt;\n  &lt;option value=\"fr\"&gt;France&lt;/option&gt;\n  &lt;option value=\"ca\"&gt;Canada&lt;/option&gt;\n&lt;/select&gt;</code></pre>"
+}

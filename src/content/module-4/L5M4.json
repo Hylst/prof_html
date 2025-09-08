@@ -1,0 +1,25 @@
+{
+    "type": "quiz",
+    "title": "Quiz : Tableaux de Données",
+    "duration": "10 min",
+    "level": 4,
+    "module": 4,
+    "unlockedBy": "L4M4",
+    "questions": [
+        {
+            "question": "Quelle balise définit une ligne dans un tableau ?",
+            "options": ["<td>", "<table>", "<tr>", "<th>"],
+            "correctAnswer": 2
+        },
+        {
+            "question": "Pour faire en sorte qu'une cellule s'étende sur 3 colonnes, quel attribut utiliser ?",
+            "options": ["rowspan=\"3\"", "colspan=\"3\"", "span=\"3\"", "col=\"3\""],
+            "correctAnswer": 1
+        },
+        {
+            "question": "La balise <th> est généralement utilisée pour...",
+            "options": ["...le contenu principal du tableau.", "...les en-têtes de colonne ou de ligne.", "...les pieds de tableau.", "...fusionner des cellules."],
+            "correctAnswer": 1
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "type": "quiz",
+    "title": "Quiz : Listes et Sémantique",
+    "duration": "10 min",
+    "level": 3,
+    "module": 3,
+    "unlockedBy": "L4M3",
+    "questions": [
+        {
+            "question": "Quelle balise utiliser pour une liste d'ingrédients de recette ?",
+            "options": ["<ol>", "<ul>", "<li>", "<list>"],
+            "correctAnswer": 1
+        },
+        {
+            "question": "Quelle balise est la plus appropriée pour contenir le menu de navigation principal ?",
+            "options": ["<div>", "<header>", "<footer>", "<nav>"],
+            "correctAnswer": 3
+        },
+        {
+            "question": "La sémantique en HTML aide principalement...",
+            "options": ["...à rendre la page plus jolie.", "...les navigateurs à afficher la page plus vite.", "...les moteurs de recherche et l'accessibilité.", "...à écrire moins de code."],
+            "correctAnswer": 2
+        }
+    ]
+}

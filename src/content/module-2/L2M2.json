@@ -1,1 +1,11 @@
-{}
+{
+    "type": "practice",
+    "title": "Pratique : Créer un Lien",
+    "duration": "10 min",
+    "level": 2,
+    "module": 2,
+    "unlockedBy": "L1M2",
+    "instructions": "Ajoutez un paragraphe qui contient un lien vers 'https://www.mozilla.org' avec le texte 'MDN Web Docs'.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<body>\n  <p>Pour en savoir plus sur le développement web, consultez <!-- Votre lien ici -->.</p>\n</body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n<body>\n  <p>Pour en savoir plus sur le développement web, consultez <a href=\"https://www.mozilla.org\">MDN Web Docs</a>.</p>\n</body>\n</html>"
+}

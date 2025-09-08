@@ -1,0 +1,25 @@
+{
+    "type": "quiz",
+    "title": "Quiz : Formulaires (Partie 2)",
+    "duration": "10 min",
+    "level": 6,
+    "module": 6,
+    "unlockedBy": "L4M6",
+    "questions": [
+        {
+            "question": "Quelle balise est utilisée pour un champ de commentaire sur plusieurs lignes ?",
+            "options": ["<input type=\"text\">", "<input type=\"multiline\">", "<textarea>", "<textfield>"],
+            "correctAnswer": 2
+        },
+        {
+            "question": "Pour créer des boutons radio où un seul choix est possible, que doivent-ils avoir en commun ?",
+            "options": ["Le même `id`", "Le même attribut `name`", "La même `value`", "La même `class`"],
+            "correctAnswer": 1
+        },
+        {
+            "question": "Comment crée-t-on les différentes options d'un menu déroulant `<select>` ?",
+            "options": ["Avec des balises `<li>`", "Avec des balises `<item>`", "Avec des balises `<option>`", "Avec des balises `<choice>`"],
+            "correctAnswer": 2
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "type": "lesson",
+    "title": "Audio et Vidéo",
+    "duration": "15 min",
+    "level": 8,
+    "module": 8,
+    "content": "<h2>Le Web Multimédia</h2><p>HTML5 a rendu l'intégration de médias très simple avec les balises <code>&lt;audio&gt;</code> et <code>&lt;video&gt;</code>.</p><p>Pour les deux, l'attribut <code>controls</code> est essentiel pour que l'utilisateur puisse contrôler la lecture.</p><p>Vidéo :</p><pre><code>&lt;video src=\"ma_video.mp4\" controls&gt;\n  Votre navigateur ne supporte pas la vidéo.\n&lt;/video&gt;</code></pre><p>Audio :</p><pre><code>&lt;audio src=\"ma_musique.mp3\" controls&gt;\n  Votre navigateur ne supporte pas l'audio.\n&lt;/audio&gt;</code></pre>"
+}

@@ -1,0 +1,25 @@
+{
+    "type": "quiz",
+    "title": "Quiz : Sémantique Avancée",
+    "duration": "10 min",
+    "level": 7,
+    "module": 7,
+    "unlockedBy": "L3M7",
+    "questions": [
+        {
+            "question": "Quelle balise est la plus appropriée pour un article de blog complet ?",
+            "options": ["<section>", "<div>", "<article>", "<main>"],
+            "correctAnswer": 2
+        },
+        {
+            "question": "Pour une barre latérale avec des liens connexes, quelle balise sémantique utiliser ?",
+            "options": ["<aside>", "<section>", "<nav>", "<sidebar>"],
+            "correctAnswer": 0
+        },
+        {
+            "question": "La balise `<figcaption>` est utilisée pour...",
+            "options": ["...contenir l'image principale de la page.", "...donner une légende à une `<figure>`.", "...créer un conteneur pour des figures.", "...ajouter un titre à un tableau."],
+            "correctAnswer": 1
+        }
+    ]
+}
