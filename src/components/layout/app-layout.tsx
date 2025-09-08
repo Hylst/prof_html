@@ -1,3 +1,4 @@
+
 "use client";
 
 import {
@@ -20,6 +21,7 @@ import {
   Settings,
   Menu,
   BrainCircuit,
+  Info,
 } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -34,6 +36,7 @@ const navItems = [
 const footerNavItems = [
     { href: "/profile", label: "Profil", icon: User },
     { href: "/settings", label: "Paramètres", icon: Settings },
+    { href: "/about", label: "À Propos", icon: Info },
 ];
 
 function Logo() {
