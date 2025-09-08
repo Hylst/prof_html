@@ -1,17 +1,19 @@
 "use client";
 
-import { peerReviewSimulation } from "@/ai/flows/peer-review-simulation";
+import { peerReviewSimulation, PeerReviewSimulationOutput } from "@/ai/flows/peer-review-simulation";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import {
   Card,
   CardContent,
+  CardHeader,
+  CardTitle,
 } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
 import { useAudio } from "@/hooks/use-audio";
 import { useToast } from "@/hooks/use-toast";
 import { useUserProgress } from "@/hooks/use-user-progress";
-import { Lightbulb, Loader2, Sparkles, Terminal } from "lucide-react";
+import { Lightbulb, Loader2, Sparkles, Terminal, CheckCircle, ShieldCheck } from "lucide-react";
 import { useEffect, useState } from "react";
 
 type Props = {
@@ -20,9 +22,21 @@ type Props = {
   lessonId: string;
 };
 
+function FeedbackItem({ icon, title, content }: { icon: React.ReactNode, title: string, content: string }) {
+    return (
+        <div className="flex items-start gap-3">
+            <div className="mt-1 text-primary">{icon}</div>
+            <div>
+                <h4 className="font-semibold">{title}</h4>
+                <p className="text-sm text-muted-foreground">{content}</p>
+            </div>
+        </div>
+    )
+}
+
 export default function InteractiveEditor({ initialCode, solution, lessonId }: Props) {
   const [code, setCode] = useState(initialCode);
-  const [feedback, setFeedback] = useState<string | null>(null);
+  const [feedback, setFeedback] = useState<PeerReviewSimulationOutput | null>(null);
   const [isLoading, setIsLoading] = useState(false);
   const { playSuccessSound, playErrorSound } = useAudio();
   const { toast } = useToast();
@@ -39,7 +53,7 @@ export default function InteractiveEditor({ initialCode, solution, lessonId }: P
     setFeedback(null);
     try {
       const result = await peerReviewSimulation({ htmlCode: code });
-      setFeedback(result.feedback);
+      setFeedback(result);
     } catch (error) {
       console.error("Erreur lors de la récupération des commentaires:", error);
       toast({
@@ -110,11 +124,16 @@ export default function InteractiveEditor({ initialCode, solution, lessonId }: P
           </Alert>
         )}
         {feedback && (
-          <Alert>
-            <Lightbulb className="h-4 w-4" />
-            <AlertTitle className="font-headline">Avis du Mentor IA</AlertTitle>
-            <AlertDescription>{feedback}</AlertDescription>
-          </Alert>
+          <Card>
+            <CardHeader>
+                <CardTitle className="font-headline text-lg">Avis du Mentor IA</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-4">
+               <FeedbackItem icon={<CheckCircle />} title="Correction" content={feedback.correctness} />
+               <FeedbackItem icon={<Lightbulb />} title="Bonnes Pratiques" content={feedback.bestPractices} />
+               <FeedbackItem icon={<ShieldCheck />} title="Accessibilité" content={feedback.accessibility} />
+            </CardContent>
+          </Card>
         )}
         <Card className="flex-grow">
           <CardContent className="p-0">
