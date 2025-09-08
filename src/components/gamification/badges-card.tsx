@@ -65,7 +65,7 @@ export default function BadgesCard() {
   return (
     <Card className="h-full transition-shadow hover:shadow-xl shadow-none border-transparent">
       <CardHeader>
-        <CardTitle>Vos Badges</CardTitle>
+        <CardTitle className="font-headline">Vos Badges</CardTitle>
       </CardHeader>
       <CardContent>
         <TooltipProvider>

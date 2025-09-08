@@ -39,7 +39,7 @@ export const lessonsData: Lesson[] = [
         duration: '10 min',
         level: 1,
         module: 1,
-        instructions: "Dans l'éditeur, créez un document HTML complet qui affiche un titre principal (h1) avec le texte 'Bonjour, le Monde !' à l'intérieur du corps.",
+        instructions: "Le document HTML de base a besoin d'une structure ! Ajoutez une balise `<h1>` avec le texte 'Bonjour, le Monde !' dans le `<body>` pour compléter le défi.",
         initialCode: `<!DOCTYPE html>
 <html>
   <head>
