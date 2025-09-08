@@ -6,8 +6,7 @@
     "level": 8,
     "module": 8,
     "instructions": "Intégrez une carte en utilisant une `<iframe>`. Utilisez le code d'intégration fourni (ici simplifié) par Google Maps.",
-    "initialCode": "<!DOCTYPE html>\n<html>\n<body>\n  <h1>Retrouvez-nous ici</h1>\n  <!-- Votre iframe ici -->
-</body>\n</html>",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<body>\n  <h1>Retrouvez-nous ici</h1>\n  <!-- Votre iframe ici -->\n</body>\n</html>",
     "solution": "<!DOCTYPE html>\n<html>\n<body>\n  <h1>Retrouvez-nous ici</h1>\n  <iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2625.033722242237!2d2.292292615674397!3d48.85837007928753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1622037959005!5m2!1sfr!2sfr\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>\n</body>\n</html>",
     "unlockedBy": "L8M3"
 }
