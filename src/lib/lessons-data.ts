@@ -68,6 +68,15 @@ import L1M13 from '@/content/module-13/L1M13.json';
 
 export type LessonType = 'lesson' | 'quiz' | 'practice';
 
+export type LessonContentBlock = 
+    | { type: 'heading'; content: string }
+    | { type: 'paragraph'; content: string }
+    | { type: 'code'; content: string; language?: string }
+    | { type: 'diagram'; name: string }
+    | { type: 'info'; title: string; content: string }
+    | { type: 'zoom'; title: string; content: string }
+    | { type: 'analogy'; title: string; items: { title: string; icon: string; description: string; variant: 'html' | 'css' | 'js' }[] };
+
 export type Lesson = {
   id: string;
   type: LessonType;
@@ -76,13 +85,10 @@ export type Lesson = {
   level: number;
   module: number;
   unlockedBy?: string;
-  // For 'lesson' type
-  content?: string;
-  // For 'practice' type
+  content?: LessonContentBlock[]; // Updated from string to array of blocks
   instructions?: string;
   initialCode?: string;
   solution?: string;
-  // For 'quiz' type
   questions?: {
     question: string;
     options: string[];
@@ -114,8 +120,13 @@ const lessonObjects = {
 };
 
 export const lessonsData: Lesson[] = Object.entries(lessonObjects).map(([importName, lessonContent]) => {
+    const content = lessonContent as any;
+    // Simple migration: if content is a string, wrap it in a paragraph block
+    if (typeof content.content === 'string') {
+        content.content = [{ type: 'paragraph', content: content.content }];
+    }
     return {
-        ...(lessonContent as any),
+        ...content,
         id: importName
     }
 }).filter(lesson => lesson.title);

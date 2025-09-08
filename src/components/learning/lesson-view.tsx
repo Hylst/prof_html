@@ -9,7 +9,7 @@ import {
   CardTitle,
 } from '@/components/ui/card';
 import InteractiveEditor from './interactive-editor';
-import { type Lesson } from '@/lib/lessons-data';
+import { type Lesson, LessonContentBlock } from '@/lib/lessons-data';
 import { Alert, AlertTitle, AlertDescription } from '@/components/ui/alert';
 import { Info } from 'lucide-react';
 import QuizView from './quiz-view';
@@ -19,6 +19,7 @@ import HtmlTagDiagram from './diagrams/html-tag-diagram';
 import InfoBlock from './info-block';
 import ZoomBlock from './zoom-block';
 import { useEffect, useState, useMemo } from 'react';
+import AnalogyBlock from './analogy-block';
 
 type LessonViewProps = {
     lesson: Lesson | undefined;
@@ -29,65 +30,27 @@ const DICTIONARY = {
     "html-tag": <HtmlTagDiagram />,
 }
 
-// A simple parser to transform the lesson content HTML into React components
-function parseContent(htmlString: string) {
-    if (typeof window === 'undefined') {
-        // Return a placeholder or empty array on the server
-        return [];
+function renderContentBlock(block: LessonContentBlock, index: number) {
+    const key = `block-${index}`;
+    switch (block.type) {
+        case 'heading':
+            return <h2 key={key} className="text-2xl font-semibold mt-6 mb-3 font-headline" dangerouslySetInnerHTML={{ __html: block.content }} />;
+        case 'paragraph':
+            return <p key={key} dangerouslySetInnerHTML={{ __html: block.content }} className="mb-4 leading-relaxed" />;
+        case 'code':
+            return <CodeSnippet key={key} language={block.language || 'html'}>{block.content}</CodeSnippet>;
+        case 'diagram':
+            const DiagramComponent = DICTIONARY[block.name as keyof typeof DICTIONARY];
+            return DiagramComponent ? <div key={key}>{DiagramComponent}</div> : null;
+        case 'info':
+            return <InfoBlock key={key} title={block.title}><p dangerouslySetInnerHTML={{ __html: block.content }} /></InfoBlock>;
+        case 'zoom':
+             return <ZoomBlock key={key} title={block.title}><div dangerouslySetInnerHTML={{ __html: block.content }} /></ZoomBlock>;
+        case 'analogy':
+            return <AnalogyBlock key={key} title={block.title} items={block.items} />;
+        default:
+            return null;
     }
-    
-    const parser = new DOMParser();
-    const doc = parser.parseFromString(htmlString, 'text/html');
-    const elements = Array.from(doc.body.children);
-
-    return elements.map((el, index) => {
-        const key = `el-${index}`;
-        if (el.tagName.toLowerCase() === 'pre') {
-            const codeEl = el.querySelector('code');
-            const codeContent = codeEl ? codeEl.innerText : el.innerText;
-            const lang = codeEl?.className.replace('language-', '') || 'html';
-            return <CodeSnippet key={key} language={lang}>{codeContent}</CodeSnippet>;
-        }
-        if (el.tagName.toLowerCase() === 'p') {
-            return <p key={key} dangerouslySetInnerHTML={{ __html: el.innerHTML }} className="mb-4 leading-relaxed" />;
-        }
-        if (el.tagName.toLowerCase() === 'h1') {
-            return <h1 key={key} dangerouslySetInnerHTML={{ __html: el.innerHTML }} className="text-3xl font-bold mt-6 mb-3 font-headline" />;
-        }
-        if (el.tagName.toLowerCase() === 'h2') {
-            return <h2 key={key} dangerouslySetInnerHTML={{ __html: el.innerHTML }} className="text-2xl font-semibold mt-6 mb-3 font-headline" />;
-        }
-        if (el.tagName.toLowerCase() === 'ul') {
-            return <ul key={key} dangerouslySetInnerHTML={{ __html: el.innerHTML }} className="list-disc pl-5 mb-4 space-y-2" />;
-        }
-         if (el.tagName.toLowerCase() === 'ol') {
-            return <ol key={key} dangerouslySetInnerHTML={{ __html: el.innerHTML }} className="list-decimal pl-5 mb-4 space-y-2" />;
-        }
-        if (el.tagName.toLowerCase() === 'div' && el.hasAttribute('data-diagram')) {
-            const diagramKey = el.getAttribute('data-diagram') as keyof typeof DICTIONARY;
-            if (diagramKey && DICTIONARY[diagramKey]) {
-                return <div key={key}>{DICTIONARY[diagramKey]}</div>
-            }
-        }
-         if (el.tagName.toLowerCase() === 'div' && el.getAttribute('data-component') === 'info-block') {
-            const title = el.querySelector('h4')?.textContent || 'Le saviez-vous ?';
-            const content = el.querySelector('p')?.innerHTML || '';
-            return <InfoBlock key={key} title={title}><p dangerouslySetInnerHTML={{ __html: content }} /></InfoBlock>;
-        }
-        if (el.tagName.toLowerCase() === 'div' && el.getAttribute('data-component') === 'zoom-block') {
-            const title = el.querySelector('h4')?.textContent || 'Zoom sur...';
-            const content = Array.from(el.children).filter(child => child.tagName.toLowerCase() !== 'h4');
-            return (
-                <ZoomBlock key={key} title={title}>
-                    {content.map((child, i) => (
-                        <div key={i} dangerouslySetInnerHTML={{ __html: child.outerHTML }} />
-                    ))}
-                </ZoomBlock>
-            );
-        }
-        // Fallback for other tags, including styled divs
-        return <div key={key} dangerouslySetInnerHTML={{ __html: el.outerHTML }} />;
-    });
 }
 
 
@@ -97,12 +60,6 @@ export default function LessonView({ lesson }: LessonViewProps) {
     useEffect(() => {
         setIsClient(true);
     }, []);
-
-    const contentNodes = useMemo(() => {
-        if (!lesson?.content) return [];
-        return parseContent(lesson.content);
-    }, [lesson?.content]);
-
 
     if (!lesson) {
         return (
@@ -120,39 +77,52 @@ export default function LessonView({ lesson }: LessonViewProps) {
       return <QuizView lesson={lesson} />;
     }
     
-    if (lesson.type === 'lesson') {
+    if (lesson.type === 'practice') {
        return (
-            <Card>
-                <CardHeader>
-                    <CardDescription>
-                      Leçon {lesson.level}.{lesson.module}
-                    </CardDescription>
-                    <CardTitle className="font-headline text-3xl gradient-text">{lesson.title}</CardTitle>
-                </CardHeader>
-                <CardContent className="prose prose-sm max-w-none dark:prose-invert">
-                    {isClient ? contentNodes : <div className='min-h-[20rem] animate-pulse rounded-lg bg-muted'/>}
-                </CardContent>
+            <Card className="w-full">
+            <CardHeader>
+                <CardDescription>
+                Niveau {lesson.level} - Module {lesson.module}
+                </CardDescription>
+                <CardTitle className="font-headline text-3xl">{lesson.title}</CardTitle>
+                <p className="text-muted-foreground">{lesson.instructions}</p>
+            </CardHeader>
+            <CardContent>
+                <InteractiveEditor
+                lessonId={lesson.id}
+                initialCode={lesson.initialCode!}
+                solution={lesson.solution!}
+                />
+            </CardContent>
             </Card>
        )
     }
 
-  // Default to practice lesson
+  // Default to lesson type
   return (
-    <Card className="w-full">
-      <CardHeader>
-        <CardDescription>
-          Niveau {lesson.level} - Module {lesson.module}
-        </CardDescription>
-        <CardTitle className="font-headline text-3xl">{lesson.title}</CardTitle>
-        <p className="text-muted-foreground">{lesson.instructions}</p>
-      </CardHeader>
-      <CardContent>
-        <InteractiveEditor
-          lessonId={lesson.id}
-          initialCode={lesson.initialCode!}
-          solution={lesson.solution!}
-        />
-      </CardContent>
-    </Card>
+    <div className="space-y-6">
+        <header className="text-center p-6 bg-gradient-to-br from-primary to-accent rounded-lg shadow-lg text-white relative overflow-hidden">
+             <div className="absolute top-0 left-0 w-full h-full overflow-hidden z-0">
+                <div className="absolute top-0 -left-full h-full w-1/2 
+                                bg-gradient-to-r from-transparent via-white/20 to-transparent 
+                                animate-[highlight_5s_ease-in-out_infinite]">
+                </div>
+            </div>
+            <div className="relative z-10">
+                <h1 className="font-headline text-4xl font-bold">{lesson.title}</h1>
+                <p className="text-lg opacity-90 mt-2">{lesson.duration}</p>
+            </div>
+        </header>
+
+        <Card>
+            <CardContent className="prose prose-sm max-w-none dark:prose-invert p-6">
+                {isClient ? (
+                    lesson.content?.map(renderContentBlock)
+                ) : (
+                    <div className='min-h-[20rem] animate-pulse rounded-lg bg-muted'/>
+                )}
+            </CardContent>
+        </Card>
+    </div>
   );
 }
