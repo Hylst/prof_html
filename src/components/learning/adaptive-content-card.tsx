@@ -7,6 +7,7 @@ import {
   CardDescription,
   CardHeader,
   CardTitle,
+  CardFooter,
 } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Loader2, Lightbulb, RefreshCw } from "lucide-react";
@@ -97,13 +98,13 @@ export default function AdaptiveContentCard() {
         )}
       </CardContent>
       {suggestedLesson && !isLoading && (
-         <CardContent>
+         <CardFooter>
             <Button asChild className="w-full">
                 <Link href={`/lessons/${suggestedLesson.id}`}>
                     Commencer la leçon suggérée
                 </Link>
             </Button>
-         </CardContent>
+         </CardFooter>
       )}
     </Card>
   );
