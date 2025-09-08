@@ -280,12 +280,259 @@ export const lessonsData: Lesson[] = [
         ],
         unlockedBy: 'L3M2'
     },
+    // Module 4: Tableaux
+    {
+        id: 'L4M1',
+        type: 'practice',
+        title: 'Créer un Tableau Simple',
+        duration: '10 min',
+        level: 4,
+        module: 4,
+        instructions: "Créez un tableau 2x2 simple en utilisant les balises `<table>`, `<tr>`, et `<td>`.",
+        initialCode: `<!DOCTYPE html>
+<html>
+<head><title>Tableaux</title></head>
+<body>
+  <h1>Mon Premier Tableau</h1>
+  <!-- Votre tableau ici -->
+</body>
+</html>`,
+        solution: `<!DOCTYPE html>
+<html>
+<head><title>Tableaux</title></head>
+<body>
+  <h1>Mon Premier Tableau</h1>
+  <table>
+    <tr>
+      <td>Ligne 1, Cellule 1</td>
+      <td>Ligne 1, Cellule 2</td>
+    </tr>
+    <tr>
+      <td>Ligne 2, Cellule 1</td>
+      <td>Ligne 2, Cellule 2</td>
+    </tr>
+  </table>
+</body>
+</html>`,
+        unlockedBy: 'L3M3'
+    },
+    {
+        id: 'L4M2',
+        type: 'practice',
+        title: 'En-têtes de Tableau',
+        duration: '8 min',
+        level: 4,
+        module: 4,
+        instructions: "Ajoutez une ligne d'en-tête à votre tableau en utilisant les balises `<thead>`, `<th>`.",
+        initialCode: `<!DOCTYPE html>
+<html>
+<head><title>Tableaux avec En-têtes</title></head>
+<body>
+  <table>
+    <tr>
+      <td>Prénom</td>
+      <td>Nom</td>
+    </tr>
+    <tr>
+      <td>John</td>
+      <td>Doe</td>
+    </tr>
+  </table>
+</body>
+</html>`,
+        solution: `<!DOCTYPE html>
+<html>
+<head><title>Tableaux avec En-têtes</title></head>
+<body>
+  <table>
+    <thead>
+      <tr>
+        <th>Prénom</th>
+        <th>Nom</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>John</td>
+        <td>Doe</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>`,
+        unlockedBy: 'L4M1'
+    },
+    {
+        id: 'L4M3',
+        type: 'quiz',
+        title: 'Quiz : Les Tableaux',
+        duration: '5 min',
+        level: 4,
+        module: 4,
+        questions: [
+            { question: "Quelle balise définit une ligne dans un tableau HTML ?", options: ["<td>", "<tr>", "<th>", "<table>"], correctAnswer: 1 },
+            { question: "Quelle balise est utilisée pour les cellules d'en-tête d'un tableau ?", options: ["<head>", "<td>", "<th>", "<header>"], correctAnswer: 2 }
+        ],
+        unlockedBy: 'L4M2'
+    },
+    // Module 5: Formulaires - Partie 1
+    {
+        id: 'L5M1',
+        type: 'lesson',
+        title: 'Introduction aux Formulaires',
+        duration: '12 min',
+        level: 5,
+        module: 5,
+        content: "<p>Les formulaires sont l'un des principaux points d'interaction sur le web. Ils permettent aux utilisateurs de saisir des données, comme du texte, des choix, etc. Un formulaire est défini par la balise <code>&lt;form&gt;</code>. À l'intérieur, vous utiliserez diverses balises d'entrée (<code>&lt;input&gt;</code>) pour collecter les données.</p>",
+        unlockedBy: 'L4M3'
+    },
+    {
+        id: 'L5M2',
+        type: 'practice',
+        title: 'Champs de Texte et Labels',
+        duration: '10 min',
+        level: 5,
+        module: 5,
+        instructions: "Créez un champ de texte pour un prénom avec un `label` correspondant. Liez le label au champ avec l'attribut `for`.",
+        initialCode: `<!DOCTYPE html>
+<html>
+<body>
+  <form>
+    <!-- Votre code ici -->
+  </form>
+</body>
+</html>`,
+        solution: `<!DOCTYPE html>
+<html>
+<body>
+  <form>
+    <label for="fname">Prénom:</label><br>
+    <input type="text" id="fname" name="fname">
+  </form>
+</body>
+</html>`,
+        unlockedBy: 'L5M1'
+    },
+    // Module 6: Formulaires - Partie 2
+    {
+        id: 'L6M1',
+        type: 'practice',
+        title: 'Cases à Cocher',
+        duration: '10 min',
+        level: 6,
+        module: 6,
+        instructions: "Ajoutez une case à cocher avec le label 'J'accepte les termes'.",
+        initialCode: `<form>
+  <label for="fname">Prénom:</label><br>
+  <input type="text" id="fname" name="fname"><br>
+  <!-- Votre case à cocher ici -->
+</form>`,
+        solution: `<form>
+  <label for="fname">Prénom:</label><br>
+  <input type="text" id="fname" name="fname"><br>
+  <input type="checkbox" id="terms" name="terms">
+  <label for="terms">J'accepte les termes</label>
+</form>`,
+        unlockedBy: 'L5M2'
+    },
+    {
+        id: 'L6M2',
+        type: 'quiz',
+        title: 'Quiz : Formulaires',
+        duration: '5 min',
+        level: 6,
+        module: 6,
+        questions: [
+            { question: "Quel attribut `input` est utilisé pour un champ de mot de passe ?", options: ["text", "password", "secure", "hidden"], correctAnswer: 1 },
+            { question: "La balise `<label>` améliore :", options: ["Le style", "L'accessibilité", "La vitesse", "Rien"], correctAnswer: 1 }
+        ],
+        unlockedBy: 'L6M1'
+    },
+    // Module 7: Sémantique
+    {
+        id: 'L7M1',
+        type: 'lesson',
+        title: 'HTML Sémantique',
+        duration: '15 min',
+        level: 7,
+        module: 7,
+        content: "<p>Le HTML sémantique consiste à utiliser des balises HTML qui décrivent le sens du contenu qu'elles renferment. Des balises comme <code>&lt;header&gt;</code>, <code>&lt;footer&gt;</code>, <code>&lt;article&gt;</code>, et <code>&lt;nav&gt;</code> donnent une structure et un sens à votre document, ce qui est crucial pour l'accessibilité et le SEO.</p>",
+        unlockedBy: 'L6M2'
+    },
+    {
+        id: 'L7M2',
+        type: 'practice',
+        title: 'Structurer une Page',
+        duration: '15 min',
+        level: 7,
+        module: 7,
+        instructions: "Structurez la page en utilisant les balises `<header>`, `<main>`, et `<footer>`.",
+        initialCode: `<div>
+  <h1>Mon Site Web</h1>
+</div>
+<div>
+  <p>Contenu principal...</p>
+</div>
+<div>
+  <p>Copyright 2024</p>
+</div>`,
+        solution: `<header>
+  <h1>Mon Site Web</h1>
+</header>
+<main>
+  <p>Contenu principal...</p>
+</main>
+<footer>
+  <p>Copyright 2024</p>
+</footer>`,
+        unlockedBy: 'L7M1'
+    },
+    // Module 8: Multimédia
+    {
+        id: 'L8M1',
+        type: 'practice',
+        title: 'Intégrer de l\'Audio',
+        duration: '10 min',
+        level: 8,
+        module: 8,
+        instructions: "Intégrez un fichier audio dans la page en utilisant la balise `<audio>` avec les contrôles activés.",
+        initialCode: `<h1>Écoutez ce son</h1>
+<!-- Votre code audio ici -->`,
+        solution: `<h1>Écoutez ce son</h1>
+<audio controls>
+  <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg">
+  Votre navigateur ne supporte pas l'élément audio.
+</audio>`,
+        unlockedBy: 'L7M2'
+    },
+    {
+        id: 'L8M2',
+        type: 'practice',
+        title: 'Intégrer une Vidéo',
+        duration: '10 min',
+        level: 8,
+        module: 8,
+        instructions: "Intégrez un fichier vidéo avec les contrôles. Utilisez une largeur de 320 et une hauteur de 240.",
+        initialCode: `<h1>Regardez cette vidéo</h1>
+<!-- Votre code vidéo ici -->`,
+        solution: `<h1>Regardez cette vidéo</h1>
+<video width="320" height="240" controls>
+  <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+  Votre navigateur ne supporte pas la balise vidéo.
+</video>`,
+        unlockedBy: 'L8M1'
+    }
 ];
 
 const moduleDefinitions: Omit<Module, 'lessons'>[] = [
     { title: 'Module 1 : Les Fondations du HTML', moduleNumber: 1 },
     { title: 'Module 2 : Liens et Images', moduleNumber: 2, unlockedBy: 'L1M2' },
     { title: 'Module 3 : Listes et Sémantique', moduleNumber: 3, unlockedBy: 'L2M3' },
+    { title: 'Module 4 : Tableaux de Données', moduleNumber: 4, unlockedBy: 'L3M3' },
+    { title: 'Module 5 : Formulaires Interactifs - Partie 1', moduleNumber: 5, unlockedBy: 'L4M3' },
+    { title: 'Module 6 : Formulaires Interactifs - Partie 2', moduleNumber: 6, unlockedBy: 'L5M2' },
+    { title: 'Module 7 : HTML Sémantique pour la Structure', moduleNumber: 7, unlockedBy: 'L6M2' },
+    { title: 'Module 8 : Multimédia et Finalisation', moduleNumber: 8, unlockedBy: 'L7M2' }
 ];
 
 export const modulesData: Module[] = moduleDefinitions.map(moduleDef => {
