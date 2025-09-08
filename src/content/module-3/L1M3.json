@@ -4,5 +4,6 @@
     "duration": "10 min",
     "level": 3,
     "module": 3,
-    "content": "<h2>Organiser l'Information</h2><p>HTML propose deux types de listes principaux :</p><ul><li><strong>Listes non ordonnées (<code>&lt;ul&gt;</code>)</strong> : Pour les éléments sans ordre particulier. Chaque item est une balise <code>&lt;li&gt;</code>.</li><li><strong>Listes ordonnées (<code>&lt;ol&gt;</code>)</strong> : Pour les éléments où l'ordre est important (étapes, classements). Chaque item est aussi une balise <code>&lt;li&gt;</code>.</li></ul><p>Exemple de liste non ordonnée :</p><pre><code>&lt;ul&gt;\n  &lt;li&gt;Lait&lt;/li&gt;\n  &lt;li&gt;Pain&lt;/li&gt;\n  &lt;li&gt;Fromage&lt;/li&gt;\n&lt;/ul&gt;</code></pre>"
+    "unlockedBy": "L5M2",
+    "content": "<h2>Organiser l'Information</h2><p>HTML propose deux types de listes principaux :</p><ul><li><strong>Listes non ordonnées (<code>&lt;ul&gt;</code>)</strong> : Pour les éléments sans ordre particulier. Chaque item est une balise <code>&lt;li&gt;</code>.</li><li><strong>Listes ordonnées (<code>&lt;ol&gt;</code>)</strong> : Pour les éléments où l'ordre est important (étapes, classements). Chaque item est aussi une balise <code>&lt;li&gt;</code>.</li></ul><p>Exemple de liste non ordonnée :</p><pre><code class='language-html'>&lt;ul&gt;\\n  &lt;li&gt;Lait&lt;/li&gt;\\n  &lt;li&gt;Pain&lt;/li&gt;\\n  &lt;li&gt;Fromage&lt;/li&gt;\\n&lt;/ul&gt;</code></pre>"
 }
