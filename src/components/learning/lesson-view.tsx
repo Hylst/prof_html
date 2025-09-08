@@ -63,7 +63,7 @@ function parseContent(htmlString: string) {
                 return <div key={key}>{DICTIONARY[diagramKey]}</div>
             }
         }
-        // Fallback for other tags
+        // Fallback for other tags, including styled divs
         return <div key={key} dangerouslySetInnerHTML={{ __html: el.outerHTML }} />;
     });
 }
@@ -122,5 +122,3 @@ export default function LessonView({ lesson }: LessonViewProps) {
     </Card>
   );
 }
-
-    
