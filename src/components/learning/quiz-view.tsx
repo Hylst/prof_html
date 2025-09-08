@@ -9,7 +9,7 @@ import { Label } from '@/components/ui/label';
 import { useUserProgress } from '@/hooks/use-user-progress';
 import { useToast } from '@/hooks/use-toast';
 import { useAudio } from '@/hooks/use-audio';
-import { CheckCircle, XCircle, Award, Star } from 'lucide-react';
+import { Award, Star } from 'lucide-react';
 import Link from 'next/link';
 import { Progress } from '../ui/progress';
 
