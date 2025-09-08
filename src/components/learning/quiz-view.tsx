@@ -31,7 +31,7 @@ export default function QuizView({ lesson }: Props) {
 
   const questions = lesson.questions || [];
   const currentQuestion = questions[currentQuestionIndex];
-  const progressPercentage = ((currentQuestionIndex + 1) / questions.length) * 100;
+  const progressPercentage = ((currentQuestionIndex) / questions.length) * 100;
 
   const handleSelectAnswer = (optionIndex: number) => {
     setSelectedAnswers((prev) => ({
@@ -126,7 +126,7 @@ export default function QuizView({ lesson }: Props) {
         <div className="pt-4">
             <div className="flex items-center justify-between text-sm text-muted-foreground mb-2">
                 <span>Progression</span>
-                <span>{currentQuestionIndex + 1} / {questions.length}</span>
+                <span>Question {currentQuestionIndex + 1} sur {questions.length}</span>
             </div>
             <Progress value={progressPercentage} />
         </div>
