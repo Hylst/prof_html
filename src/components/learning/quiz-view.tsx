@@ -31,7 +31,7 @@ export default function QuizView({ lesson }: Props) {
 
   const questions = lesson.questions || [];
   const currentQuestion = questions[currentQuestionIndex];
-  const progressPercentage = ((currentQuestionIndex) / questions.length) * 100;
+  const progressPercentage = ((currentQuestionIndex + 1) / questions.length) * 100;
 
   const handleSelectAnswer = (optionIndex: number) => {
     setSelectedAnswers((prev) => ({
