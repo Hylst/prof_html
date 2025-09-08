@@ -19,7 +19,7 @@ import {
   User,
   Settings,
   Menu,
-  HelpCircle
+  BrainCircuit,
 } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -28,7 +28,7 @@ import { Button } from "../ui/button";
 const navItems = [
     { href: "/", label: "Tableau de Bord", icon: LayoutDashboard },
     { href: "/lessons", label: "Leçons", icon: BookOpen },
-    { href: "/quiz", label: "Quiz", icon: HelpCircle },
+    { href: "/quiz", label: "Quiz", icon: BrainCircuit },
 ];
 
 const footerNavItems = [
