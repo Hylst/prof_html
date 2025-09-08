@@ -1,14 +1,24 @@
 
+export type LessonType = 'lesson' | 'quiz' | 'practice';
+
 export type Lesson = {
   id: string;
+  type: LessonType;
   title: string;
   duration: string;
   level: number;
   module: number;
-  instructions: string;
-  initialCode: string;
-  solution: string;
   unlockedBy?: string;
+  // For 'practice' type
+  instructions?: string;
+  initialCode?: string;
+  solution?: string;
+  // For 'quiz' type
+  questions?: {
+    question: string;
+    options: string[];
+    correctAnswer: number;
+  }[];
 };
 
 export type Module = {
@@ -22,6 +32,7 @@ export const lessonsData: Lesson[] = [
     // Module 1
     {
         id: 'L1M1',
+        type: 'practice',
         title: 'Fondations : Structure de Base',
         duration: '10 min',
         level: 1,
@@ -48,6 +59,7 @@ export const lessonsData: Lesson[] = [
     },
     {
         id: 'L1M2',
+        type: 'practice',
         title: 'Les balises de texte : Titres et Paragraphes',
         duration: '8 min',
         level: 1,
@@ -78,6 +90,7 @@ export const lessonsData: Lesson[] = [
     // Module 2
     {
         id: 'L2M1',
+        type: 'practice',
         title: 'Créer des hyperliens',
         duration: '7 min',
         level: 2,
@@ -105,6 +118,7 @@ export const lessonsData: Lesson[] = [
     },
      {
         id: 'L2M2',
+        type: 'practice',
         title: 'Insérer des images',
         duration: '10 min',
         level: 2,
@@ -134,6 +148,7 @@ export const lessonsData: Lesson[] = [
     },
     {
         id: 'L2M3',
+        type: 'practice',
         title: 'Attributs d\'image pour l\'accessibilité',
         duration: '8 min',
         level: 2,
@@ -158,7 +173,86 @@ export const lessonsData: Lesson[] = [
   </body>
 </html>`,
         unlockedBy: 'L2M2'
-    }
+    },
+    // Module 3
+    {
+        id: 'L3M1',
+        type: 'lesson',
+        title: 'Introduction aux Listes',
+        duration: '10 min',
+        level: 3,
+        module: 3,
+        unlockedBy: 'L2M3',
+    },
+    {
+        id: 'L3M2',
+        type: 'practice',
+        title: 'Pratique : Listes Ordonnées et Non Ordonnées',
+        duration: '12 min',
+        level: 3,
+        module: 3,
+        instructions: "Créez une liste non ordonnée de vos 3 fruits préférés, puis une liste ordonnée des étapes pour faire du café.",
+        initialCode: `<!DOCTYPE html>
+<html>
+<head>
+  <title>Pratique des listes</title>
+</head>
+<body>
+  <h1>Mes listes</h1>
+  <!-- Votre liste de fruits ici -->
+  <!-- Votre liste d'étapes ici -->
+</body>
+</html>`,
+        solution: `<!DOCTYPE html>
+<html>
+<head>
+  <title>Pratique des listes</title>
+</head>
+<body>
+  <h1>Mes listes</h1>
+  <h2>Fruits préférés</h2>
+  <ul>
+    <li>Fraise</li>
+    <li>Banane</li>
+    <li>Framboise</li>
+  </ul>
+  <h2>Comment faire du café</h2>
+  <ol>
+    <li>Moudre les grains</li>
+    <li>Faire bouillir l'eau</li>
+    <li>Verser l'eau sur le café</li>
+    <li>Déguster</li>
+  </ol>
+</body>
+</html>`,
+        unlockedBy: 'L3M1'
+    },
+    {
+        id: 'L3M3',
+        type: 'quiz',
+        title: 'Quiz : Les Listes',
+        duration: '5 min',
+        level: 3,
+        module: 3,
+        questions: [
+            {
+                question: "Quelle balise est utilisée pour créer un élément dans une liste ?",
+                options: ["<item>", "<li>", "<dl>", "<list>"],
+                correctAnswer: 1
+            },
+            {
+                question: "Quelle est la différence entre `<ol>` et `<ul>` ?",
+                options: ["`<ol>` est pour les listes longues, `<ul>` pour les courtes", "`<ol>` crée une liste ordonnée (numérotée), `<ul>` une liste non ordonnée (à puces)", "Il n'y a pas de différence", "`<ol>` est obsolète"],
+                correctAnswer: 1
+            },
+            {
+                question: "Peut-on imbriquer des listes les unes dans les autres ?",
+                options: ["Oui", "Non"],
+                correctAnswer: 0
+            }
+        ],
+        unlockedBy: 'L3M2'
+    },
 ];
 
 const moduleDefinitions: Omit<Module, 'lessons'>[] = [
@@ -170,7 +264,7 @@ const moduleDefinitions: Omit<Module, 'lessons'>[] = [
 export const modulesData: Module[] = moduleDefinitions.map(moduleDef => {
     const moduleLessons = lessonsData
         .filter(lesson => lesson.module === moduleDef.moduleNumber)
-        .map(({ id, title, duration }) => ({ id, title, duration }));
+        .map(({ id, title, duration, type }) => ({ id, title, duration, type }));
     
     return {
         ...moduleDef,

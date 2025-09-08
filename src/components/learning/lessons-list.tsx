@@ -1,3 +1,4 @@
+
 "use client";
 
 import {
@@ -11,8 +12,14 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { useUserProgress } from '@/hooks/use-user-progress';
 import { modulesData } from '@/lib/lessons-data';
-import { CheckCircle, Lock, PlayCircle } from 'lucide-react';
+import { CheckCircle, Lock, PlayCircle, Mic, FileText, BrainCircuit } from 'lucide-react';
 import Link from 'next/link';
+
+const lessonTypeIcons = {
+    lesson: FileText,
+    quiz: BrainCircuit,
+    practice: PlayCircle,
+};
 
 export default function LessonsList() {
     const { userProgress } = useUserProgress();
@@ -40,18 +47,23 @@ export default function LessonsList() {
                     <div className="space-y-4 p-4 pl-12 border-l-2 border-primary ml-5">
                         {module.lessons.map((lesson) => {
                              const isCompleted = completedLessons.includes(lesson.id);
+                             const LessonIcon = lessonTypeIcons[lesson.type] || PlayCircle;
+                             const lessonUrl = lesson.type === 'practice' ? `/lessons/${lesson.id}` : `/${lesson.type}/${lesson.id}`;
+
                              return (
                                 <Card key={lesson.id} className={`transition-all ${isLocked ? 'bg-muted/50' : 'hover:border-primary/80 hover:shadow-md'}`}>
                                 <CardContent className="p-4 flex items-center justify-between">
-                                    <div>
-                                    <h4 className="font-semibold">{lesson.title}</h4>
-                                    <p className="text-sm text-muted-foreground">{lesson.duration}</p>
+                                    <div className="flex items-center gap-4">
+                                      <LessonIcon className="h-5 w-5 text-primary" />
+                                      <div>
+                                        <h4 className="font-semibold">{lesson.title}</h4>
+                                        <p className="text-sm text-muted-foreground">{lesson.duration}</p>
+                                      </div>
                                     </div>
                                     <div className="flex items-center gap-2">
                                     {isCompleted && <Badge variant="secondary">Terminé</Badge>}
                                     <Button size="sm" asChild disabled={isLocked}>
-                                        <Link href={`/lessons/${lesson.id}`}>
-                                        {isCompleted ? null : <PlayCircle className="mr-2"/>}
+                                        <Link href={lessonUrl}>
                                         {isCompleted ? 'Revoir' : 'Commencer'}
                                         </Link>
                                     </Button>
