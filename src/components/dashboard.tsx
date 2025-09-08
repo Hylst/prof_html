@@ -8,6 +8,7 @@ import { ArrowRight, CheckCheck } from 'lucide-react';
 import Link from 'next/link';
 import { useUserProgress } from '@/hooks/use-user-progress';
 import { lessonsData } from '@/lib/lessons-data';
+import AdaptiveContentCard from './learning/adaptive-content-card';
 
 function getNextLesson(completedLessons: string[]) {
   const completedSet = new Set(completedLessons);
@@ -28,29 +29,32 @@ export default function Dashboard() {
           <BadgesCard />
         </div>
       </div>
-      <Card className="w-full hover:shadow-xl transition-shadow shadow-none border-transparent">
-        <CardHeader>
-            <CardTitle className="font-headline text-2xl">{nextLesson ? 'Prochaine Leçon' : 'Félicitations !'}</CardTitle>
-        </CardHeader>
-        <CardContent>
-            <p className="text-muted-foreground">{nextLesson ? nextLesson.instructions || nextLesson.title : 'Vous avez terminé toutes les leçons disponibles. Revenez bientôt pour de nouveaux défis !'}</p>
-        </CardContent>
-        {nextLesson ? (
-            <CardFooter>
-                <Button asChild>
-                    <Link href={`/lessons/${nextLesson.id}`}>
-                        Continuer la leçon <ArrowRight className="ml-2" />
-                    </Link>
-                </Button>
-            </CardFooter>
-        ) : (
-            <CardFooter>
-                <Button disabled>
-                    Toutes les leçons terminées <CheckCheck className="ml-2" />
-                </Button>
-            </CardFooter>
-        )}
-      </Card>
+       <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+          <Card className="w-full hover:shadow-xl transition-shadow shadow-none border-transparent">
+            <CardHeader>
+                <CardTitle className="font-headline text-2xl">{nextLesson ? 'Prochaine Leçon' : 'Félicitations !'}</CardTitle>
+            </CardHeader>
+            <CardContent>
+                <p className="text-muted-foreground">{nextLesson ? nextLesson.instructions || nextLesson.title : 'Vous avez terminé toutes les leçons disponibles. Revenez bientôt pour de nouveaux défis !'}</p>
+            </CardContent>
+            {nextLesson ? (
+                <CardFooter>
+                    <Button asChild>
+                        <Link href={`/lessons/${nextLesson.id}`}>
+                            Continuer la leçon <ArrowRight className="ml-2" />
+                        </Link>
+                    </Button>
+                </CardFooter>
+            ) : (
+                <CardFooter>
+                    <Button disabled>
+                        Toutes les leçons terminées <CheckCheck className="ml-2" />
+                    </Button>
+                </CardFooter>
+            )}
+          </Card>
+          <AdaptiveContentCard />
+       </div>
     </div>
   );
 }
