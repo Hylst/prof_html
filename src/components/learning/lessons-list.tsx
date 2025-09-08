@@ -30,7 +30,7 @@ export default function LessonsList() {
     <div className="space-y-6">
       <Card>
         <CardHeader>
-          <CardTitle className="font-headline text-3xl gradient-text">Parcours d'Apprentissage HTML</CardTitle>
+          <CardTitle className="font-headline text-2xl md:text-3xl gradient-text">Parcours d'Apprentissage HTML</CardTitle>
         </CardHeader>
       </Card>
       <Accordion type="single" collapsible defaultValue="item-0" className="w-full">
@@ -41,14 +41,14 @@ export default function LessonsList() {
 
             return (
                  <AccordionItem value={`item-${index}`} key={module.title}>
-                    <AccordionTrigger className="font-headline text-xl hover:no-underline">
+                    <AccordionTrigger className="font-headline text-lg md:text-xl hover:no-underline">
                     <div className="flex items-center gap-4">
                         <ModuleIcon className={moduleIconColor} />
                         <span>{module.title}</span>
                     </div>
                     </AccordionTrigger>
                     <AccordionContent>
-                    <div className="space-y-4 p-4 pl-12 border-l-2 border-primary/20 ml-5">
+                    <div className="space-y-4 p-2 md:p-4 md:pl-12 border-l-2 border-primary/20 ml-5">
                         {module.lessons.map((lesson) => {
                              const isCompleted = completedSet.has(lesson.id);
                              const isLocked = (!lesson.unlockedBy ? false : !completedSet.has(lesson.unlockedBy)) || isModuleLocked;
@@ -57,7 +57,7 @@ export default function LessonsList() {
 
                              return (
                                 <Card key={lesson.id} className={`transition-all ${isLocked ? 'bg-muted/50' : 'hover:border-primary/80 hover:shadow-md'}`}>
-                                <CardContent className="p-4 flex items-center justify-between">
+                                <CardContent className="p-3 md:p-4 flex items-center justify-between">
                                     <div className="flex items-center gap-4">
                                       <LessonIcon className={`h-5 w-5 ${isLocked ? 'text-muted-foreground' : 'text-primary'}`} />
                                       <div>
@@ -66,7 +66,7 @@ export default function LessonsList() {
                                       </div>
                                     </div>
                                     <div className="flex items-center gap-2">
-                                    {isCompleted && <Badge variant="secondary">Terminé</Badge>}
+                                    {isCompleted && <Badge variant="secondary" className="hidden sm:inline-flex">Terminé</Badge>}
                                     <Button size="sm" asChild disabled={isLocked}>
                                         <Link href={lessonUrl}>
                                         {isCompleted ? 'Revoir' : 'Commencer'}
