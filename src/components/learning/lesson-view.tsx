@@ -4,9 +4,6 @@
 import {
   Card,
   CardContent,
-  CardHeader,
-  CardTitle,
-  CardDescription
 } from '@/components/ui/card';
 import InteractiveEditor from './interactive-editor';
 import { type Lesson, LessonContentBlock } from '@/lib/lessons-data';
@@ -79,23 +76,24 @@ export default function LessonView({ lesson }: LessonViewProps) {
     
     if (lesson.type === 'practice') {
        return (
-            <div className="max-w-4xl mx-auto">
-                <Card className="w-full">
-                    <CardHeader>
-                        <CardDescription>
-                        Niveau {lesson.level} - Module {lesson.module}
-                        </CardDescription>
-                        <CardTitle className="font-headline text-3xl">{lesson.title}</CardTitle>
-                        <p className="text-muted-foreground pt-2">{lesson.instructions}</p>
-                    </CardHeader>
-                    <CardContent>
-                        <InteractiveEditor
-                        lessonId={lesson.id}
-                        initialCode={lesson.initialCode!}
-                        solution={lesson.solution!}
-                        />
-                    </CardContent>
-                </Card>
+            <div className="max-w-6xl mx-auto px-4">
+                <header className="text-center p-4 md:p-8 bg-gradient-to-br from-primary to-accent rounded-lg shadow-lg text-white relative overflow-hidden mb-8 md:mb-12">
+                     <div className="absolute top-0 left-0 w-full h-full overflow-hidden z-0">
+                        <div className="absolute top-0 -left-full h-full w-1/2 
+                                        bg-gradient-to-r from-transparent via-white/20 to-transparent 
+                                        animate-[highlight_5s_ease-in-out_infinite]">
+                        </div>
+                    </div>
+                    <div className="relative z-10">
+                        <h1 className="font-headline text-2xl md:text-4xl font-bold">{lesson.title}</h1>
+                        <p className="text-md md:text-lg opacity-90 mt-2">{lesson.duration}</p>
+                    </div>
+                </header>
+                <InteractiveEditor
+                lessonId={lesson.id}
+                initialCode={lesson.initialCode!}
+                solution={lesson.solution!}
+                />
             </div>
        )
     }
@@ -103,7 +101,7 @@ export default function LessonView({ lesson }: LessonViewProps) {
   // Default to lesson type
   return (
     <div className="max-w-4xl mx-auto">
-        <header className="text-center p-8 bg-gradient-to-br from-primary to-accent rounded-lg shadow-lg text-white relative overflow-hidden mb-12">
+        <header className="text-center p-4 md:p-8 bg-gradient-to-br from-primary to-accent rounded-lg shadow-lg text-white relative overflow-hidden mb-8 md:mb-12">
              <div className="absolute top-0 left-0 w-full h-full overflow-hidden z-0">
                 <div className="absolute top-0 -left-full h-full w-1/2 
                                 bg-gradient-to-r from-transparent via-white/20 to-transparent 
@@ -111,13 +109,13 @@ export default function LessonView({ lesson }: LessonViewProps) {
                 </div>
             </div>
             <div className="relative z-10">
-                <h1 className="font-headline text-4xl font-bold">{lesson.title}</h1>
+                <h1 className="font-headline text-3xl md:text-4xl font-bold">{lesson.title}</h1>
                 <p className="text-lg opacity-90 mt-2">{lesson.duration}</p>
             </div>
         </header>
 
         <Card>
-            <CardContent className="prose dark:prose-invert max-w-none p-6 md:p-8">
+            <CardContent className="prose dark:prose-invert max-w-none p-4 md:p-8">
                 {isClient ? (
                     lesson.content?.map(renderContentBlock)
                 ) : (

@@ -31,7 +31,7 @@ const variants = {
 
 export default function AnalogyBlock({ title, items }: Props) {
     return (
-        <div className="my-6 rounded-lg border bg-muted/30 p-6">
+        <div className="my-6 rounded-lg border bg-muted/30 p-4 md:p-6">
             <h3 className="text-xl font-headline font-semibold mb-4">{title}</h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 {items.map((item, index) => (
