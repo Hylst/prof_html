@@ -6,9 +6,7 @@
     "level": 5,
     "module": 5,
     "instructions": "Créez une balise `<form>` qui envoie ses données à '/submit-form.php' en utilisant la méthode POST.",
-    "initialCode": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Contact</title>\n</head>\n<body>\n  <!-- Votre formulaire ici -->
-</body>
-</html>",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Contact</title>\n</head>\n<body>\n  <!-- Votre formulaire ici -->\n</body>\n</html>",
     "solution": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Contact</title>\n</head>\n<body>\n  <form action=\"/submit-form.php\" method=\"POST\">\n  </form>\n</body>\n</html>",
     "unlockedBy": "L5M1"
 }
