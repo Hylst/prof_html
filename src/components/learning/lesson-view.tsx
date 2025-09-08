@@ -15,6 +15,7 @@ import { Info } from 'lucide-react';
 import QuizView from './quiz-view';
 import CodeSnippet from './code-snippet';
 import BoxModelDiagram from './diagrams/box-model-diagram';
+import HtmlTagDiagram from './diagrams/html-tag-diagram';
 
 type LessonViewProps = {
     lesson: Lesson | undefined;
@@ -22,6 +23,7 @@ type LessonViewProps = {
 
 const DICTIONARY = {
     "box-model": <BoxModelDiagram />,
+    "html-tag": <HtmlTagDiagram />,
 }
 
 // A simple parser to transform the lesson content HTML into React components
@@ -120,3 +122,5 @@ export default function LessonView({ lesson }: LessonViewProps) {
     </Card>
   );
 }
+
+    
