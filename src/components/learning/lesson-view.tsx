@@ -12,10 +12,48 @@ import { type Lesson } from '@/lib/lessons-data';
 import { Alert, AlertTitle, AlertDescription } from '@/components/ui/alert';
 import { Info } from 'lucide-react';
 import QuizView from './quiz-view';
+import CodeSnippet from './code-snippet';
 
 type LessonViewProps = {
     lesson: Lesson | undefined;
 }
+
+// A simple parser to transform the lesson content HTML into React components
+function parseContent(htmlString: string) {
+    if (typeof window === 'undefined') return [];
+    
+    const parser = new DOMParser();
+    const doc = parser.parseFromString(htmlString, 'text/html');
+    const elements = Array.from(doc.body.children);
+
+    return elements.map((el, index) => {
+        const key = `el-${index}`;
+        if (el.tagName.toLowerCase() === 'pre') {
+            const codeEl = el.querySelector('code');
+            const codeContent = codeEl ? codeEl.innerText : el.innerText;
+            const lang = codeEl?.className.replace('language-', '') || 'html';
+            return <CodeSnippet key={key} language={lang}>{codeContent}</CodeSnippet>;
+        }
+        if (el.tagName.toLowerCase() === 'p') {
+            return <p key={key} dangerouslySetInnerHTML={{ __html: el.innerHTML }} className="mb-4 leading-relaxed" />;
+        }
+        if (el.tagName.toLowerCase() === 'h1') {
+            return <h1 key={key} dangerouslySetInnerHTML={{ __html: el.innerHTML }} className="text-3xl font-bold mt-6 mb-3 font-headline" />;
+        }
+        if (el.tagName.toLowerCase() === 'h2') {
+            return <h2 key={key} dangerouslySetInnerHTML={{ __html: el.innerHTML }} className="text-2xl font-semibold mt-6 mb-3 font-headline" />;
+        }
+        if (el.tagName.toLowerCase() === 'ul') {
+            return <ul key={key} dangerouslySetInnerHTML={{ __html: el.innerHTML }} className="list-disc pl-5 mb-4 space-y-2" />;
+        }
+         if (el.tagName.toLowerCase() === 'ol') {
+            return <ol key={key} dangerouslySetInnerHTML={{ __html: el.innerHTML }} className="list-decimal pl-5 mb-4 space-y-2" />;
+        }
+        // Fallback for other tags
+        return <div key={key} dangerouslySetInnerHTML={{ __html: el.outerHTML }} />;
+    });
+}
+
 
 export default function LessonView({ lesson }: LessonViewProps) {
     if (!lesson) {
@@ -43,7 +81,8 @@ export default function LessonView({ lesson }: LessonViewProps) {
                     </CardDescription>
                     <CardTitle className="font-headline text-3xl gradient-text">{lesson.title}</CardTitle>
                 </CardHeader>
-                <CardContent className="prose prose-sm max-w-none dark:prose-invert" dangerouslySetInnerHTML={{ __html: lesson.content || '' }}>
+                <CardContent className="prose prose-sm max-w-none dark:prose-invert">
+                    {lesson.content ? parseContent(lesson.content) : null}
                 </CardContent>
             </Card>
        )
