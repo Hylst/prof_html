@@ -16,7 +16,7 @@ export default function ProgressCard() {
 
   return (
     <Card className="h-full relative overflow-hidden transition-shadow hover:shadow-xl shadow-none border-transparent">
-       <div className="absolute top-0 right-0 h-16 w-16 bg-gradient-to-bl from-accent/20 to-transparent"></div>
+       <div className="absolute top-0 right-0 h-20 w-20 bg-gradient-to-bl from-accent/20 to-transparent rounded-tr-lg"></div>
       <CardHeader>
         <CardTitle className="font-headline text-2xl">
           <span className="gradient-text">Votre Progression</span>
@@ -28,10 +28,10 @@ export default function ProgressCard() {
             <p className="font-semibold">
               Niveau : <span className="text-primary">{userProgress.level}</span>
             </p>
-            <div className="flex items-center gap-1 text-sm text-muted-foreground">
-              <Star className="h-4 w-4 fill-accent text-accent" />
+            <div className="flex items-center gap-1 text-sm font-medium text-accent">
+              <Star className="h-4 w-4 fill-current" />
               <span>
-                {userProgress.xp} / {userProgress.nextLevelXp}
+                {userProgress.xp} / {userProgress.nextLevelXp} XP
               </span>
             </div>
           </div>
