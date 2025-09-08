@@ -1,0 +1,14 @@
+{
+    "id": "L11M3",
+    "type": "quiz",
+    "title": "Quiz : Culture Web",
+    "duration": "5 min",
+    "level": 11,
+    "module": 11,
+    "questions": [
+        { "question": "Dans le modèle client-serveur, quel est le rôle de votre navigateur ?", "options": ["Serveur", "Client", "Protocole", "Base de données"], "correctAnswer": 1 },
+        { "question": "Quel langage est responsable du style d'une page ?", "options": ["HTML", "JavaScript", "Python", "CSS"], "correctAnswer": 3 },
+        { "question": "Que signifie le 'S' dans HTTPS ?", "options": ["Simple", "Standard", "Sécurisé", "Serveur"], "correctAnswer": 2 }
+    ],
+    "unlockedBy": "L11M2"
+}

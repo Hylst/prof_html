@@ -1,0 +1,14 @@
+{
+    "id": "L12M3",
+    "type": "quiz",
+    "title": "Quiz : API et Intégrations",
+    "duration": "5 min",
+    "level": 12,
+    "module": 12,
+    "questions": [
+        { "question": "Que signifie API ?", "options": ["Application Protocol Interface", "Application Programming Interface", "Automated Programming Integration", "Advanced Program Interaction"], "correctAnswer": 1 },
+        { "question": "Quelle balise est la plus couramment utilisée pour intégrer du contenu externe simple comme une carte ?", "options": ["<embed>", "<object>", "<link>", "<iframe>"], "correctAnswer": 3 },
+        { "question": "L'utilisation d'une API nécessite-t-elle toujours du JavaScript ?", "options": ["Oui, toujours", "Non, des intégrations simples peuvent se faire avec du code fourni (comme les iframes)", "Oui, et aussi du PHP", "Non, le HTML seul suffit pour toutes les API"], "correctAnswer": 1 }
+    ],
+    "unlockedBy": "L12M2"
+}

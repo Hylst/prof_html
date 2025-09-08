@@ -1,0 +1,10 @@
+{
+    "id": "L4M3",
+    "type": "lesson",
+    "title": "Fusionner des Cellules avec colspan et rowspan",
+    "duration": "8 min",
+    "level": 4,
+    "module": 4,
+    "content": "\n            <p>Parfois, vous avez besoin qu'une cellule s'étende sur plusieurs colonnes ou lignes.</p>\n            <p><strong><code>colspan=\"2\"</code></strong> : Fait en sorte qu'une cellule (<code>&lt;th&gt;</code> ou <code>&lt;td&gt;</code>) s'étende sur la largeur de deux colonnes.</p>\n            <p><strong><code>rowspan=\"2\"</code></strong> : Fait en sorte qu'une cellule s'étende sur la hauteur de deux lignes.</p>\n            <p>C'est très utile pour créer des en-têtes complexes ou des mises en page de tableaux plus élaborées.</p>\n        ",
+    "unlockedBy": "L4M2"
+}

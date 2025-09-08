@@ -1,0 +1,10 @@
+{
+    "id": "L6M1",
+    "type": "lesson",
+    "title": "Aller plus loin avec les Formulaires : textarea, select, checkbox, radio",
+    "duration": "12 min",
+    "level": 6,
+    "module": 6,
+    "content": "\n            <p>En plus d'<code>&lt;input&gt;</code>, il existe d'autres balises de formulaire :</p>\n            <ul>\n                <li><strong><code>&lt;textarea&gt;</code></strong> : Pour du texte sur plusieurs lignes (ex: commentaires).</li>\n                <li><strong><code>&lt;select&gt;</code></strong> : Crée une liste déroulante. Contient des balises <code>&lt;option&gt;</code>.</li>\n                <li><strong><code>&lt;input type=\"checkbox\"&gt;</code></strong> : Une case à cocher pour des choix multiples.</li>\n                <li><strong><code>&lt;input type=\"radio\"&gt;</code></strong> : Un bouton radio pour un choix unique parmi un groupe. Les radios d'un même groupe doivent avoir le même attribut <code>name</code>.</li>\n            </ul>\n        ",
+    "unlockedBy": "L5M5"
+}

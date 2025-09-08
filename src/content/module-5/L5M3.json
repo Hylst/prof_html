@@ -1,0 +1,10 @@
+{
+    "id": "L5M3",
+    "type": "lesson",
+    "title": "Les Champs de Saisie : text, password, email, number",
+    "duration": "12 min",
+    "level": 5,
+    "module": 5,
+    "content": "\n            <p>La balise <code>&lt;input&gt;</code> est la plus polyvalente. Son comportement est défini par son attribut <code>type</code>.</p>\n            <ul>\n                <li><strong><code>type=\"text\"</code></strong> : Un champ de texte sur une seule ligne.</li>\n                <li><strong><code>type=\"password\"</code></strong> : Comme un champ de texte, mais les caractères sont masqués.</li>\n                <li><strong><code>type=\"email\"</code></strong> : Pour les adresses e-mail. Le navigateur peut vérifier le format.</li>\n                <li><strong><code>type=\"number\"</code></strong> : Pour les nombres. Le navigateur peut afficher des contrôles pour incrémenter/décrémenter.</li>\n                <li><strong><code>type=\"submit\"</code></strong> : Un bouton pour soumettre le formulaire.</li>\n            </ul>\n            <p>N'oubliez pas l'attribut <code>name</code>, qui est essentiel pour que les données soient envoyées.</p>\n        ",
+    "unlockedBy": "L5M2"
+}

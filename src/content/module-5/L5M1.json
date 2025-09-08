@@ -1,0 +1,10 @@
+{
+    "id": "L5M1",
+    "type": "lesson",
+    "title": "Introduction aux Formulaires HTML",
+    "duration": "7 min",
+    "level": 5,
+    "module": 5,
+    "content": "\n            <p>Les formulaires sont l'un des principaux points d'interaction sur le web. Ils permettent aux utilisateurs de soumettre des informations.</p>\n            <p>La balise principale est <code>&lt;form&gt;</code>. Elle a deux attributs importants :</p>\n            <ul>\n                <li><strong><code>action</code></strong> : L'URL où les données du formulaire seront envoyées pour traitement.</li>\n                <li><strong><code>method</code></strong> : La méthode HTTP à utiliser (généralement <code>GET</code> ou <code>POST</code>).</li>\n            </ul>\n            <p>À l'intérieur de la balise <code>&lt;form&gt;</code>, on place les différents champs de saisie.</p>\n        ",
+    "unlockedBy": "L4M5"
+}

@@ -1,0 +1,10 @@
+{
+    "id": "L3M3",
+    "type": "lesson",
+    "title": "Introduction à la Sémantique : header, footer, nav, main",
+    "duration": "10 min",
+    "level": 3,
+    "module": 3,
+    "content": "\n            <p>Le HTML sémantique consiste à utiliser des balises qui décrivent leur contenu. Cela aide les moteurs de recherche et les lecteurs d'écran à comprendre votre page.</p>\n            <ul>\n                <li><strong><code>&lt;header&gt;</code></strong>: L'en-tête de la page ou d'une section (contient souvent le logo, le titre, la navigation).</li>\n                <li><strong><code>&lt;nav&gt;</code></strong>: Un conteneur pour les liens de navigation principaux.</li>\n                <li><strong><code>&lt;main&gt;</code></strong>: Le contenu principal et unique de la page. Il ne devrait y en avoir qu'un par page.</li>\n                <li><strong><code>&lt;footer&gt;</code></strong>: Le pied de page (infos de contact, copyright, etc.).</li>\n            </ul>\n            <p>Utiliser ces balises au lieu de <code>&lt;div&gt;</code> partout rend votre code plus lisible et accessible.</p>\n        ",
+    "unlockedBy": "L3M2"
+}

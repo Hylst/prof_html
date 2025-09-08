@@ -1,0 +1,10 @@
+{
+    "id": "L7M3",
+    "type": "lesson",
+    "title": "La Différence entre `div` et les Balises Sémantiques",
+    "duration": "7 min",
+    "level": 7,
+    "module": 7,
+    "content": "\n            <p>Une question fréquente est : \"Quand utiliser <code>&lt;div&gt;</code> ?\"</p>\n            <p>La réponse est simple : utilisez <strong>toujours une balise sémantique si elle existe</strong> pour votre besoin. Si aucune balise sémantique (<code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;nav&gt;</code>, etc.) ne correspond sémantiquement à ce que vous voulez faire, alors utilisez <code>&lt;div&gt;</code>.</p>\n            <p><code>&lt;div&gt;</code> est un conteneur générique, sans signification sémantique. Il est principalement utilisé à des fins de mise en page avec CSS.</p>\n            <div class=\"p-4 border-l-4 border-accent bg-accent/10 my-4 rounded-r-lg\">\n              <h4 class=\"font-bold\">Règle d'or</h4>\n              <p>Sémantique d'abord, <code>div</code> en dernier recours.</p>\n            </div>\n        ",
+    "unlockedBy": "L7M2"
+}

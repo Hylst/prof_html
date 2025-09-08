@@ -1,0 +1,12 @@
+{
+    "id": "L3M2",
+    "type": "practice",
+    "title": "Construire une Liste de Courses",
+    "duration": "7 min",
+    "level": 3,
+    "module": 3,
+    "instructions": "Créez une liste de courses non ordonnée avec les éléments suivants : Pommes, Bananes, Carottes.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n  <head>\n    <title>Ma Liste de Courses</title>\n  </head>\n  <body>\n    <h1>Ma Liste de Courses</h1>\n    <!-- Votre liste ici -->\n  </body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n  <head>\n    <title>Ma Liste de Courses</title>\n  </head>\n  <body>\n    <h1>Ma Liste de Courses</h1>\n    <ul>\n      <li>Pommes</li>\n      <li>Bananes</li>\n      <li>Carottes</li>\n    </ul>\n  </body>\n</html>",
+    "unlockedBy": "L3M1"
+}

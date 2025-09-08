@@ -1,0 +1,10 @@
+{
+    "id": "L10M3",
+    "type": "lesson",
+    "title": "Images Responsives avec `<picture>`",
+    "duration": "12 min",
+    "level": 10,
+    "module": 10,
+    "content": "\n            <p>Pour servir différentes images en fonction de la taille de l'écran (et économiser de la bande passante sur mobile), on peut utiliser la balise <strong><code>&lt;picture&gt;</code></strong>.</p>\n            <p>Elle permet de spécifier plusieurs sources d'images (balises <code>&lt;source&gt;</code>) et une image par défaut (balise <code>&lt;img&gt;</code>).</p>\n            <pre class=\"bg-muted/50 p-4 rounded-lg my-4\"><code class=\"language-html\">&lt;picture&gt;\n  &lt;source media=\"(min-width: 650px)\" srcset=\"img_large.jpg\"&gt;\n  &lt;source media=\"(min-width: 465px)\" srcset=\"img_medium.jpg\"&gt;\n  &lt;img src=\"img_small.jpg\" alt=\"Fleurs\"&gt;\n&lt;/picture&gt;</code></pre>\n            <p>Le navigateur choisira la première source qui correspond à la condition média.</p>\n        ",
+    "unlockedBy": "L10M2"
+}

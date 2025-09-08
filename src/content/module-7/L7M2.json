@@ -1,0 +1,15 @@
+{
+    "id": "L7M2",
+    "type": "practice",
+    "title": "Projet : Structurer un Article de Blog",
+    "duration": "15 min",
+    "level": 7,
+    "module": 7,
+    "instructions": "Utilisez `<article>`, `<header>`, `<h1>`, `<p>` et `<footer>` pour structurer un article de blog simple.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<body>\n  <!-- Titre de l'article -->
+  Le HTML c'est la vie\n\n  <!-- Contenu -->
+  <p>Le contenu de mon super article.</p>\n\n  <!-- Auteur -->
+  <p>Par Bob</p>\n</body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n<body>\n  <article>\n    <header>\n      <h1>Le HTML c'est la vie</h1>\n    </header>\n    <p>Le contenu de mon super article.</p>\n    <footer>\n      <p>Par Bob</p>\n    </footer>\n  </article>\n</body>\n</html>",
+    "unlockedBy": "L7M1"
+}

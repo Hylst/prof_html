@@ -1,0 +1,10 @@
+{
+    "id": "L8M1",
+    "type": "lesson",
+    "title": "Intégrer de l'Audio et de la Vidéo",
+    "duration": "10 min",
+    "level": 8,
+    "module": 8,
+    "content": "\n            <p>HTML5 facilite l'intégration de contenu multimédia sans plugins.</p>\n            <p>Pour l'audio, utilisez la balise <strong><code>&lt;audio&gt;</code></strong>. Pour la vidéo, c'est <strong><code>&lt;video&gt;</code></strong>.</p>\n            <p>Elles partagent des attributs communs :</p>\n            <ul>\n                <li><strong><code>src</code></strong> : Le chemin vers le fichier média.</li>\n                <li><strong><code>controls</code></strong> : Affiche les contrôles de lecture (play, pause, volume).</li>\n                <li><strong><code>autoplay</code></strong> : Lance la lecture automatiquement (souvent bloqué par les navigateurs).</li>\n                <li><strong><code>loop</code></strong> : Joue le média en boucle.</li>\n            </ul>\n            <pre class=\"bg-muted/50 p-4 rounded-lg my-4\"><code class=\"language-html\">&lt;video src=\"mavideo.mp4\" controls&gt;Votre navigateur ne supporte pas la vidéo.&lt;/video&gt;</code></pre>\n        ",
+    "unlockedBy": "L7M4"
+}

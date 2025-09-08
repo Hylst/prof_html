@@ -1,0 +1,14 @@
+{
+    "id": "L6M5",
+    "type": "quiz",
+    "title": "Quiz : Formulaires Avancés",
+    "duration": "5 min",
+    "level": 6,
+    "module": 6,
+    "questions": [
+        { "question": "Quelle balise crée un menu déroulant ?", "options": ["<input type='list'>", "<dropdown>", "<select>", "<list>"], "correctAnswer": 2 },
+        { "question": "Pour lier un <label> à un <input>, on utilise l'attribut `for` et... ?", "options": ["name", "class", "id", "link"], "correctAnswer": 2 },
+        { "question": "Quel attribut rend un champ de formulaire obligatoire ?", "options": ["validate", "must", "required", "needed"], "correctAnswer": 2 }
+    ],
+    "unlockedBy": "L6M4"
+}

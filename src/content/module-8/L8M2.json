@@ -1,0 +1,13 @@
+{
+    "id": "L8M2",
+    "type": "practice",
+    "title": "Ajouter un Lecteur Vidéo à une Page",
+    "duration": "12 min",
+    "level": 8,
+    "module": 8,
+    "instructions": "Intégrez une vidéo en utilisant la balise `<video>`. Utilisez une URL placeholder (ex: 'video.mp4') pour la source et ajoutez les contrôles de lecture.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<body>\n  <h1>Ma Vidéo</h1>\n  <!-- Votre balise video ici -->
+</body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n<body>\n  <h1>Ma Vidéo</h1>\n  <video src=\"video.mp4\" controls></video>\n</body>\n</html>",
+    "unlockedBy": "L8M1"
+}

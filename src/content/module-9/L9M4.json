@@ -1,0 +1,14 @@
+{
+    "id": "L9M4",
+    "type": "quiz",
+    "title": "Quiz : SEO et Métadonnées",
+    "duration": "5 min",
+    "level": 9,
+    "module": 9,
+    "questions": [
+        { "question": "Où place-t-on les balises <meta> ?", "options": ["Dans le <body>", "Dans le <header>", "Dans le <head>", "Dans le <footer>"], "correctAnswer": 2 },
+        { "question": "Quel est l'élément le plus important pour le SEO ?", "options": ["<h1>", "<meta name='description'>", "<title>", "<meta name='keywords'>"], "correctAnswer": 2 },
+        { "question": "À quoi sert `<meta charset='UTF-8'>` ?", "options": ["À définir la langue", "À définir l'encodage des caractères", "À définir les mots-clés", "À décrire la page"], "correctAnswer": 1 }
+    ],
+    "unlockedBy": "L9M3"
+}

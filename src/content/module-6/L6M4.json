@@ -1,0 +1,12 @@
+{
+    "id": "L6M4",
+    "type": "practice",
+    "title": "Projet : Améliorer l'Accessibilité d'un Formulaire",
+    "duration": "12 min",
+    "level": 6,
+    "module": 6,
+    "instructions": "Liez le `<label>` au champ `<input>` en utilisant les attributs `for` et `id`. Rendez également le champ obligatoire.",
+    "initialCode": "<!DOCTYPE html>\n<html>\n<body>\n  <form>\n    <label>Email</label>\n    <input type=\"email\" name=\"email\">\n  </form>\n</body>\n</html>",
+    "solution": "<!DOCTYPE html>\n<html>\n<body>\n  <form>\n    <label for=\"email_field\">Email</label>\n    <input type=\"email\" id=\"email_field\" name=\"email\" required>\n  </form>\n</body>\n</html>",
+    "unlockedBy": "L6M3"
+}
