@@ -26,7 +26,7 @@ export default function Dashboard() {
         </CardContent>
         <CardFooter>
             <Button asChild>
-                <Link href="/lessons">
+                <Link href="/lessons/1">
                     Continuer la leçon <ArrowRight className="ml-2" />
                 </Link>
             </Button>
