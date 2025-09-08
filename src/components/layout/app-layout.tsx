@@ -12,6 +12,7 @@ import {
   SidebarFooter,
   SidebarInset,
   SidebarTrigger,
+  useSidebar,
 } from "@/components/ui/sidebar";
 import {
   LayoutDashboard,
@@ -38,10 +39,11 @@ const footerNavItems = [
 ];
 
 function Logo() {
+    const { toggleSidebar } = useSidebar();
     return (
-        <Link href="/" className="flex items-center gap-2">
+        <button onClick={toggleSidebar} className="flex items-center gap-2 text-left">
             <svg
-                className="h-6 w-6 text-primary"
+                className="h-6 w-6 text-primary flex-shrink-0"
                 viewBox="0 0 24 24"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
@@ -70,8 +72,8 @@ function Logo() {
                     strokeLinejoin="round"
                 ></path>
             </svg>
-            <h1 className="font-headline text-lg font-bold">Maîtrise HTML</h1>
-        </Link>
+            <h1 className="font-headline text-lg font-bold group-data-[[data-collapsible=icon]]/sidebar-wrapper:hidden">Maîtrise HTML</h1>
+        </button>
     )
 }
 
@@ -80,7 +82,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
 
   return (
     <SidebarProvider>
-      <Sidebar collapsible="offcanvas">
+      <Sidebar collapsible="icon">
         <SidebarHeader>
           <Logo />
         </SidebarHeader>
