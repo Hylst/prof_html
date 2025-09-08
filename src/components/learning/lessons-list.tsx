@@ -12,7 +12,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { useUserProgress } from '@/hooks/use-user-progress';
 import { modulesData } from '@/lib/lessons-data';
-import { CheckCircle, Lock, PlayCircle, Mic, FileText, BrainCircuit } from 'lucide-react';
+import { CheckCircle, Lock, PlayCircle, FileText, BrainCircuit } from 'lucide-react';
 import Link from 'next/link';
 
 const lessonTypeIcons = {
@@ -48,7 +48,7 @@ export default function LessonsList() {
                         {module.lessons.map((lesson) => {
                              const isCompleted = completedLessons.includes(lesson.id);
                              const LessonIcon = lessonTypeIcons[lesson.type] || PlayCircle;
-                             const lessonUrl = lesson.type === 'practice' ? `/lessons/${lesson.id}` : `/${lesson.type}/${lesson.id}`;
+                             const lessonUrl = `/lessons/${lesson.id}`;
 
                              return (
                                 <Card key={lesson.id} className={`transition-all ${isLocked ? 'bg-muted/50' : 'hover:border-primary/80 hover:shadow-md'}`}>

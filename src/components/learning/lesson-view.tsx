@@ -12,6 +12,7 @@ import { lessonsData } from '@/lib/lessons-data';
 import { useParams } from 'next/navigation';
 import { Alert, AlertTitle, AlertDescription } from '@/components/ui/alert';
 import { Info } from 'lucide-react';
+import QuizPage from '@/app/quiz/page';
 
 export default function LessonView() {
     const params = useParams();
@@ -30,6 +31,27 @@ export default function LessonView() {
         )
     }
 
+    if (lesson.type === 'quiz') {
+      // For now, render the generic quiz page.
+      // We will implement a dynamic quiz view later.
+      return <QuizPage />;
+    }
+
+    if (lesson.type === 'lesson') {
+       // For now, render a placeholder.
+       // We will implement a theory lesson view later.
+        return (
+             <Card>
+                <CardHeader>
+                  <CardTitle>Leçon théorique à venir</CardTitle>
+                </CardHeader>
+                <CardContent>
+                    <p>Le contenu de cette leçon est en cours de rédaction.</p>
+                </CardContent>
+            </Card>
+        )
+    }
+
   return (
     <Card className="w-full">
       <CardHeader>
@@ -42,8 +64,8 @@ export default function LessonView() {
       <CardContent>
         <InteractiveEditor
           lessonId={lesson.id}
-          initialCode={lesson.initialCode}
-          solution={lesson.solution}
+          initialCode={lesson.initialCode!}
+          solution={lesson.solution!}
         />
       </CardContent>
     </Card>
