@@ -24,6 +24,7 @@ const lessonTypeIcons = {
 export default function LessonsList() {
     const { userProgress } = useUserProgress();
     const { completedLessons } = userProgress;
+    const completedSet = new Set(completedLessons);
 
   return (
     <div className="space-y-6">
@@ -34,19 +35,23 @@ export default function LessonsList() {
       </Card>
       <Accordion type="single" collapsible defaultValue="item-0" className="w-full">
         {modulesData.map((module, index) => {
-            const isLocked = !module.unlockedBy ? false : !completedLessons.includes(module.unlockedBy);
+            const isModuleLocked = !module.unlockedBy ? false : !completedSet.has(module.unlockedBy);
+            const ModuleIcon = isModuleLocked ? Lock : CheckCircle;
+            const moduleIconColor = isModuleLocked ? 'text-muted-foreground' : 'text-green-500';
+
             return (
                  <AccordionItem value={`item-${index}`} key={module.title}>
                     <AccordionTrigger className="font-headline text-xl hover:no-underline">
                     <div className="flex items-center gap-4">
-                        {isLocked ? <Lock className="text-muted-foreground" /> : <CheckCircle className="text-green-500" />}
+                        <ModuleIcon className={moduleIconColor} />
                         <span>{module.title}</span>
                     </div>
                     </AccordionTrigger>
                     <AccordionContent>
                     <div className="space-y-4 p-4 pl-12 border-l-2 border-primary/20 ml-5">
                         {module.lessons.map((lesson) => {
-                             const isCompleted = completedLessons.includes(lesson.id);
+                             const isCompleted = completedSet.has(lesson.id);
+                             const isLocked = (!lesson.unlockedBy ? false : !completedSet.has(lesson.unlockedBy)) || isModuleLocked;
                              const LessonIcon = lessonTypeIcons[lesson.type] || PlayCircle;
                              const lessonUrl = `/lessons/${lesson.id}`;
 
@@ -54,7 +59,7 @@ export default function LessonsList() {
                                 <Card key={lesson.id} className={`transition-all ${isLocked ? 'bg-muted/50' : 'hover:border-primary/80 hover:shadow-md'}`}>
                                 <CardContent className="p-4 flex items-center justify-between">
                                     <div className="flex items-center gap-4">
-                                      <LessonIcon className="h-5 w-5 text-primary" />
+                                      <LessonIcon className={`h-5 w-5 ${isLocked ? 'text-muted-foreground' : 'text-primary'}`} />
                                       <div>
                                         <h4 className="font-semibold">{lesson.title}</h4>
                                         <p className="text-sm text-muted-foreground">{lesson.duration}</p>

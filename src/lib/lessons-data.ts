@@ -26,7 +26,7 @@ export type Lesson = {
 export type Module = {
   title: string;
   moduleNumber: number;
-  lessons: Omit<Lesson, 'level'|'module'|'unlockedBy'|'content'|'initialCode'|'solution'|'questions'>[];
+  lessons: Lesson[];
   unlockedBy?: string;
 };
 
@@ -290,8 +290,7 @@ const moduleDefinitions: Omit<Module, 'lessons'>[] = [
 
 export const modulesData: Module[] = moduleDefinitions.map(moduleDef => {
     const moduleLessons = lessonsData
-        .filter(lesson => lesson.module === moduleDef.moduleNumber)
-        .map(({ id, title, duration, type }) => ({ id, title, duration, type }));
+        .filter(lesson => lesson.module === moduleDef.moduleNumber);
     
     return {
         ...moduleDef,

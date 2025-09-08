@@ -12,7 +12,15 @@ import AdaptiveContentCard from './learning/adaptive-content-card';
 
 function getNextLesson(completedLessons: string[]) {
   const completedSet = new Set(completedLessons);
-  return lessonsData.find(lesson => !completedSet.has(lesson.id));
+  return lessonsData.find(lesson => {
+    const isCompleted = completedSet.has(lesson.id);
+    if (isCompleted) {
+        return false;
+    }
+    // The lesson is unlocked if it has no unlock requirement OR if the required lesson is completed.
+    const isUnlocked = !lesson.unlockedBy || completedSet.has(lesson.unlockedBy);
+    return isUnlocked;
+  });
 }
 
 export default function Dashboard() {
