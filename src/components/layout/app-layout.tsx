@@ -19,6 +19,7 @@ import {
   User,
   Settings,
   Menu,
+  HelpCircle
 } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -27,6 +28,7 @@ import { Button } from "../ui/button";
 const navItems = [
     { href: "/", label: "Tableau de Bord", icon: LayoutDashboard },
     { href: "/lessons", label: "Leçons", icon: BookOpen },
+    { href: "/quiz", label: "Quiz", icon: HelpCircle },
 ];
 
 const footerNavItems = [
@@ -116,8 +118,8 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       </Sidebar>
       <SidebarInset>
         <header className="sticky top-0 z-30 flex h-14 items-center justify-between border-b bg-background/80 px-4 backdrop-blur-sm sm:justify-end md:px-6">
-          <SidebarTrigger asChild className="sm:hidden">
-            <Button size="icon" variant="outline"><Menu/></Button>
+          <SidebarTrigger>
+            <Menu/>
           </SidebarTrigger>
           <Avatar>
             <AvatarImage src="https://picsum.photos/100/100" data-ai-hint="profile person" />
