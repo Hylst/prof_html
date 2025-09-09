@@ -57,7 +57,7 @@ export default function AdaptiveContentCard() {
   const suggestedLesson = lessonsData.find(lesson => lesson.title === suggestion);
 
   return (
-    <Card className="flex flex-col transition-shadow hover:shadow-xl shadow-none border-transparent">
+    <Card className="flex flex-col transition-all hover:shadow-lg hover:-translate-y-1">
       <CardHeader>
         <CardTitle className="font-headline text-2xl flex items-center justify-between">
           <span>Suggestion de l'IA</span>

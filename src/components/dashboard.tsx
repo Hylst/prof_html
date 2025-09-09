@@ -38,7 +38,7 @@ export default function Dashboard() {
         </div>
       </div>
        <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
-          <Card className="w-full hover:shadow-xl transition-shadow shadow-none border-transparent">
+          <Card className="w-full transition-all hover:shadow-lg hover:-translate-y-1">
             <CardHeader>
                 <CardTitle className="font-headline text-2xl">{nextLesson ? 'Prochaine Leçon' : 'Félicitations !'}</CardTitle>
             </CardHeader>

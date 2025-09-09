@@ -1,3 +1,4 @@
+
 "use client";
 
 import {
@@ -15,33 +16,38 @@ export default function ProgressCard() {
   const progressPercentage = (userProgress.xp / userProgress.nextLevelXp) * 100;
 
   return (
-    <Card className="h-full relative overflow-hidden transition-shadow hover:shadow-xl shadow-none border-transparent">
-       <div className="absolute top-0 right-0 h-20 w-20 bg-gradient-to-bl from-accent/20 to-transparent rounded-tr-lg"></div>
-      <CardHeader>
+    <Card className="h-full relative overflow-hidden transition-all hover:shadow-xl shadow-md bg-gradient-to-br from-primary to-accent text-primary-foreground">
+       <div className="absolute top-0 left-0 w-full h-full overflow-hidden z-0">
+            <div className="absolute top-0 -left-full h-full w-1/2 
+                            bg-gradient-to-r from-transparent via-white/20 to-transparent 
+                            animate-[highlight_5s_ease-in-out_infinite]">
+            </div>
+        </div>
+      <CardHeader className="relative z-10">
         <CardTitle className="font-headline text-2xl">
-          <span className="gradient-text">Votre Progression</span>
+          Votre Progression
         </CardTitle>
       </CardHeader>
-      <CardContent className="space-y-6">
+      <CardContent className="space-y-6 relative z-10">
         <div>
           <div className="mb-2 flex items-center justify-between">
             <p className="font-semibold">
-              Niveau : <span className="text-primary">{userProgress.level}</span>
+              Niveau : <span className="font-bold text-white">{userProgress.level}</span>
             </p>
-            <div className="flex items-center gap-1 text-sm font-medium text-accent">
+            <div className="flex items-center gap-1 text-sm font-medium text-white/90">
               <Star className="h-4 w-4 fill-current" />
               <span>
                 {userProgress.xp} / {userProgress.nextLevelXp} XP
               </span>
             </div>
           </div>
-          <Progress value={progressPercentage} className="h-3" />
+          <Progress value={progressPercentage} className="h-3 bg-white/20" />
         </div>
-        <div className="flex items-center gap-4 rounded-lg bg-muted/50 p-4 border transition-colors hover:border-primary/50">
-            <Flame className="h-8 w-8 text-orange-500" />
+        <div className="flex items-center gap-4 rounded-lg bg-black/20 p-4 border border-white/10 transition-colors hover:bg-black/30">
+            <Flame className="h-8 w-8 text-orange-400" />
             <div>
                 <p className="font-bold text-lg">{userProgress.dailyStreak} Jours de Suite</p>
-                <p className="text-sm text-muted-foreground">Revenez demain pour continuer !</p>
+                <p className="text-sm text-white/80">Revenez demain pour continuer !</p>
             </div>
         </div>
       </CardContent>

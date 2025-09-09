@@ -10,7 +10,7 @@ import { useBadges } from '@/hooks/use-badges.tsx';
 export default function BadgesCard() {
   const { badges } = useBadges();
   return (
-    <Card className="h-full transition-shadow hover:shadow-xl shadow-none border-transparent">
+    <Card className="h-full transition-all hover:shadow-lg hover:-translate-y-1">
       <CardHeader>
         <CardTitle className="font-headline">Vos Badges</CardTitle>
       </CardHeader>
