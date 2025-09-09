@@ -18,7 +18,7 @@
         {
             "type": "code",
             "language": "html",
-            "content": "<!DOCTYPE html>\\n<html lang=\\\"fr\\\">\\n\\n<head>\\n  <meta charset=\\\"UTF-8\\\">\\n  <title>Titre de ma Page</title>\\n</head>\\n\\n<body>\\n  <h1>Mon Titre Principal</h1>\\n  <p>Mon premier paragraphe.</p>\\n</body>\\n\\n</html>"
+            "content": "<!DOCTYPE html>\n<html lang=\"fr\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Titre de ma Page</title>\n</head>\n\n<body>\n  <h1>Mon Titre Principal</h1>\n  <p>Mon premier paragraphe.</p>\n</body>\n\n</html>"
         },
         {
             "type": "paragraph",
@@ -30,23 +30,23 @@
         },
         {
             "type": "paragraph",
-            "content": "<strong>1. `<!DOCTYPE html>` - La Carte d'Identité</strong><br>Cette toute première ligne n'est pas une balise HTML comme les autres. C'est une <strong>déclaration</strong> qui dit au navigateur : 'Attention, ce document est du HTML5'. C'est une instruction obligatoire pour s'assurer que votre page est interprétée correctement par tous les navigateurs modernes. Considérez-la comme le tampon sur un passeport : elle annonce la nature du document avant toute autre chose."
+            "content": "<strong>1. <code>&lt;!DOCTYPE html&gt;</code> - La Carte d'Identité</strong><br>Cette toute première ligne n'est pas une balise HTML comme les autres. C'est une <strong>déclaration</strong> qui dit au navigateur : 'Attention, ce document est du HTML5'. C'est une instruction obligatoire pour s'assurer que votre page est interprétée correctement par tous les navigateurs modernes. Considérez-la comme le tampon sur un passeport : elle annonce la nature du document avant toute autre chose."
         },
         {
             "type": "paragraph",
-            "content": "<strong>2. `<html>` - La Boîte Principale</strong><br>La balise `<html>` est l'élément racine de la page. Elle englobe absolument <strong>tout</strong> le reste du code (sauf le `DOCTYPE`). Vous pouvez y voir un attribut `lang=\\\"fr\\\"`. Cet attribut est important : il indique que la langue principale de la page est le français, une bonne pratique pour l'accessibilité et pour le référencement."
+            "content": "<strong>2. <code>&lt;html&gt;</code> - La Boîte Principale</strong><br>La balise <code>&lt;html&gt;</code> est l'élément racine de la page. Elle englobe absolument <strong>tout</strong> le reste du code (sauf le <code>&lt;!DOCTYPE&gt;</code>). Vous pouvez y voir un attribut <code>lang=\\\"fr\\\"</code>. Cet attribut est important : il indique que la langue principale de la page est le français, une bonne pratique pour l'accessibilité et pour le référencement."
         },
         {
             "type": "paragraph",
-            "content": "À l'intérieur de `<html>`, il y a toujours deux enfants directs, et seulement deux : `<head>` et `<body>`."
+            "content": "À l'intérieur de <code>&lt;html&gt;</code>, il y a toujours deux enfants directs, et seulement deux : <code>&lt;head&gt;</code> et <code>&lt;body&gt;</code>."
         },
         {
             "type": "paragraph",
-            "content": "<strong>3. `<head>` - Le Cerveau de la Page</strong><br>La section `<head>` contient toutes les <strong>méta-informations</strong> sur votre page. Ce sont des informations cruciuales qui ne sont <strong>pas affichées directement</strong> dans la zone de contenu principale du navigateur. On y trouve par exemple le `<title>` de la page, des informations pour les moteurs de recherche, et les liens vers les fichiers CSS."
+            "content": "<strong>3. <code>&lt;head&gt;</code> - Le Cerveau de la Page</strong><br>La section <code>&lt;head&gt;</code> contient toutes les <strong>méta-informations</strong> sur votre page. Ce sont des informations cruciales qui ne sont <strong>pas affichées directement</strong> dans la zone de contenu principale du navigateur. On y trouve par exemple le <code>&lt;title&gt;</code> de la page, des informations pour les moteurs de recherche, et les liens vers les fichiers CSS."
         },
         {
             "type": "paragraph",
-            "content": "<strong>4. `<body>` - Le Corps Visible</strong><br>C'est ici que toute la magie visible se produit ! Tout ce que vous voulez que l'utilisateur voie (textes, images, liens...) doit être placé à l'intérieur de la balise `<body>`."
+            "content": "<strong>4. <code>&lt;body&gt;</code> - Le Corps Visible</strong><br>C'est ici que toute la magie visible se produit ! Tout ce que vous voulez que l'utilisateur voie (textes, images, liens...) doit être placé à l'intérieur de la balise <code>&lt;body&gt;</code>."
         },
         {
             "type": "heading",
