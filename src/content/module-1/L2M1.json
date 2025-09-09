@@ -18,7 +18,7 @@
         {
             "type": "code",
             "language": "html",
-            "content": "<!DOCTYPE html>\n<html lang=\"fr\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Titre de ma Page</title>\n</head>\n\n<body>\n  <h1>Mon Titre Principal</h1>\n  <p>Mon premier paragraphe.</p>\n</body>\n\n</html>"
+            "content": "<!DOCTYPE html>\\n<html lang=\"fr\">\\n<head>\\n  <meta charset=\"UTF-8\">\\n  <title>Titre de ma Page</title>\\n</head>\\n<body>\\n  <h1>Mon Titre Principal</h1>\\n  <p>Mon premier paragraphe.</p>\\n</body>\\n</html>"
         },
         {
             "type": "paragraph",
@@ -34,27 +34,41 @@
         },
         {
             "type": "paragraph",
-            "content": "<strong>2. <code>&lt;html&gt;</code> - La Boîte Principale</strong><br>La balise <code>&lt;html&gt;</code> est l'élément racine de la page. Elle englobe absolument <strong>tout</strong> le reste du code (sauf le <code>&lt;!DOCTYPE&gt;</code>). Vous pouvez y voir un attribut <code>lang=\\\"fr\\\"</code>. Cet attribut est important : il indique que la langue principale de la page est le français, une bonne pratique pour l'accessibilité et pour le référencement."
+            "content": "<strong>2. <code>&lt;html&gt;</code> - La Boîte Principale</strong><br>L'élément <code>&lt;html&gt;</code> est l'élément racine de la page. Il englobe absolument <strong>tout</strong> le reste du code (sauf la déclaration doctype). Vous pouvez y voir un attribut <code>lang=\"fr\"</code>. Cet attribut est important : il indique que la langue principale de la page est le français, une bonne pratique pour l'accessibilité et pour le référencement."
+        },
+        {
+            "type": "info",
+            "title": "Un Élément HTML Complet",
+            "content": "<p>Rappelez-vous, l'ensemble 'balise ouvrante + contenu + balise fermante' est un <strong>élément</strong>. L'élément <code>&lt;html&gt;</code> est donc le plus grand de tous les éléments, il contient tout le reste.</p>"
+        },
+        {
+            "type": "diagram",
+            "name": "html-tag"
         },
         {
             "type": "paragraph",
-            "content": "À l'intérieur de <code>&lt;html&gt;</code>, il y a toujours deux enfants directs, et seulement deux : <code>&lt;head&gt;</code> et <code>&lt;body&gt;</code>."
+            "content": "À l'intérieur de l'élément <code>&lt;html&gt;</code>, il y a toujours deux enfants directs, et seulement deux : <code>&lt;head&gt;</code> et <code>&lt;body&gt;</code>."
         },
         {
             "type": "paragraph",
-            "content": "<strong>3. <code>&lt;head&gt;</code> - Le Cerveau de la Page</strong><br>La section <code>&lt;head&gt;</code> contient toutes les <strong>méta-informations</strong> sur votre page. Ce sont des informations cruciales qui ne sont <strong>pas affichées directement</strong> dans la zone de contenu principale du navigateur. On y trouve par exemple le <code>&lt;title&gt;</code> de la page, des informations pour les moteurs de recherche, et les liens vers les fichiers CSS."
+            "content": "<strong>3. <code>&lt;head&gt;</code> - Le Cerveau de la Page</strong><br>La section <code>&lt;head&gt;</code> contient toutes les <strong>méta-informations</strong> sur votre page. Ce sont des informations cruciales qui ne sont <strong>pas affichées directement</strong> dans la zone de contenu principale du navigateur. C'est en quelque sorte les coulisses de votre page web."
+        },
+        {
+            "type": "zoom",
+            "title": "Que trouve-t-on dans le &lt;head&gt; ?",
+            "content": "<p>La section <code>&lt;head&gt;</code> est un conteneur pour des métadonnées et peut inclure :</p><ul><li>La balise <code>&lt;title&gt;</code>, qui définit le titre de la page affiché dans l'onglet du navigateur (<strong>obligatoire</strong>).</li><li>Des balises <code>&lt;meta&gt;</code> pour des informations comme l'encodage des caractères (<code>&lt;meta charset='UTF-8'&gt;</code>) ou la description pour les moteurs de recherche.</li><li>Des balises <code>&lt;link&gt;</code> pour lier des feuilles de style CSS.</li><li>Des balises <code>&lt;script&gt;</code> pour inclure du code JavaScript.</li></ul>"
         },
         {
             "type": "paragraph",
-            "content": "<strong>4. <code>&lt;body&gt;</code> - Le Corps Visible</strong><br>C'est ici que toute la magie visible se produit ! Tout ce que vous voulez que l'utilisateur voie (textes, images, liens...) doit être placé à l'intérieur de la balise <code>&lt;body&gt;</code>."
+            "content": "<strong>4. <code>&lt;body&gt;</code> - Le Corps Visible</strong><br>C'est ici que toute la magie visible se produit ! Absolument tout ce que vous voulez que l'utilisateur voie — textes, titres, images, liens, vidéos, etc. — doit être placé à l'intérieur de la balise <code>&lt;body&gt;</code>. C'est la scène de votre pièce de théâtre."
         },
         {
             "type": "heading",
-            "content": "Prochaine étape"
+            "content": "Prochaine Étape"
         },
         {
             "type": "paragraph",
-            "content": "Maintenant que vous connaissez l'anatomie d'une page HTML, il est temps de mettre les mains dans le cambouis ! Dans le prochain exercice pratique, vous allez construire vous-même votre toute première page web en utilisant cette structure fondamentale."
+            "content": "Maintenant que vous connaissez l'anatomie exacte d'une page HTML, il est temps de mettre les mains dans le cambouis ! Dans le prochain exercice pratique, vous allez construire vous-même votre toute première page web en utilisant cette structure fondamentale. Vous verrez, c'est comme assembler des legos !"
         }
     ]
 }
