@@ -9,8 +9,11 @@ type CodeSnippetProps = {
 };
 
 export default function CodeSnippet({ language, children }: CodeSnippetProps) {
+    // This ensures that newline characters from JSON are correctly interpreted.
+    const formattedCode = String(children).replace(/\\n/g, '\n');
+
     return (
-        <div className="my-4 rounded-md overflow-hidden">
+        <div className="my-4 rounded-md overflow-hidden text-sm">
             <SyntaxHighlighter 
                 language={language} 
                 style={vscDarkPlus} 
@@ -18,7 +21,7 @@ export default function CodeSnippet({ language, children }: CodeSnippetProps) {
                 wrapLines={true}
                 wrapLongLines={true}
             >
-                {children}
+                {formattedCode}
             </SyntaxHighlighter>
         </div>
     );
