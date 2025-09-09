@@ -31,7 +31,7 @@ export default function InfoBlock({ title, children }: Props) {
                     </div>
                     <h4 className="text-lg font-bold font-headline text-white">{title}</h4>
                 </div>
-                <div className="prose prose-sm max-w-none text-white/90 dark:prose-invert prose-p:text-white/90 prose-strong:text-white">
+                <div className="prose text-white/90 dark:prose-invert prose-p:text-white/90 prose-strong:text-white">
                     {children}
                 </div>
             </div>
