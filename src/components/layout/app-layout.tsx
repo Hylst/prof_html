@@ -25,6 +25,8 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useDrag } from 'react-use-gesture';
+
 
 const navItems = [
     { href: "/", label: "Tableau de Bord", icon: LayoutDashboard },
@@ -72,17 +74,36 @@ function Logo() {
                     strokeLinejoin="round"
                 ></path>
             </svg>
-            <h1 className="font-headline text-lg font-bold group-data-[collapsible=icon]/sidebar-wrapper:hidden">Maîtrise HTML</h1>
+            <h1 className="font-headline text-lg font-bold group-data-[collapsible=icon]/sidebar:hidden">Maîtrise HTML</h1>
         </button>
     )
 }
 
-export default function AppLayout({ children }: { children: React.ReactNode }) {
-    const pathname = usePathname();
+function AppLayoutContent({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
+  const { isMobile, setOpenMobile } = useSidebar();
+  
+  const bind = useDrag(
+    ({ down, movement: [mx], direction: [xDir], velocity, distance }) => {
+      if (isMobile) {
+        if (velocity > 0.2 && distance > 50) { // Check for a firm swipe
+          if (xDir > 0) { // Swipe right to open
+            setOpenMobile(true);
+          } else { // Swipe left to close
+            setOpenMobile(false);
+          }
+        } else {
+            // reset on tap
+            if(!down && mx !== 0) setOpenMobile(false);
+        }
+      }
+    },
+    { axis: 'x' } // Only listen to horizontal drags
+  );
 
   return (
-    <SidebarProvider>
-      <Sidebar collapsible="icon">
+    <>
+      <Sidebar collapsible="icon" className="group/sidebar">
         <SidebarHeader>
           <Logo />
         </SidebarHeader>
@@ -119,7 +140,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
           </SidebarMenu>
         </SidebarFooter>
       </Sidebar>
-      <SidebarInset>
+      <SidebarInset {...(isMobile ? bind() : {})}>
         <div className="relative flex-1">
           <header className="absolute top-0 left-0 p-4 z-40 md:hidden">
               <SidebarTrigger>
@@ -131,6 +152,15 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
           </main>
         </div>
       </SidebarInset>
-    </SidebarProvider>
+    </>
   );
+}
+
+
+export default function AppLayout({ children }: { children: React.ReactNode }) {
+    return (
+        <SidebarProvider>
+            <AppLayoutContent>{children}</AppLayoutContent>
+        </SidebarProvider>
+    );
 }
