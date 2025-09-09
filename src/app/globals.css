@@ -90,7 +90,7 @@
     }
 
     /* Remove styles from code blocks */
-    pre code {
+    pre > code {
         @apply bg-transparent text-inherit p-0 rounded-none border-none;
     }
     

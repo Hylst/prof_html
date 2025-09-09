@@ -40,9 +40,9 @@ function renderContentBlock(block: LessonContentBlock, index: number) {
             const DiagramComponent = DICTIONARY[block.name as keyof typeof DICTIONARY];
             return DiagramComponent ? <div key={key}>{DiagramComponent}</div> : null;
         case 'info':
-            return <InfoBlock key={key} title={block.title}><div className='prose' dangerouslySetInnerHTML={{ __html: block.content }} /></InfoBlock>;
+            return <InfoBlock key={key} title={block.title}><div dangerouslySetInnerHTML={{ __html: block.content }} /></InfoBlock>;
         case 'zoom':
-             return <ZoomBlock key={key} title={block.title}><div className='prose' dangerouslySetInnerHTML={{ __html: block.content }} /></ZoomBlock>;
+             return <ZoomBlock key={key} title={block.title}><div dangerouslySetInnerHTML={{ __html: block.content }} /></ZoomBlock>;
         case 'analogy':
             return <AnalogyBlock key={key} title={block.title} items={block.items} />;
         default:
