@@ -13,6 +13,7 @@ import QuizView from './quiz-view';
 import CodeSnippet from './code-snippet';
 import BoxModelDiagram from './diagrams/box-model-diagram';
 import HtmlTagDiagram from './diagrams/html-tag-diagram';
+import HtmlStructureDiagram from './diagrams/html-structure-diagram';
 import InfoBlock from './info-block';
 import ZoomBlock from './zoom-block';
 import { useEffect, useState } from 'react';
@@ -25,6 +26,7 @@ type LessonViewProps = {
 const DICTIONARY = {
     "box-model": <BoxModelDiagram />,
     "html-tag": <HtmlTagDiagram />,
+    "html-structure": <HtmlStructureDiagram />,
 }
 
 function renderContentBlock(block: LessonContentBlock, index: number) {
@@ -40,9 +42,9 @@ function renderContentBlock(block: LessonContentBlock, index: number) {
             const DiagramComponent = DICTIONARY[block.name as keyof typeof DICTIONARY];
             return DiagramComponent ? <div key={key}>{DiagramComponent}</div> : null;
         case 'info':
-            return <InfoBlock key={key} title={block.title}><div dangerouslySetInnerHTML={{ __html: block.content }} /></InfoBlock>;
+            return <InfoBlock key={key} title={block.title}><div className='prose dark:prose-invert' dangerouslySetInnerHTML={{ __html: block.content }} /></InfoBlock>;
         case 'zoom':
-             return <ZoomBlock key={key} title={block.title}><div dangerouslySetInnerHTML={{ __html: block.content }} /></ZoomBlock>;
+             return <ZoomBlock key={key} title={block.title}><div className='prose dark:prose-invert' dangerouslySetInnerHTML={{ __html: block.content }} /></ZoomBlock>;
         case 'analogy':
             return <AnalogyBlock key={key} title={block.title} items={block.items} />;
         default:
