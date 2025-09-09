@@ -43,24 +43,24 @@
         {
             "type": "info",
             "title": "Un Élément HTML Complet",
-            "content": "<p>Rappelez-vous, l'ensemble 'balise ouvrante + contenu + balise fermante' est un <strong>élément</strong>. L'élément &lt;code&gt;&amp;lt;html&amp;gt;&lt;/code&gt; est donc le plus grand de tous les éléments, il contient tout le reste.</p>"
+            "content": "<p>Rappelez-vous, l'ensemble 'balise ouvrante + contenu + balise fermante' est un <strong>élément</strong>. L'élément <code>&lt;html&gt;</code> est donc le plus grand de tous les éléments, il contient tout le reste.</p>"
         },
         {
             "type": "paragraph",
-            "content": "À l'intérieur de l'élément &lt;code&gt;&amp;lt;html&amp;gt;&lt;/code&gt;, il y a toujours deux enfants directs, et seulement deux : &lt;code&gt;&amp;lt;head&amp;gt;&lt;/code&gt; et &lt;code&gt;&amp;lt;body&amp;gt;&lt;/code&gt;."
+            "content": "À l'intérieur de l'élément <code>&lt;html&gt;</code>, il y a toujours deux enfants directs, et seulement deux : <code>&lt;head&gt;</code> et <code>&lt;body&gt;</code>."
         },
         {
             "type": "paragraph",
-            "content": "<strong>3. &lt;head&gt; - Le Cerveau de la Page</strong><br>La section &lt;code&gt;&amp;lt;head&amp;gt;&lt;/code&gt; contient toutes les <strong>méta-informations</strong> sur votre page. Ce sont des informations cruciales qui ne sont <strong>pas affichées directement</strong> dans la zone de contenu principale du navigateur. C'est en quelque sorte les coulisses de votre page web."
+            "content": "<strong>3. &lt;head&gt; - Le Cerveau de la Page</strong><br>La section <code>&lt;head&gt;</code> contient toutes les <strong>méta-informations</strong> sur votre page. Ce sont des informations cruciales qui ne sont <strong>pas affichées directement</strong> dans la zone de contenu principale du navigateur. C'est en quelque sorte les coulisses de votre page web."
         },
         {
             "type": "zoom",
             "title": "Que trouve-t-on dans le &lt;head&gt; ?",
-            "content": "La section &lt;code&gt;&amp;lt;head&amp;gt;&lt;/code&gt; est un conteneur pour des métadonnées et peut inclure :<ul><li>La balise &lt;code&gt;&amp;lt;title&amp;gt;&lt;/code&gt;, qui définit le titre de la page affiché dans l'onglet du navigateur (<strong>obligatoire</strong>).</li><li>Des balises &lt;code&gt;&amp;lt;meta&amp;gt;&lt;/code&gt; pour des informations comme l'encodage des caractères (&lt;code&gt;&amp;lt;meta charset='UTF-8'&amp;gt;&lt;/code&gt;) ou la description pour les moteurs de recherche.</li><li>Des balises &lt;code&gt;&amp;lt;link&amp;gt;&lt;/code&gt; pour lier des feuilles de style CSS.</li><li>Des balises &lt;code&gt;&amp;lt;script&amp;gt;&lt;/code&gt; pour inclure du code JavaScript.</li></ul>"
+            "content": "La section <code>&lt;head&gt;</code> est un conteneur pour des métadonnées et peut inclure :<ul><li>La balise <code>&lt;title&gt;</code>, qui définit le titre de la page affiché dans l'onglet du navigateur (<strong>obligatoire</strong>).</li><li>Des balises <code>&lt;meta&gt;</code> pour des informations comme l'encodage des caractères (<code>&lt;meta charset='UTF-8'&gt;</code>) ou la description pour les moteurs de recherche.</li><li>Des balises <code>&lt;link&gt;</code> pour lier des feuilles de style CSS.</li><li>Des balises <code>&lt;script&gt;</code> pour inclure du code JavaScript.</li></ul>"
         },
         {
             "type": "paragraph",
-            "content": "<strong>4. &lt;body&gt; - Le Corps Visible</strong><br>C'est ici que toute la magie visible se produit ! Absolument tout ce que vous voulez que l'utilisateur voie — textes, titres, images, liens, vidéos, etc. — doit être placé à l'intérieur de la balise &lt;code&gt;&amp;lt;body&amp;gt;&lt;/code&gt;. C'est la scène de votre pièce de théâtre."
+            "content": "<strong>4. &lt;body&gt; - Le Corps Visible</strong><br>C'est ici que toute la magie visible se produit ! Absolument tout ce que vous voulez que l'utilisateur voie — textes, titres, images, liens, vidéos, etc. — doit être placé à l'intérieur de la balise <code>&lt;body&gt;</code>. C'est la scène de votre pièce de théâtre."
         },
         {
             "type": "heading",
@@ -72,3 +72,5 @@
         }
     ]
 }
+
+    
