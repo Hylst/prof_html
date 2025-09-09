@@ -2,44 +2,44 @@
 
 Ce document définit les règles et les standards pour la création et le développement du contenu des cours interactifs de l'application "Maîtrise HTML". L'objectif est d'assurer une expérience d'apprentissage cohérente, engageante et de haute qualité.
 
-## 1. Structure d'un Cours
+## 1. Structure du Contenu JSON
 
-Chaque leçon doit suivre une structure claire et prévisible pour que les utilisateurs puissent facilement naviguer et se concentrer sur l'apprentissage.
+La clarté du contenu des fichiers de cours (leçons, quiz, pratiques) est primordiale.
 
-- **Titre de la Leçon** : Clair, concis et descriptif.
-- **Introduction** : Un paragraphe qui présente le concept et son importance.
-- **Objectifs d'apprentissage** : Une liste à puces des compétences que l'utilisateur acquerra.
-- **Contenu Principal** : Explications détaillées, décomposées en sections logiques.
-- **Défi Interactif** : Un exercice pratique dans l'éditeur de code pour appliquer les connaissances.
-- **Résumé** : Un bref récapitulatif des points clés de la leçon.
+### 1.1. Gestion du HTML dans le Contenu
 
-## 2. Formatage du Contenu
+C'est le point le plus critique pour éviter les erreurs d'affichage.
 
-Pour rendre le contenu lisible et engageant, utilisez les conventions de formatage suivantes :
+- **HTML de Formatage vs Code à Afficher** : Une distinction stricte doit être faite.
+    - **Pour formater le texte** (paragraphes, listes, gras), utilisez les balises HTML normalement.
+      - *Exemple* : `"content": "<p>Ceci est un <strong>texte important</strong>.</p>"`
+    - **Pour afficher du code HTML à l'utilisateur**, les caractères spéciaux doivent être échappés.
+        - `<` doit être écrit `&lt;`
+        - `>` doit être écrit `&gt;`
+      - *Exemple* : `"content": "<p>La balise pour les titres est <code>&lt;h1&gt;</code>.</p>"`
 
-- **Mots-clés et Balises HTML** : Mettre en évidence avec la balise `<code>` et appliquer un style distinctif (par exemple, une couleur différente et un léger fond).
-  - *Exemple* : La balise `<h1>` est utilisée pour les titres principaux.
-- **Exemples de Code** : Présenter les blocs de code dans des conteneurs stylisés avec coloration syntaxique.
-- **Tableaux** : Utiliser des tableaux pour présenter des informations structurées (par exemple, les attributs de balises). Les tableaux doivent être responsives et bien conçus.
-- **Schémas et Diagrammes** : Intégrer des SVG ou des images optimisées pour illustrer des concepts complexes comme la structure du DOM.
-- **Citations et Astuces** : Utiliser des composants `Alert` ou `Blockquote` stylisés pour faire ressortir des informations importantes ou des conseils.
+- **NE JAMAIS DOUBLE-ÉCHAPPER** : Assurez-vous de ne jamais écrire `&amp;lt;`. Cela afficherait `&lt;` littéralement à l'écran.
 
-## 3. Design et Interactivité
+### 1.2. Blocs de Code (`CodeSnippet`)
 
-L'aspect "gaming" doit être subtil mais motivant.
+- Pour les sauts de ligne dans les blocs de code, utilisez le caractère `\n`. Le composant `CodeSnippet` est conçu pour l'interpréter correctement.
+  - *Exemple* : `"content": "<h1>Titre</h1>\n<p>Paragraphe.</p>"`
 
-- **Effets au survol** : Appliquer des animations discrètes (changement de couleur, légère ombre, etc.) sur les éléments interactifs comme les mots-clés ou les exemples pour encourager l'exploration.
-- **Barres de Progression** : Utiliser des indicateurs visuels pour montrer l'avancement dans un module ou une leçon.
-- **Badges et Récompenses** : Débloquer des badges (SVG ou icônes) après avoir terminé des modules ou des défis difficiles.
-- **Palette de Couleurs** : Utiliser la palette de couleurs définie dans `tailwind.config.ts` pour maintenir la cohérence. Les dégradés doivent être utilisés judicieusement pour attirer l'attention sur les titres ou les boutons d'action principaux.
+## 2. Utilisation des Composants de Contenu
 
-## 4. Accessibilité
+Utilisez les bons composants pour maintenir une hiérarchie visuelle claire.
 
-Tout le contenu doit être accessible.
+- **Contenu Principal** : Le corps de la leçon doit être construit avec des blocs de type `"heading"` et `"paragraph"`. Il s'affiche sur le fond standard de la carte.
+- **Contenu Secondaire** :
+  - **`InfoBlock`** : À utiliser pour des apartés de type "Le saviez-vous ?" ou des anecdotes historiques.
+  - **`ZoomBlock`** : À utiliser pour des explications techniques détaillées ou des "zooms" sur un concept spécifique qui sortent légèrement du flux principal.
+  - **`AnalogyBlock`** : À utiliser pour présenter des analogies claires entre des concepts techniques et des idées du monde réel.
 
-- **Texte alternatif** : Fournir des descriptions `alt` pour toutes les images et schémas.
-- **Contraste des couleurs** : S'assurer que le texte a un contraste suffisant avec son arrière-plan.
-- **Navigation au clavier** : Tous les éléments interactifs doivent être accessibles et utilisables via le clavier.
-- **Sémantique HTML** : Utiliser les balises HTML de manière sémantiquement correcte.
+Ne jamais utiliser `InfoBlock` ou `ZoomBlock` pour le contenu principal de la leçon.
 
-En suivant ce guide, nous nous assurerons que l'application reste cohérente, maintenable et agréable pour les utilisateurs finaux.
+## 3. Style et CSS
+
+- **Styles Globaux d'abord** : Toute la stylisation du contenu textuel (paragraphes, titres, listes, code en ligne) est gérée par les classes `.prose` dans `src/app/globals.css`. Faites confiance à ces styles et n'ajoutez pas de styles spécifiques dans les composants.
+- **Code en ligne** : La balise `<code>` est automatiquement stylée par les règles globales pour avoir un fond, une couleur et une bordure distincts, garantissant sa visibilité.
+
+En suivant scrupuleusement ce guide, nous nous assurerons que le développement des futurs cours sera plus fluide, rapide et exempt des erreurs que nous avons mis tant d'efforts à corriger.
