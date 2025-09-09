@@ -1,3 +1,4 @@
+
 import type {NextConfig} from 'next';
 
 const nextConfig: NextConfig = {
@@ -22,6 +23,14 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       },
+    ],
+  },
+  experimental: {
+    // This is needed to allow the Next.js dev server to accept requests from the
+    // Cloud Workstations editor.
+    allowedDevOrigins: [
+      '*.cloudworkstations.dev',
+      '*.cluster-64pjnskmlbaxowh5lzq6i7v4ra.cloudworkstations.dev',
     ],
   },
 };
