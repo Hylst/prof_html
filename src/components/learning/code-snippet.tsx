@@ -11,7 +11,13 @@ type CodeSnippetProps = {
 export default function CodeSnippet({ language, children }: CodeSnippetProps) {
     return (
         <div className="my-4 rounded-md overflow-hidden">
-            <SyntaxHighlighter language={language} style={vscDarkPlus} showLineNumbers>
+            <SyntaxHighlighter 
+                language={language} 
+                style={vscDarkPlus} 
+                showLineNumbers
+                wrapLines={true}
+                wrapLongLines={true}
+            >
                 {children}
             </SyntaxHighlighter>
         </div>
