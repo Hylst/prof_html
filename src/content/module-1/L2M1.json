@@ -29,32 +29,24 @@
             "content": "Les 4 Éléments Fondamentaux"
         },
         {
-            "type": "info",
-            "title": "1. `<!DOCTYPE html>` - La Carte d'Identité",
-            "content": "<p>Cette toute première ligne n'est pas une balise HTML comme les autres. C'est une <strong>déclaration</strong> qui dit au navigateur : 'Attention, ce document est du HTML5'. C'est une instruction obligatoire pour s'assurer que votre page est interprétée correctement par tous les navigateurs modernes. Considérez-la comme le tampon sur un passeport : elle annonce la nature du document avant toute autre chose.</p>"
+            "type": "paragraph",
+            "content": "<strong>1. `<!DOCTYPE html>` - La Carte d'Identité</strong><br>Cette toute première ligne n'est pas une balise HTML comme les autres. C'est une <strong>déclaration</strong> qui dit au navigateur : 'Attention, ce document est du HTML5'. C'est une instruction obligatoire pour s'assurer que votre page est interprétée correctement par tous les navigateurs modernes. Considérez-la comme le tampon sur un passeport : elle annonce la nature du document avant toute autre chose."
         },
         {
             "type": "paragraph",
-            "content": "Ensuite vient la structure imbriquée, comme des poupées russes. L'élément le plus grand est `<html>`."
-        },
-        {
-            "type": "info",
-            "title": "2. `<html>` - La Boîte Principale",
-            "content": "<p>La balise `<html>` est l'élément racine de la page. Elle englobe absolument <strong>tout</strong> le reste du code (sauf le `DOCTYPE`). Tout ce qui se trouve entre `<html>` et `</html>` constitue le document HTML. Vous pouvez y voir un attribut `lang=\\\"fr\\\"`. Cet attribut est important : il indique que la langue principale de la page est le français, une bonne pratique pour l'accessibilité (les lecteurs d'écran sauront comment prononcer le texte) et pour le référencement (Google saura à quel public s'adresse votre page).</p>"
+            "content": "<strong>2. `<html>` - La Boîte Principale</strong><br>La balise `<html>` est l'élément racine de la page. Elle englobe absolument <strong>tout</strong> le reste du code (sauf le `DOCTYPE`). Vous pouvez y voir un attribut `lang=\\\"fr\\\"`. Cet attribut est important : il indique que la langue principale de la page est le français, une bonne pratique pour l'accessibilité et pour le référencement."
         },
         {
             "type": "paragraph",
             "content": "À l'intérieur de `<html>`, il y a toujours deux enfants directs, et seulement deux : `<head>` et `<body>`."
         },
         {
-            "type": "zoom",
-            "title": "3. `<head>` - Le Cerveau de la Page",
-            "content": "<p>La section `<head>` contient toutes les <strong>méta-informations</strong> sur votre page. Ce sont des informations cruciales qui ne sont <strong>pas affichées directement</strong> dans la zone de contenu principale du navigateur. C'est le centre de contrôle de votre page, la salle des machines invisible.</p><p>On y trouve :</p><ul><li>La balise `<title>` : Le texte qui apparaît dans l'onglet du navigateur et dans les résultats de recherche Google. C'est extrêmement important !</li><li>La balise `<meta charset=\\\"UTF-8\\\">` : C'est une instruction vitale qui garantit que tous les caractères, y compris les accents (é, à, ç), s'affichent correctement. Sans elle, vous pourriez voir des symboles étranges à la place de vos textes.</li><li>Des balises `<meta>` pour la description (SEO), les mots-clés, l'auteur...</li><li>Des liens vers les feuilles de style CSS avec `<link>`, pour rendre la page jolie.</li><li>Des scripts JavaScript avec `<script>`, pour rendre la page interactive.</li></ul>"
+            "type": "paragraph",
+            "content": "<strong>3. `<head>` - Le Cerveau de la Page</strong><br>La section `<head>` contient toutes les <strong>méta-informations</strong> sur votre page. Ce sont des informations cruciuales qui ne sont <strong>pas affichées directement</strong> dans la zone de contenu principale du navigateur. On y trouve par exemple le `<title>` de la page, des informations pour les moteurs de recherche, et les liens vers les fichiers CSS."
         },
         {
-            "type": "info",
-            "title": "4. `<body>` - Le Corps Visible",
-            "content": "<p>C'est ici que toute la magie visible se produit ! Tout ce que vous voulez que l'utilisateur voie doit être placé à l'intérieur de la balise `<body>`. C'est le conteneur pour tous les contenus visibles : les textes, les images, les vidéos, les liens, les tableaux, les formulaires... Bref, tout ce que nous allons apprendre à créer ensemble dans les prochains modules.</p>"
+            "type": "paragraph",
+            "content": "<strong>4. `<body>` - Le Corps Visible</strong><br>C'est ici que toute la magie visible se produit ! Tout ce que vous voulez que l'utilisateur voie (textes, images, liens...) doit être placé à l'intérieur de la balise `<body>`."
         },
         {
             "type": "heading",
@@ -62,7 +54,7 @@
         },
         {
             "type": "paragraph",
-            "content": "Maintenant que vous connaissez l'anatomie d'une page HTML, il est temps de mettre les mains dans le cambouis ! Dans le prochain exercice pratique, vous allez construire vous-même votre toute première page web en utilisant cette structure fondamentale. Vous verrez, c'est comme assembler des briques de LEGO : simple, logique et très satisfaisant."
+            "content": "Maintenant que vous connaissez l'anatomie d'une page HTML, il est temps de mettre les mains dans le cambouis ! Dans le prochain exercice pratique, vous allez construire vous-même votre toute première page web en utilisant cette structure fondamentale."
         }
     ]
 }
