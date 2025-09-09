@@ -72,7 +72,7 @@ function Logo() {
                     strokeLinejoin="round"
                 ></path>
             </svg>
-            <h1 className="font-headline text-lg font-bold group-data-[[data-collapsible=icon]]/sidebar-wrapper:hidden">Maîtrise HTML</h1>
+            <h1 className="font-headline text-lg font-bold group-data-[collapsible=icon]/sidebar-wrapper:hidden">Maîtrise HTML</h1>
         </button>
     )
 }
