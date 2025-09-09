@@ -31,7 +31,7 @@ export default function ZoomBlock({ title, children }: Props) {
                     </div>
                     <h4 className="text-lg font-bold font-headline text-white">{title}</h4>
                 </div>
-                <div className="prose text-white/90 dark:prose-invert prose-p:text-white/90 prose-strong:text-white prose-code:text-white/90">
+                <div className="prose dark:prose-invert text-white/90 prose-p:text-white/90 prose-strong:text-white prose-code:text-white/90">
                     {children}
                 </div>
             </div>
