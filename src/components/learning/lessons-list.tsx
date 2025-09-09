@@ -9,10 +9,10 @@ import {
 } from '@/components/ui/accordion';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { useUserProgress } from '@/hooks/use-user-progress';
 import { modulesData } from '@/lib/lessons-data';
-import { CheckCircle, Lock, PlayCircle, FileText, BrainCircuit } from 'lucide-react';
+import { CheckCircle, Lock, PlayCircle, FileText, BrainCircuit, BookOpen } from 'lucide-react';
 import Link from 'next/link';
 
 const lessonTypeIcons = {
@@ -28,9 +28,13 @@ export default function LessonsList() {
 
   return (
     <div className="space-y-6">
-      <Card>
+      <Card className="text-center">
         <CardHeader>
-          <CardTitle className="font-headline text-2xl md:text-3xl gradient-text">Parcours d'Apprentissage HTML</CardTitle>
+          <div className="mx-auto bg-primary/10 p-4 rounded-full mb-4 w-fit">
+              <BookOpen className="h-8 w-8 text-primary" />
+          </div>
+          <CardTitle className="font-headline text-3xl md:text-4xl gradient-text">Parcours d'Apprentissage</CardTitle>
+          <CardDescription>Suivez les modules à votre rythme pour maîtriser HTML, des bases aux concepts avancés.</CardDescription>
         </CardHeader>
       </Card>
       <Accordion type="single" collapsible defaultValue="item-0" className="w-full">
@@ -41,7 +45,7 @@ export default function LessonsList() {
 
             return (
                  <AccordionItem value={`item-${index}`} key={module.title}>
-                    <AccordionTrigger className="font-headline text-lg md:text-xl hover:no-underline">
+                    <AccordionTrigger className="font-headline text-lg md:text-xl hover:no-underline disabled:opacity-50" disabled={isModuleLocked}>
                     <div className="flex items-center gap-4">
                         <ModuleIcon className={moduleIconColor} />
                         <span>{module.title}</span>
@@ -56,7 +60,7 @@ export default function LessonsList() {
                              const lessonUrl = `/lessons/${lesson.id}`;
 
                              return (
-                                <Card key={lesson.id} className={`transition-all ${isLocked ? 'bg-muted/50' : 'hover:border-primary/80 hover:shadow-md'}`}>
+                                <Card key={lesson.id} className={`transition-all ${isLocked ? 'bg-muted/50' : 'hover:border-primary/80 hover:shadow-md hover:-translate-y-1'}`}>
                                 <CardContent className="p-3 md:p-4 flex items-center justify-between">
                                     <div className="flex items-center gap-4">
                                       <LessonIcon className={`h-5 w-5 ${isLocked ? 'text-muted-foreground' : 'text-primary'}`} />
@@ -66,7 +70,7 @@ export default function LessonsList() {
                                       </div>
                                     </div>
                                     <div className="flex items-center gap-2">
-                                    {isCompleted && <Badge variant="secondary" className="hidden sm:inline-flex">Terminé</Badge>}
+                                    {isCompleted && <Badge variant="secondary" className="hidden sm:inline-flex items-center gap-1"><CheckCircle className="h-3 w-3" /> Terminé</Badge>}
                                     <Button size="sm" asChild disabled={isLocked}>
                                         <Link href={lessonUrl}>
                                         {isCompleted ? 'Revoir' : 'Commencer'}
