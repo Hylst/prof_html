@@ -81,9 +81,9 @@ export default function AboutPage() {
                 </Avatar>
                 <div className="text-center">
                     <p className="text-xl font-bold">Geoffroy Streit</p>
-                    <a href="mailto:geoffroy.streit@gmail.com" className="flex items-center justify-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
+                    <a href="mailto:geoffroy.streit@ik.me" className="flex items-center justify-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
                         <Mail className="h-4 w-4" />
-                        geoffroy.streit@gmail.com
+                        geoffroy.streit@ik.me
                     </a>
                 </div>
             </CardContent>
